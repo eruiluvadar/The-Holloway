@@ -1,0 +1,7656 @@
+{
+"changed": {
+"UI/H/game_logo.png": [
+"bb02d1eb28af15f2",
+"d3960b165f729dec",
+35,
+12,
+0,
+8411
+],
+"UI/XH/game_logo.png": [
+"bb02d1eb28af15f2",
+"d3960b165f729dec",
+35,
+12,
+8411,
+8411
+],
+"UI/XXH/game_logo.png": [
+"bb02d1eb28af15f2",
+"d3960b165f729dec",
+35,
+12,
+16822,
+8411
+],
+"UI/XXXH/game_logo.png": [
+"bb02d1eb28af15f2",
+"d3960b165f729dec",
+35,
+12,
+25233,
+8411
+],
+"UI/XXXXH/game_logo.png": [
+"bb02d1eb28af15f2",
+"d3960b165f729dec",
+35,
+12,
+33644,
+8411
+],
+"config.ini": [
+"52848cdd337fc034",
+"a217231827536b93",
+11,
+40,
+42055,
+30
+],
+"game/Ages.json": [
+"9b1b982dc7cd9995",
+"6e4cf1661dda8735",
+9070,
+4432,
+42085,
+47
+],
+"game/languages/Bundle.properties": [
+"00919da8bf784fcc",
+"ab5bf7410c0b6304",
+264704,
+0,
+42132,
+222770
+],
+"game/languages/Bundle_pl.properties": [
+"111fe28357fbd7bc",
+"ef75c08cf66e3a5e",
+28,
+1,
+264902,
+13203
+],
+"game/languages/Bundle_sl.properties": [
+"18d1365de0e5b8ff",
+"41d8a6f8c88196e1",
+25,
+510,
+278105,
+12900
+],
+"game/languages/Bundle_vn.properties": [
+"b43a19822efb0e43",
+"af77ec30480055bf",
+25,
+569,
+291005,
+13042
+],
+"game/leaders/1538007913505jxkclvjx": [
+"f5a0f035e09b2dea",
+"40b627da888adcb5",
+1110,
+1,
+304047,
+23
+],
+"game/leaders/1538045055954caxsqoiw": [
+"6cdc2b327d7a165c",
+"38aaa74f8fc98897",
+779,
+1,
+304070,
+17
+],
+"game/leaders/1538051781878lihyadoe": [
+"ef92ea177c5f8715",
+"44e92f69fb708e1b",
+797,
+1,
+304087,
+17
+],
+"game/leaders/1538054232535mbwxvqnm": [
+"6b5aa220adae451b",
+"9baaffacd5b897ad",
+782,
+8,
+304104,
+16
+],
+"game/leaders/1538054491404qquhlzhn": [
+"f45f7764b9b3a661",
+"f182decc5836d419",
+763,
+16,
+304120,
+23
+],
+"game/leaders/1538059635201obqmzber": [
+"0e98d2947e939543",
+"68f1d6779911f830",
+780,
+1,
+304143,
+16
+],
+"game/leaders/1538060081546dzhsspdt": [
+"be3f1fab152a9480",
+"aa57485c2c689dac",
+608,
+1,
+304159,
+21
+],
+"game/leaders/1538064088035lvqrblxo": [
+"c38608273ee07fb0",
+"98d2080c4e5f9bab",
+788,
+1,
+304180,
+16
+],
+"game/leaders/1538069241205sggmjafr": [
+"779a963cb6236840",
+"6aacb1d9dd1235bb",
+608,
+9,
+304196,
+20
+],
+"game/leaders/1538069320749whuwkdug": [
+"e97f533deb81c769",
+"43990b7ac7ec5ed1",
+753,
+1,
+304216,
+17
+],
+"game/leaders/1538082667971rldaeebf": [
+"5181db779a46e803",
+"457ee10106a4c504",
+765,
+7,
+304233,
+23
+],
+"game/leaders/1538132615097poydgtkl": [
+"cd220f877d30187d",
+"3e8b171dd1cfff32",
+797,
+1,
+304256,
+17
+],
+"game/leaders/1538135478154iymnotmo": [
+"7dd03d6439939a31",
+"d86bf5c3b9fa21ac",
+768,
+1,
+304273,
+26
+],
+"game/leaders/1538167557374jlrklyol": [
+"d66cd74067ef6f85",
+"7008eef9c6b8ad53",
+784,
+1,
+304299,
+16
+],
+"game/leaders/1538174780658mvjhdfjm": [
+"3f8e891f380778e7",
+"62a01d1e5c5a266e",
+756,
+8,
+304315,
+22
+],
+"game/leaders/1538264478781hdhdniqf": [
+"77e406da4c1d644b",
+"40edf4c7c08432a4",
+774,
+8,
+304337,
+16
+],
+"game/leaders/1538322650735hqktwuyb": [
+"926eecca367c34bd",
+"ab4b7635ef204989",
+768,
+15,
+304353,
+26
+],
+"game/leaders/1538327058224jtqsgarh": [
+"81e7be355009610f",
+"acdb610be70a8c7a",
+760,
+1,
+304379,
+17
+],
+"game/leaders/1538327118257fpmhdori": [
+"0a57c50eafb46116",
+"73dbd58e00f82166",
+764,
+1,
+304396,
+17
+],
+"game/leaders/1538327396677lhsnkhpw": [
+"b4d48234ffbbec06",
+"080668a1a8380a37",
+768,
+1,
+304413,
+17
+],
+"game/leaders/1538327484144ppnvgcyb": [
+"3dbd93e8af91307e",
+"d0ce50f394e5dd08",
+771,
+1,
+304430,
+17
+],
+"game/leaders/1538327626671qwlivtmr": [
+"2f42523a8fb7cbd6",
+"6e23fa9efa6160cd",
+765,
+1,
+304447,
+17
+],
+"game/leaders/1540424910997rbqmjxka": [
+"ebf8e56050c424eb",
+"66e2555763101f89",
+1112,
+9,
+304464,
+14
+],
+"game/leaders/1540425383862etslwdrx": [
+"36e1e40a61593044",
+"58d5c44e086afc22",
+608,
+186,
+304478,
+13
+],
+"game/leaders/1540478955759kxyieqcc": [
+"35d45ad3d92426ba",
+"5c1820d7998a64f1",
+756,
+1,
+304491,
+18
+],
+"game/leaders/1540479511746vjzitrop": [
+"c68f14c36b5f0b0e",
+"d8743d4a1b363d18",
+608,
+1,
+304509,
+29
+],
+"game/leaders/1540479689109iahtcxbq": [
+"358eabf3e7ff10f6",
+"f45fe71d6c7afdfd",
+608,
+173,
+304538,
+13
+],
+"game/leaders/1540682411521vpjdxqpb": [
+"44ee54f5a2a8aa07",
+"a295f1963cd35d3c",
+769,
+1,
+304551,
+16
+],
+"game/leaders/1540682532698npppckcl": [
+"f017cc79a064d9db",
+"c64fb3d5101d7a06",
+608,
+1,
+304567,
+20
+],
+"game/leaders/1540682746109uxycngkh": [
+"2691fbf741dacea0",
+"2b61aa630a262066",
+608,
+188,
+304587,
+13
+],
+"game/leaders/1540682839604zehnwpzz": [
+"60a0a3ab585b6756",
+"f6cc99cbc4ac9e67",
+608,
+1,
+304600,
+21
+],
+"game/leaders/1540683221055ifrzcayd": [
+"acaeae334e003484",
+"7c82d5269a1bc840",
+608,
+1,
+304621,
+21
+],
+"game/leaders/1540683322089jbhejfbr": [
+"811266252c6c07f4",
+"ab4b5f7a2d266946",
+608,
+1,
+304642,
+21
+],
+"game/leaders/1540683461486msffrixf": [
+"aa66a23a99e92399",
+"cd0a33c1e140a2ee",
+768,
+1,
+304663,
+17
+],
+"game/leaders/1540683892375gjnodenz": [
+"efff211ee99d6c08",
+"30bdd48757204e67",
+608,
+1,
+304680,
+21
+],
+"game/leaders/1542227247340kbmujrkc": [
+"8bcfc5dfd75d3b52",
+"6526e962711939ad",
+608,
+7,
+304701,
+35
+],
+"game/leaders/1542227355965znuiccrk": [
+"d3b068669ff43af4",
+"a425cc3a7597fe07",
+608,
+1,
+304736,
+35
+],
+"game/leaders/1542227900159fpftugye": [
+"b095ffb57ca03588",
+"300d1526b7867796",
+608,
+163,
+304771,
+13
+],
+"game/leaders/1542228037352eujqlsrd": [
+"85cc238537c65189",
+"49e61b6301714ce6",
+608,
+175,
+304784,
+13
+],
+"game/leaders/1542228241650xjzyqvgf": [
+"99060e3c193e25ef",
+"41059e036aaed028",
+782,
+1,
+304797,
+17
+],
+"game/leaders/1542229314824npimzlva": [
+"1b6ed2eefd6d9e39",
+"acb0d2d0146ffb7d",
+608,
+1,
+304814,
+21
+],
+"game/leaders/1542230156821nxszmshp": [
+"ce09a8f7109330df",
+"04c3fe323a32376e",
+754,
+7,
+304835,
+22
+],
+"game/leaders/1542230336813jwxkfrtz": [
+"5124158983e68bfa",
+"5ebe96910c5b364d",
+608,
+172,
+304857,
+13
+],
+"game/leaders/1542230556049frqdczlj": [
+"fda8900cd10f9b09",
+"eaad278237038e26",
+608,
+180,
+304870,
+13
+],
+"game/leaders/1542230684009earreman": [
+"8caea6b9c6b37b44",
+"003a90ce4b0ea45c",
+608,
+168,
+304883,
+13
+],
+"game/leaders/1542230778909phzknarn": [
+"a721ded87e86bc48",
+"286abb8fc1e595a4",
+608,
+177,
+304896,
+13
+],
+"game/leaders/1542230910598mytivyey": [
+"afdce2a2ed6cf42d",
+"192bd587bf5e3865",
+608,
+7,
+304909,
+27
+],
+"game/leaders/1542231020855xittjqqi": [
+"2b6ddfbc3d71500a",
+"5b889ea63925f580",
+608,
+191,
+304936,
+13
+],
+"game/leaders/1542231117544ziqpunvu": [
+"dd8cc279c1340e35",
+"9fb6d1db8627d129",
+608,
+1,
+304949,
+21
+],
+"game/leaders/1542231238957magvqkxd": [
+"bbdb0d1354e46ca1",
+"fa4b422980b81d40",
+608,
+167,
+304970,
+13
+],
+"game/leaders/1542231359274dsaqewgd": [
+"7824e9e77eb7a909",
+"aaddb4fe5e2de0c1",
+608,
+189,
+304983,
+13
+],
+"game/leaders/1542231504317kazscwjo": [
+"c609b13723cdfaa6",
+"04c27e76d8b99a7d",
+608,
+192,
+304996,
+13
+],
+"game/leaders/1542231654250lsuwzsal": [
+"bae15c8180ee1492",
+"289ace55efc00dd3",
+608,
+1,
+305009,
+21
+],
+"game/leaders/1542970472556jlbqxjuc": [
+"f1dc30754605f649",
+"54327aa642d33aec",
+774,
+1,
+305030,
+16
+],
+"game/leaders/1542970679829cbrafabk": [
+"4819823176b14ffb",
+"c5ecdc5f367977db",
+773,
+1,
+305046,
+17
+],
+"game/leaders/1542970963769frrxzusk": [
+"ea9f9047120306f7",
+"097741a953b477cb",
+764,
+1,
+305063,
+25
+],
+"game/leaders/1542971222148osbbfcez": [
+"d1389463f2567e38",
+"3898a91d1be5b778",
+774,
+9,
+305088,
+14
+],
+"game/leaders/1542971386687wjtcgztq": [
+"04409694af9b56cb",
+"e9213ae8fe5f2f33",
+780,
+1,
+305102,
+16
+],
+"game/leaders/1542971574990twjvdssx": [
+"d7ec960d5c842492",
+"cad1da3f4be8bf24",
+768,
+7,
+305118,
+27
+],
+"game/leaders/1542972095115tdmfdnoo": [
+"19fe1bcb96385bec",
+"073da6261fc01e3e",
+785,
+1,
+305145,
+17
+],
+"game/leaders/1542972171336myizyebp": [
+"1119146068a4ef6f",
+"aebefd55c6dfb281",
+785,
+1,
+305162,
+30
+],
+"game/leaders/1542972299518pqdeeznq": [
+"f1b2b7549b89cac5",
+"6e9fe25948321a1c",
+764,
+7,
+305192,
+22
+],
+"game/leaders/1542974871850mrcgytsv": [
+"ff84c81f0fb31b60",
+"c65cd5f62dd469f1",
+775,
+1,
+305214,
+16
+],
+"game/leaders/1542975021727tptibafz": [
+"26b273e598e7da65",
+"1904afac819a7493",
+772,
+7,
+305230,
+22
+],
+"game/leaders/1542975590117vapindom": [
+"3cb4056096f7c79f",
+"f2177dbd47ed6e0b",
+762,
+1,
+305252,
+16
+],
+"game/leaders/1542975881159zlxifcxv": [
+"e6b4637fd84fb80d",
+"4c4ebb5c9284893a",
+786,
+1,
+305268,
+16
+],
+"game/leaders/1544313248197zalughne": [
+"595af95a05ba7f1c",
+"a12b9d369441377f",
+767,
+22,
+305284,
+16
+],
+"game/leaders/1544313697677onerjxoi": [
+"30bfa8b1e0a9fde2",
+"1a1d5fa991a7822c",
+769,
+8,
+305300,
+16
+],
+"game/leaders/1544314560717xhplaysw": [
+"f1517479634a1a4b",
+"c973140c68bbfbf2",
+766,
+1,
+305316,
+17
+],
+"game/leaders/1545225012028iwnyuyfj": [
+"6927b20c03a62b07",
+"9be9d193c672aff4",
+781,
+1,
+305333,
+17
+],
+"game/leaders/1545226718665adhvopca": [
+"d10cdc9f641fa034",
+"243e90e99a622935",
+783,
+1,
+305350,
+17
+],
+"game/leaders/1545235675184zfzoahof": [
+"e412466a91ba10de",
+"1c00ecea19a22e1f",
+768,
+1,
+305367,
+17
+],
+"game/leaders/1545246995353muctblpt": [
+"c0822856c649f27e",
+"bfea4570a5596d73",
+786,
+1,
+305384,
+17
+],
+"game/leaders/1545249812675lkhbiivl": [
+"d94c7fcd13fdcf97",
+"a44f3db808d4d3ee",
+796,
+7,
+305401,
+22
+],
+"game/leaders/1545254330007uglaugwb": [
+"77fc9288c219c8cd",
+"4c3bcb2e2086989a",
+789,
+1,
+305423,
+17
+],
+"game/leaders/1545258159968npecufcm": [
+"79c9cefc434b6877",
+"26861fce093b71a2",
+792,
+1,
+305440,
+15
+],
+"game/leaders/1545265521142nnfnldkq": [
+"c3e599c6d7250b56",
+"8b02e6e60e47f337",
+766,
+1,
+305455,
+16
+],
+"game/leaders/1545267855659tjvwhzvb": [
+"770c1e2692a2c630",
+"393e2d6bd0477f15",
+771,
+1,
+305471,
+16
+],
+"game/leaders/1545269206699szceiutt": [
+"d8634358164b8e20",
+"3baeba121c3ec753",
+805,
+15,
+305487,
+16
+],
+"game/leaders/1615683283144taubmnce": [
+"de1c7c6467f930f0",
+"5afc0ba1cc50563b",
+757,
+7,
+305503,
+23
+],
+"game/leaders/1615684080559lcgkgwry": [
+"b36b437f5f43e9ac",
+"71e55c6822467272",
+766,
+1,
+305526,
+17
+],
+"game/leaders/1615684338693uyshzmzd": [
+"2987b3f773968e6f",
+"9e21b7486205f120",
+786,
+1,
+305543,
+17
+],
+"game/leaders/1615685000779porulnyq": [
+"b5f6b350db5d25d8",
+"81d88ee74af808c2",
+757,
+1,
+305560,
+16
+],
+"game/leaders/1615686519272rdtnbbck": [
+"ddc1c0761d2d7051",
+"92a634757d1e9c6a",
+750,
+1,
+305576,
+24
+],
+"game/leaders/1615721049920xbennpre": [
+"074699d8a0ab2ff4",
+"a37d52692757fd65",
+783,
+1,
+305600,
+16
+],
+"game/leaders/1615721107883mwirdcnf": [
+"35573e347c6266ee",
+"4ffe656f41ddfc5a",
+776,
+1,
+305616,
+16
+],
+"game/leaders/1628160919660jhzeqjjx": [
+"aabedeb9ca765f90",
+"69d9d9c16af6a2ee",
+763,
+7,
+305632,
+23
+],
+"game/leaders/1628173414430fhfqyrpt": [
+"8be5071f05b88696",
+"142a01419cde2476",
+780,
+7,
+305655,
+23
+],
+"game/leaders/1628173492207auentpat": [
+"555f57b93fd4ed5b",
+"c7f47508f7ab64d0",
+750,
+10,
+305678,
+25
+],
+"game/leaders/1631234049900dalbqogw": [
+"87b79e0114e1b9a9",
+"de2d0d78293c77c9",
+758,
+1,
+305703,
+17
+],
+"game/leaders/1631312925957lgrtoien": [
+"c97f000fcbc6ed76",
+"e3ef47720ef436ba",
+762,
+1,
+305720,
+16
+],
+"game/leaders/1649515901112bjhvecdy": [
+"15cf1a99ca00ae15",
+"f5dc08d6b2e8ccc3",
+749,
+1,
+305736,
+25
+],
+"game/leaders/1649515997617gvoizbrk": [
+"bd95f1af0e6008e3",
+"f4565c5d959d8766",
+759,
+1,
+305761,
+16
+],
+"game/leaders/1671400906376cvcyrgoj": [
+"b886e0bc6444726d",
+"c1fa07d82a0ede39",
+770,
+1,
+305777,
+17
+],
+"game/leaders/1675444541807lffhrhqg": [
+"d1d5317a75359dce",
+"445197d739b62ca0",
+608,
+7,
+305794,
+32
+],
+"game/leaders/1707504992948mxavfvie": [
+"f939582fea02a321",
+"39eeb849ac3346c9",
+750,
+1,
+305826,
+25
+],
+"game/leaders/1715372595523pusrfgkd": [
+"2b33f6605628a080",
+"3df69633a1dc8718",
+608,
+1,
+305851,
+22
+],
+"game/leaders/1715372813239qrhhspns": [
+"63c770aa4411d5e3",
+"6662591b1c40fde8",
+608,
+171,
+305873,
+13
+],
+"game/leaders/1715375128898zyccqrvz": [
+"061990a4ce2196d5",
+"c0eb9e6cab92d05a",
+608,
+1,
+305886,
+22
+],
+"game/leaders/1715376249944kqscmeso": [
+"763c87c85aad4876",
+"df7fe04dcd6f2322",
+608,
+1,
+305908,
+22
+],
+"game/leaders/1715376466825pnlzfcrr": [
+"d938b8ed4eb28920",
+"dff5988e4c6e3bea",
+753,
+8,
+305930,
+22
+],
+"game/leaders/1715461573799apmjpiwt": [
+"566d6f998b3e67d3",
+"a85420b22cdb92e9",
+608,
+155,
+305952,
+13
+],
+"game/leaders/Age_of_Civilizations": [
+"b645245549b70f41",
+"a368d2605b43e92c",
+15598,
+0,
+305965,
+916
+],
+"map/Earth/cities/cities_2.json": [
+"63db6b4c38ee5f13",
+"96aea574ad0a7ae7",
+1,
+2,
+306881,
+9518
+],
+"map/Earth/config.json": [
+"29300e76b3cbabe9",
+"61835cb015ef7c87",
+1,
+2,
+316399,
+81
+],
+"map/Earth/data/provinces/1021": [
+"814c9d939cd03663",
+"e3b3b4446773bf99",
+391,
+316,
+316480,
+461
+],
+"map/Earth/data/provinces/1022": [
+"f4ef13154436f2bd",
+"0e6284dac2bf6b74",
+391,
+300,
+316941,
+239
+],
+"map/Earth/data/provinces/1023": [
+"9fc1d5f457b37d76",
+"550625b95b2b462b",
+391,
+284,
+317180,
+497
+],
+"map/Earth/data/provinces/1024": [
+"d7986ee923476b10",
+"8b9de1d470ac2113",
+470,
+316,
+317677,
+192
+],
+"map/Earth/data/provinces/1025": [
+"dc687ae7b3e7ae99",
+"6f2891ca66251a88",
+391,
+300,
+317869,
+504
+],
+"map/Earth/data/provinces/1027": [
+"09b361f191ef0e2c",
+"13bbefb6ca279759",
+391,
+375,
+318373,
+152
+],
+"map/Earth/data/provinces/1028": [
+"a7557e85630748b5",
+"058019e5e8413808",
+391,
+199,
+318525,
+5545
+],
+"map/Earth/data/provinces/1029": [
+"ef71f953a74cebdf",
+"428a5f063e2cb9c7",
+391,
+284,
+324070,
+524
+],
+"map/Earth/data/provinces/1084": [
+"a389eacd2afaffbb",
+"3a05ce2e95d02680",
+391,
+266,
+324594,
+158
+],
+"map/Earth/data/provinces/1086": [
+"f854b6991fa9e505",
+"0f43e380c127fb18",
+469,
+330,
+324752,
+203
+],
+"map/Earth/data/provinces/1087": [
+"74bf1c03e127e8cd",
+"658f0060922de751",
+391,
+314,
+324955,
+210
+],
+"map/Earth/data/provinces/1089": [
+"407f59b74200483b",
+"a77267ac4284a43f",
+477,
+300,
+325165,
+142
+],
+"map/Earth/data/provinces/1161": [
+"c90b302801f5e2fb",
+"87e91c8a20e6a96c",
+391,
+284,
+325307,
+417
+],
+"map/Earth/data/provinces/1163": [
+"c08fa192223c27c5",
+"393719db89045622",
+469,
+268,
+325724,
+133
+],
+"map/Earth/data/provinces/1165": [
+"bcb9fdeb9d8f0fe5",
+"474c32d3ebedacf8",
+391,
+748,
+325857,
+426
+],
+"map/Earth/data/provinces/1167": [
+"cdc25eadebbd9003",
+"73a12508678249d3",
+391,
+284,
+326283,
+600
+],
+"map/Earth/data/provinces/1170": [
+"85901954a6a77d4f",
+"0ffb7307677fb5da",
+391,
+284,
+326883,
+358
+],
+"map/Earth/data/provinces/1171": [
+"8c9a4d3f64656894",
+"85a969e4c493644f",
+391,
+197,
+327241,
+1071
+],
+"map/Earth/data/provinces/1228": [
+"8b5d54f0cdaddef2",
+"379e5740ce080c8e",
+391,
+274,
+328312,
+111
+],
+"map/Earth/data/provinces/1229": [
+"395c14751e28b216",
+"9281bbe5be0bbcdb",
+391,
+8,
+328423,
+127
+],
+"map/Earth/data/provinces/1289": [
+"2ac258abffbb2cba",
+"dd6b95dcf5438ca7",
+391,
+9,
+328550,
+124
+],
+"map/Earth/data/provinces/1343": [
+"5b2462d326549862",
+"c7c4e4d8ade62fee",
+486,
+2082,
+328674,
+17
+],
+"map/Earth/data/provinces/1347": [
+"318d0dedc76305c6",
+"e9c7269283c0a184",
+494,
+1381,
+328691,
+54
+],
+"map/Earth/data/provinces/1357": [
+"3122319a78255ed1",
+"9648b5619951bc81",
+469,
+1037,
+328745,
+33
+],
+"map/Earth/data/provinces/1375": [
+"9c34acb06cf868c1",
+"7bef74041cdae8b8",
+469,
+2097,
+328778,
+19
+],
+"map/Earth/data/provinces/1443": [
+"2c6d0c98dc6e350c",
+"5482859c26ed0d20",
+477,
+1157,
+328797,
+59
+],
+"map/Earth/data/provinces/1478": [
+"231296c9ee9cb5ce",
+"e901dad4e8dff697",
+477,
+2517,
+328856,
+23
+],
+"map/Earth/data/provinces/1570": [
+"80028921a5fb20bd",
+"358610631ac064e7",
+391,
+8,
+328879,
+165
+],
+"map/Earth/data/provinces/1571": [
+"5be574435f6d3766",
+"f49e512ae0757ce2",
+485,
+813,
+329044,
+40
+],
+"map/Earth/data/provinces/1572": [
+"a54706684a966930",
+"1398e56be03bb64b",
+470,
+1889,
+329084,
+23
+],
+"map/Earth/data/provinces/1591": [
+"6bf2051139a964d8",
+"bd589b33558de553",
+469,
+686,
+329107,
+98
+],
+"map/Earth/data/provinces/1617": [
+"43c0ea0842ed0621",
+"7bc62a6b27c70d31",
+485,
+568,
+329205,
+99
+],
+"map/Earth/data/provinces/170": [
+"049dc9921ec3db4a",
+"a6ed8e266b836372",
+469,
+2018,
+329304,
+65
+],
+"map/Earth/data/provinces/1716": [
+"2500ea3fce60e3af",
+"f0ae83c88c17a443",
+469,
+622,
+329369,
+44
+],
+"map/Earth/data/provinces/1718": [
+"9209868afec81c18",
+"98c18ac760ced0d1",
+470,
+1737,
+329413,
+16
+],
+"map/Earth/data/provinces/1719": [
+"ee091d1bb8cf68aa",
+"799f9722c42cad6c",
+469,
+28,
+329429,
+184
+],
+"map/Earth/data/provinces/177": [
+"de2c5d6884a825ba",
+"1d3a83e68a3a14dd",
+470,
+3214,
+329613,
+57
+],
+"map/Earth/data/provinces/178": [
+"4740e38e8967f227",
+"b752d660c1be7def",
+391,
+24,
+329670,
+299
+],
+"map/Earth/data/provinces/179": [
+"83396fa43cfdc687",
+"581a1c3ab13e2137",
+470,
+433,
+329969,
+161
+],
+"map/Earth/data/provinces/180": [
+"e45a7f497dc2cc87",
+"a2788367beed7ea3",
+469,
+2817,
+330130,
+129
+],
+"map/Earth/data/provinces/1806": [
+"0e95cb3c30871e21",
+"9aaa4472b30b1811",
+470,
+2014,
+330259,
+80
+],
+"map/Earth/data/provinces/1837": [
+"9ad425bf31d5f58d",
+"ea150a256faac641",
+477,
+1065,
+330339,
+52
+],
+"map/Earth/data/provinces/1840": [
+"86e215cb2a07c02b",
+"799112a5f23d70ef",
+486,
+458,
+330391,
+28
+],
+"map/Earth/data/provinces/1842": [
+"02dc391cce924864",
+"8deaed29731e97b1",
+469,
+9,
+330419,
+168
+],
+"map/Earth/data/provinces/1848": [
+"f83edd010b38822f",
+"61eba0f48a692ab5",
+391,
+8,
+330587,
+157
+],
+"map/Earth/data/provinces/1894": [
+"04b88c925674cb53",
+"88e7911fe60dfb9c",
+477,
+1909,
+330744,
+23
+],
+"map/Earth/data/provinces/1975": [
+"6d7c34cf81b349f9",
+"8eb2cc97565ec7d7",
+470,
+1341,
+330767,
+149
+],
+"map/Earth/data/provinces/2002": [
+"9c518171080b0146",
+"efd96ff42597ee42",
+391,
+370,
+330916,
+102
+],
+"map/Earth/data/provinces/2039": [
+"e7c1796fd0318f4d",
+"2da0a359a7e8a8c4",
+391,
+354,
+331018,
+98
+],
+"map/Earth/data/provinces/2043": [
+"dcb4f0fb50a18ca4",
+"00a3cd39b7c623a2",
+391,
+9,
+331116,
+120
+],
+"map/Earth/data/provinces/2099": [
+"080822d97e3cb85b",
+"75777c2feef124d4",
+469,
+4285,
+331236,
+25
+],
+"map/Earth/data/provinces/2101": [
+"65a4650220c8cd5f",
+"5ce6fdd9fa34bb47",
+469,
+841,
+331261,
+56
+],
+"map/Earth/data/provinces/2102": [
+"d81106b55abeaa55",
+"3993f5cc55411466",
+391,
+396,
+331317,
+105
+],
+"map/Earth/data/provinces/2103": [
+"3e33e9f6eae3d1a7",
+"9ff0cc9f3efaae33",
+469,
+1830,
+331422,
+51
+],
+"map/Earth/data/provinces/2107": [
+"6d3cc1810219de8d",
+"6b3f0e7e2db96c7d",
+470,
+3325,
+331473,
+21
+],
+"map/Earth/data/provinces/2114": [
+"40c29a6c05a2faeb",
+"c71913906e57e69c",
+469,
+2702,
+331494,
+23
+],
+"map/Earth/data/provinces/2116": [
+"075ff4e86cc592b1",
+"be41346bedf67466",
+470,
+2958,
+331517,
+24
+],
+"map/Earth/data/provinces/212": [
+"00b3c453844eb953",
+"c49b40d2faa96e4a",
+391,
+417,
+331541,
+99
+],
+"map/Earth/data/provinces/213": [
+"58fce33789098614",
+"555ec53a97e48981",
+469,
+1682,
+331640,
+70
+],
+"map/Earth/data/provinces/214": [
+"383833e1294f3ae3",
+"5d5785066b9c713f",
+391,
+8,
+331710,
+149
+],
+"map/Earth/data/provinces/215": [
+"c7cbb7f517d978b8",
+"ec72c4b817bd2064",
+391,
+545,
+331859,
+103
+],
+"map/Earth/data/provinces/216": [
+"b4a7fa6017528c33",
+"a7f2cc4a91b327b1",
+391,
+578,
+331962,
+109
+],
+"map/Earth/data/provinces/2203": [
+"573cd5b0747af63a",
+"8593f959ccf089ef",
+477,
+918,
+332071,
+32
+],
+"map/Earth/data/provinces/2204": [
+"ee7179d77f521bd6",
+"29c46358640ce834",
+391,
+12,
+332103,
+159
+],
+"map/Earth/data/provinces/2246": [
+"567f0771545405eb",
+"a2227f133cac57d9",
+477,
+873,
+332262,
+57
+],
+"map/Earth/data/provinces/2248": [
+"38f2e997faba39c3",
+"f9c7fac688da8c7f",
+391,
+24,
+332319,
+140
+],
+"map/Earth/data/provinces/225": [
+"a2f7fd81eb273720",
+"4e156f53919e8774",
+391,
+274,
+332459,
+96
+],
+"map/Earth/data/provinces/2250": [
+"1e9c69d1fcfdc9cb",
+"fb2acf205009886c",
+391,
+12,
+332555,
+118
+],
+"map/Earth/data/provinces/2251": [
+"c435df5ca34d5a79",
+"30ec5e9ca1d8d4ed",
+469,
+790,
+332673,
+36
+],
+"map/Earth/data/provinces/226": [
+"3469d3ea1f1efbc2",
+"a506892b6a44ccd4",
+391,
+469,
+332709,
+94
+],
+"map/Earth/data/provinces/227": [
+"6b15cc4853ee77b0",
+"ffc5652026264c12",
+391,
+9,
+332803,
+125
+],
+"map/Earth/data/provinces/228": [
+"973d8ec3ac232d41",
+"9bf60bb8328e9faf",
+391,
+417,
+332928,
+97
+],
+"map/Earth/data/provinces/230": [
+"ebba7e84ae830a8f",
+"c7093f93c3e0209f",
+469,
+1093,
+333025,
+41
+],
+"map/Earth/data/provinces/233": [
+"b394810a8d7c1f53",
+"4c2276d3ab98502b",
+391,
+290,
+333066,
+85
+],
+"map/Earth/data/provinces/2336": [
+"7ffe2755d6f59a01",
+"82371ae787e8f63d",
+469,
+950,
+333151,
+88
+],
+"map/Earth/data/provinces/2337": [
+"4122a1490b6cbaec",
+"a4173194ddeceefa",
+391,
+414,
+333239,
+122
+],
+"map/Earth/data/provinces/237": [
+"7b6166505fb0d348",
+"46ef5ff38346e826",
+391,
+9,
+333361,
+93
+],
+"map/Earth/data/provinces/238": [
+"79fca55d9bc33381",
+"621a5315ed0abcbd",
+391,
+24,
+333454,
+168
+],
+"map/Earth/data/provinces/240": [
+"2314fcf1da404ba9",
+"7a96a5f77ccc36b9",
+469,
+1973,
+333622,
+23
+],
+"map/Earth/data/provinces/2442": [
+"75913a6193899cad",
+"887d51a76b979c18",
+469,
+6318,
+333645,
+25
+],
+"map/Earth/data/provinces/2444": [
+"0c3bc0b515a4eb90",
+"f523ec29ceaa2e4f",
+469,
+665,
+333670,
+77
+],
+"map/Earth/data/provinces/2445": [
+"e226ba9aac13db47",
+"92b5336f7a8b013b",
+391,
+497,
+333747,
+118
+],
+"map/Earth/data/provinces/2461": [
+"57b83912941da274",
+"29ea412f99331dad",
+469,
+3078,
+333865,
+25
+],
+"map/Earth/data/provinces/2489": [
+"71f76da6af4f09b7",
+"101c7cad04670fdc",
+470,
+682,
+333890,
+98
+],
+"map/Earth/data/provinces/2492": [
+"fbbb69f75c868804",
+"92153dd13ec3e8ae",
+469,
+9,
+333988,
+196
+],
+"map/Earth/data/provinces/2493": [
+"9d5c979eebf3350c",
+"d895c241828cd81e",
+469,
+857,
+334184,
+80
+],
+"map/Earth/data/provinces/2494": [
+"9640041444708d0a",
+"84f5f8a98df0a44d",
+469,
+9,
+334264,
+156
+],
+"map/Earth/data/provinces/2535": [
+"0feb2b1f26e3f3dd",
+"189e902f8499b9ea",
+391,
+401,
+334420,
+78
+],
+"map/Earth/data/provinces/2569": [
+"38a1930617c123cc",
+"b95e405af0f51fe6",
+469,
+5970,
+334498,
+22
+],
+"map/Earth/data/provinces/2607": [
+"dd0c1e9fb9aa36d4",
+"a311525c784e7266",
+391,
+866,
+334520,
+116
+],
+"map/Earth/data/provinces/2608": [
+"eef634f1cf428d6c",
+"54fffd462a39937c",
+469,
+622,
+334636,
+161
+],
+"map/Earth/data/provinces/2613": [
+"d889e358e675a089",
+"600dd8030f7c7b1c",
+477,
+2149,
+334797,
+25
+],
+"map/Earth/data/provinces/2614": [
+"89935eb99f20eddc",
+"d807d6dd497ac861",
+391,
+322,
+334822,
+90
+],
+"map/Earth/data/provinces/2615": [
+"1d25d342952277c1",
+"1b5f505de6069a4e",
+391,
+9,
+334912,
+153
+],
+"map/Earth/data/provinces/2618": [
+"ea14a076c4546245",
+"d5278a26fe35f14b",
+391,
+12,
+335065,
+202
+],
+"map/Earth/data/provinces/2622": [
+"4d1fd779064429de",
+"124fe3755fee291a",
+470,
+3487,
+335267,
+16
+],
+"map/Earth/data/provinces/2623": [
+"c39956ef5f7b9093",
+"59308f09a9f3e959",
+391,
+203,
+335283,
+401
+],
+"map/Earth/data/provinces/2629": [
+"77edeb514f11a081",
+"cd28eb1136b0af6a",
+493,
+3114,
+335684,
+17
+],
+"map/Earth/data/provinces/2636": [
+"52a43547d21dc184",
+"61d7cdad955eeabe",
+391,
+397,
+335701,
+75
+],
+"map/Earth/data/provinces/2643": [
+"05a9eb22ad06445a",
+"5500377bbbadb6cc",
+485,
+9,
+335776,
+182
+],
+"map/Earth/data/provinces/2644": [
+"641a93987ab1c870",
+"3710f5852e5cc8e0",
+391,
+465,
+335958,
+113
+],
+"map/Earth/data/provinces/2647": [
+"770850bfab5890d7",
+"31cbd44728307dfc",
+477,
+562,
+336071,
+88
+],
+"map/Earth/data/provinces/2694": [
+"cf5d5e4309722f0b",
+"d6dbcdaf402d2d57",
+391,
+24,
+336159,
+169
+],
+"map/Earth/data/provinces/2695": [
+"e2fe7c863d0b60a9",
+"3a9ecc84e4e4f998",
+469,
+309,
+336328,
+58
+],
+"map/Earth/data/provinces/2696": [
+"0f75e53cea53b601",
+"eca4315b6e6f07a9",
+469,
+1926,
+336386,
+23
+],
+"map/Earth/data/provinces/2697": [
+"b8a678bd44a55dcb",
+"36f399c3eae9b74b",
+391,
+24,
+336409,
+131
+],
+"map/Earth/data/provinces/2698": [
+"940093bff7cebff9",
+"aa63bc963061933b",
+391,
+9,
+336540,
+127
+],
+"map/Earth/data/provinces/2699": [
+"5d471942ab536acb",
+"dff8be7942abcab6",
+391,
+482,
+336667,
+87
+],
+"map/Earth/data/provinces/2701": [
+"485a9d700ebb0446",
+"2e201da8c6d039ce",
+391,
+625,
+336754,
+110
+],
+"map/Earth/data/provinces/2702": [
+"369e4462885115ce",
+"e981448d481ad7ca",
+391,
+9,
+336864,
+173
+],
+"map/Earth/data/provinces/2742": [
+"71bfa9a4334242f0",
+"ebba3cbbcdd4610b",
+478,
+905,
+337037,
+68
+],
+"map/Earth/data/provinces/2851": [
+"e4d8cf8233f1727d",
+"c44a95329723f3c3",
+391,
+9,
+337105,
+103
+],
+"map/Earth/data/provinces/2852": [
+"f4132ea15afb0b35",
+"e612652ba92e7c15",
+469,
+602,
+337208,
+81
+],
+"map/Earth/data/provinces/2853": [
+"556018f6a895449f",
+"3613c42ec0676ab9",
+391,
+9,
+337289,
+184
+],
+"map/Earth/data/provinces/2888": [
+"c2123e19f9c4522f",
+"45d447b8f5807d71",
+391,
+9,
+337473,
+144
+],
+"map/Earth/data/provinces/2891": [
+"91a27634419efd80",
+"eadab316540c2c46",
+391,
+202,
+337617,
+150
+],
+"map/Earth/data/provinces/2893": [
+"2436de0201644c2f",
+"e1426e7479656bd3",
+470,
+337,
+337767,
+177
+],
+"map/Earth/data/provinces/2894": [
+"900283f9191a8850",
+"a75b365bfc61007c",
+391,
+9,
+337944,
+187
+],
+"map/Earth/data/provinces/2979": [
+"ac054ce495edd3e9",
+"dba5a23163de2ac6",
+485,
+1037,
+338131,
+90
+],
+"map/Earth/data/provinces/2981": [
+"f880305cc5e9c4b2",
+"4929b782e42b0864",
+391,
+9,
+338221,
+110
+],
+"map/Earth/data/provinces/2982": [
+"173dcb185a2b988e",
+"21ecdd64770f0f96",
+391,
+8,
+338331,
+204
+],
+"map/Earth/data/provinces/2994": [
+"155e59de3ac5283d",
+"a378ee870a91b804",
+391,
+13,
+338535,
+138
+],
+"map/Earth/data/provinces/3001": [
+"1b4e47435445943d",
+"5d1b97c59deb7aa3",
+470,
+670,
+338673,
+58
+],
+"map/Earth/data/provinces/3003": [
+"5c8ef8391d2caebc",
+"4d24952f5de1cf4d",
+469,
+893,
+338731,
+53
+],
+"map/Earth/data/provinces/3004": [
+"606d7944e88dfe95",
+"7ade2a5d095e0d1b",
+391,
+9,
+338784,
+148
+],
+"map/Earth/data/provinces/3005": [
+"c266ef21a1263857",
+"579afc9ca7c7aad7",
+391,
+9,
+338932,
+379
+],
+"map/Earth/data/provinces/3028": [
+"5f9685923e58f556",
+"bb76e3e302b0f6e6",
+391,
+24,
+339311,
+170
+],
+"map/Earth/data/provinces/3089": [
+"a933e06be1922452",
+"e4a6697172e8ae64",
+391,
+3509,
+339481,
+28
+],
+"map/Earth/data/provinces/3090": [
+"1acd09387cce609e",
+"710282912ab44535",
+391,
+533,
+339509,
+137
+],
+"map/Earth/data/provinces/3091": [
+"b2608c1fa6b53e82",
+"c4725fa4a334a0ca",
+391,
+4015,
+339646,
+30
+],
+"map/Earth/data/provinces/3092": [
+"bd5902fabf8193b6",
+"8443a6ca1530f4fb",
+333,
+9,
+339676,
+225
+],
+"map/Earth/data/provinces/3098": [
+"e7a3340fcc8bc60b",
+"615ac98438b2f93d",
+391,
+9,
+339901,
+253
+],
+"map/Earth/data/provinces/3099": [
+"14383c4ca985c7d2",
+"2be196d02b1a1f30",
+469,
+24,
+340154,
+311
+],
+"map/Earth/data/provinces/3126": [
+"2bc668ae77e91698",
+"c87e8f12c197d0fe",
+477,
+218,
+340465,
+151
+],
+"map/Earth/data/provinces/3138": [
+"23aa5090220b3a27",
+"d46f35f3001daa9c",
+391,
+9,
+340616,
+85
+],
+"map/Earth/data/provinces/3155": [
+"2747f95ae2a312df",
+"b68fedc751b65bb0",
+469,
+9,
+340701,
+140
+],
+"map/Earth/data/provinces/3157": [
+"5e379bbeb6e5f1cf",
+"da4b08709ff79620",
+469,
+749,
+340841,
+89
+],
+"map/Earth/data/provinces/3158": [
+"82317ade869d151c",
+"8f350bcb0e22177a",
+469,
+625,
+340930,
+81
+],
+"map/Earth/data/provinces/3159": [
+"430393fc8ef6df62",
+"7522f7abe0d73541",
+485,
+1105,
+341011,
+93
+],
+"map/Earth/data/provinces/3160": [
+"e417df4393979cc3",
+"6662a271fbde7c22",
+469,
+1655,
+341104,
+18
+],
+"map/Earth/data/provinces/3165": [
+"109599f14167c493",
+"7bda6f974709b233",
+391,
+218,
+341122,
+268
+],
+"map/Earth/data/provinces/3172": [
+"b7e4b91eb41b9298",
+"be3fc5bd9ea60998",
+469,
+24,
+341390,
+404
+],
+"map/Earth/data/provinces/3224": [
+"eb6d641c682c5565",
+"aa41d7fc8d0ce0a0",
+469,
+1781,
+341794,
+17
+],
+"map/Earth/data/provinces/3238": [
+"e566a655dc613e28",
+"cf5cdd042bcfb35c",
+477,
+3318,
+341811,
+18
+],
+"map/Earth/data/provinces/3239": [
+"73a0f3681f2b4cd2",
+"36a507b1c0977dec",
+469,
+3174,
+341829,
+27
+],
+"map/Earth/data/provinces/3240": [
+"4b4e051a6e5c32b9",
+"24c32478231144a3",
+391,
+562,
+341856,
+166
+],
+"map/Earth/data/provinces/3241": [
+"dd6bf21936ce5edb",
+"5560a30742729ffc",
+469,
+203,
+342022,
+148
+],
+"map/Earth/data/provinces/3280": [
+"c247716a9d6e04f3",
+"3202ef281ab8e149",
+470,
+369,
+342170,
+106
+],
+"map/Earth/data/provinces/3331": [
+"bdec919ecb640260",
+"2e324a26f28efe09",
+477,
+203,
+342276,
+151
+],
+"map/Earth/data/provinces/3332": [
+"cfe8023f05febde3",
+"acaa8812e059798a",
+391,
+9,
+342427,
+298
+],
+"map/Earth/data/provinces/3350": [
+"04dc09e4e1351c49",
+"fd2d7808dbee33db",
+333,
+220,
+342725,
+480
+],
+"map/Earth/data/provinces/3351": [
+"d3d2a986816eed7f",
+"da5279ae71d0ba5c",
+391,
+24,
+343205,
+255
+],
+"map/Earth/data/provinces/3352": [
+"3d7401b5b810a18b",
+"0a3e173887cc721a",
+391,
+801,
+343460,
+343
+],
+"map/Earth/data/provinces/3353": [
+"790982fb48ac642a",
+"2a9e88a247e1eb41",
+391,
+218,
+343803,
+379
+],
+"map/Earth/data/provinces/3354": [
+"64377338b310947c",
+"1357a90000ee015d",
+391,
+24,
+344182,
+403
+],
+"map/Earth/data/provinces/3356": [
+"6bffe29061c6f152",
+"c470074c6f91bc9f",
+391,
+24,
+344585,
+355
+],
+"map/Earth/data/provinces/3357": [
+"5810873277fe164e",
+"14321ddea9294cbc",
+477,
+24,
+344940,
+263
+],
+"map/Earth/data/provinces/3358": [
+"75286aaafb8b5e29",
+"2c9e3e520df1ff19",
+391,
+24,
+345203,
+362
+],
+"map/Earth/data/provinces/3360": [
+"e6da34d2309a254d",
+"1a6a82bfae55e3c7",
+391,
+24,
+345565,
+278
+],
+"map/Earth/data/provinces/3361": [
+"83de5008d2a56e5f",
+"c6c7ff895ab8731f",
+391,
+324,
+345843,
+146
+],
+"map/Earth/data/provinces/3362": [
+"27f905fe03d37d92",
+"2bc4b2aad7f0c032",
+391,
+24,
+345989,
+259
+],
+"map/Earth/data/provinces/3363": [
+"0d4a49b8300de464",
+"57fa04f501edc50a",
+391,
+945,
+346248,
+341
+],
+"map/Earth/data/provinces/3364": [
+"561a04f155ea0827",
+"45ffe8fb9eb120ba",
+391,
+24,
+346589,
+209
+],
+"map/Earth/data/provinces/3365": [
+"db2e9152a3f857db",
+"d87543da4c8e5037",
+470,
+498,
+346798,
+96
+],
+"map/Earth/data/provinces/3366": [
+"43bc8556a3de2faa",
+"5ae2259e531aadb8",
+391,
+203,
+346894,
+152
+],
+"map/Earth/data/provinces/3367": [
+"4d710511850d0557",
+"77b6be39e682e182",
+391,
+24,
+347046,
+356
+],
+"map/Earth/data/provinces/3369": [
+"c902d2213ab0aece",
+"4c248e7bfa761ca2",
+469,
+203,
+347402,
+115
+],
+"map/Earth/data/provinces/3373": [
+"edb9aa317d595b16",
+"88c2c7b752db44ee",
+469,
+809,
+347517,
+65
+],
+"map/Earth/data/provinces/3411": [
+"a4a135537dd8da9a",
+"9b00f2b00ad32304",
+391,
+306,
+347582,
+69
+],
+"map/Earth/data/provinces/3413": [
+"2075facee3acfa28",
+"30e7748b17779a32",
+477,
+1620,
+347651,
+19
+],
+"map/Earth/data/provinces/3520": [
+"ae6a38d37269474c",
+"a1b0b0101219fe9c",
+469,
+202,
+347670,
+117
+],
+"map/Earth/data/provinces/3765": [
+"d757a93fa1db2c79",
+"ea2d53ae9fc72a95",
+391,
+498,
+347787,
+125
+],
+"map/Earth/data/provinces/3772": [
+"59eaacf206e7d68f",
+"ea3f399b337e4919",
+391,
+203,
+347912,
+120
+],
+"map/Earth/data/provinces/3775": [
+"b200305dbbcff8b2",
+"a9d21a7ed36f144a",
+469,
+1853,
+348032,
+23
+],
+"map/Earth/data/provinces/3783": [
+"8a1df4231fc6959c",
+"2d524ca2ff27ae8f",
+391,
+433,
+348055,
+78
+],
+"map/Earth/data/provinces/3786": [
+"12f0f247f2f607a6",
+"ede8a829ea44bae3",
+391,
+9,
+348133,
+168
+],
+"map/Earth/data/provinces/3827": [
+"62ddf61623742786",
+"c8b420ca1f62bd28",
+469,
+1151,
+348301,
+24
+],
+"map/Earth/data/provinces/4038": [
+"79fd9b86412d18e5",
+"1a16ae3a15ca01c8",
+391,
+24,
+348325,
+538
+],
+"map/Earth/data/provinces/4058": [
+"208a953fec2a70af",
+"af6d47f5c0163169",
+470,
+573,
+348863,
+53
+],
+"map/Earth/data/provinces/4059": [
+"8caf0b88dab2aba3",
+"a37554f04b29209d",
+391,
+24,
+348916,
+342
+],
+"map/Earth/data/provinces/4060": [
+"268c7eefd08d2cae",
+"ef8a981c985bcbac",
+469,
+24,
+349258,
+357
+],
+"map/Earth/data/provinces/4200": [
+"294a7d60da7922cb",
+"2159366d5f93c78f",
+469,
+1365,
+349615,
+25
+],
+"map/Earth/data/provinces/4202": [
+"25ed4fdc12e72d0f",
+"b9187a310cfd7238",
+391,
+369,
+349640,
+70
+],
+"map/Earth/data/provinces/4205": [
+"581561a8cafc2f02",
+"48e5bb8c8c687c63",
+469,
+353,
+349710,
+84
+],
+"map/Earth/data/provinces/4206": [
+"4a78afd2974fa9d8",
+"44b21000dca12afd",
+469,
+218,
+349794,
+116
+],
+"map/Earth/data/provinces/4209": [
+"1483e20f89dcb4e7",
+"7de7d41f593558cc",
+469,
+1717,
+349910,
+26
+],
+"map/Earth/data/provinces/4210": [
+"300ff4ea9a40dd36",
+"d9c4566bcd49efd5",
+391,
+218,
+349936,
+121
+],
+"map/Earth/data/provinces/4211": [
+"3eaaf373ac37f8ff",
+"0599e5263d7ab976",
+469,
+1693,
+350057,
+16
+],
+"map/Earth/data/provinces/4212": [
+"b0dc8ae0142f9e6e",
+"815723fb5e4c71f3",
+469,
+322,
+350073,
+150
+],
+"map/Earth/data/provinces/4213": [
+"26a96ecd7923826f",
+"4b3cc33007fc13bc",
+391,
+433,
+350223,
+89
+],
+"map/Earth/data/provinces/4214": [
+"935209961e742b97",
+"b73d4e617c3d7877",
+469,
+203,
+350312,
+139
+],
+"map/Earth/data/provinces/4223": [
+"5bbf6038aeefba0c",
+"9e63e5f480b9b6fd",
+469,
+293,
+350451,
+67
+],
+"map/Earth/data/provinces/4224": [
+"028899952cc6c2e3",
+"26fb9e104795ce7f",
+391,
+562,
+350518,
+140
+],
+"map/Earth/data/provinces/4231": [
+"b9f8b35fe0484dec",
+"d342fedba920cabd",
+469,
+203,
+350658,
+122
+],
+"map/Earth/data/provinces/4232": [
+"68f1fb9662027bbb",
+"1f7f495cd55ceba3",
+469,
+203,
+350780,
+149
+],
+"map/Earth/data/provinces/4245": [
+"6eb98da10d1eb762",
+"dde0f5ba8df6e7a5",
+469,
+1061,
+350929,
+27
+],
+"map/Earth/data/provinces/446": [
+"503e746e5b92201e",
+"b5897d2d085cab19",
+470,
+3321,
+350956,
+20
+],
+"map/Earth/data/provinces/447": [
+"2b982324a03e2bbc",
+"1b5f587d30aff77f",
+469,
+9,
+350976,
+140
+],
+"map/Earth/data/provinces/449": [
+"d8e73f7329907271",
+"b07024f502d7730b",
+477,
+1046,
+351116,
+35
+],
+"map/Earth/data/provinces/451": [
+"924e5439eddb9c0b",
+"4ed833cf3e0b348a",
+391,
+13,
+351151,
+153
+],
+"map/Earth/data/provinces/452": [
+"0af46804a7dfcc6a",
+"a80bcd21142dcec5",
+391,
+337,
+351304,
+110
+],
+"map/Earth/data/provinces/453": [
+"857cac0effde11ae",
+"729aaaae7562b6a9",
+469,
+2482,
+351414,
+81
+],
+"map/Earth/data/provinces/456": [
+"65720734ecfa93b1",
+"fba58f697d40d0e6",
+391,
+404,
+351495,
+111
+],
+"map/Earth/data/provinces/457": [
+"2446ef5e7a244d61",
+"2e376ecb316460b4",
+391,
+372,
+351606,
+111
+],
+"map/Earth/data/provinces/476": [
+"80c521f91e6cf406",
+"9af15425b43f6290",
+391,
+501,
+351717,
+129
+],
+"map/Earth/data/provinces/478": [
+"c90bfa58c91a0d13",
+"f4d4d53b3ec27ff4",
+391,
+24,
+351846,
+295
+],
+"map/Earth/data/provinces/479": [
+"f8d46392e4a1f0af",
+"2e140085d70bc0c4",
+391,
+24,
+352141,
+403
+],
+"map/Earth/data/provinces/480": [
+"ac0f5117dcd2f121",
+"8f71b628121a76cb",
+391,
+24,
+352544,
+520
+],
+"map/Earth/data/provinces/484": [
+"c62619344ba8baf5",
+"34adbf7e1a986d25",
+470,
+24,
+353064,
+264
+],
+"map/Earth/data/provinces/485": [
+"090ff36088abc763",
+"5c90991a127903db",
+391,
+9,
+353328,
+200
+],
+"map/Earth/data/provinces/486": [
+"a132e81a7918697f",
+"456dcc2e4967e850",
+470,
+4242,
+353528,
+21
+],
+"map/Earth/data/provinces/500": [
+"eda8d54bcb808182",
+"4b631e9561520d5b",
+391,
+418,
+353549,
+142
+],
+"map/Earth/data/provinces/501": [
+"f376309d7dacff51",
+"9d677452caab1ba5",
+469,
+4901,
+353691,
+20
+],
+"map/Earth/data/provinces/507": [
+"ec493dbab828219a",
+"ffc88ba2b8b7879c",
+391,
+24,
+353711,
+420
+],
+"map/Earth/data/provinces/508": [
+"95223bc6df16870b",
+"10ee7a46e5b72370",
+391,
+24,
+354131,
+307
+],
+"map/Earth/data/provinces/509": [
+"559ef397f079e536",
+"b92e7ee938c28428",
+391,
+24,
+354438,
+450
+],
+"map/Earth/data/provinces/513": [
+"07f24261bdd60ed5",
+"e5adf928efcf1e88",
+391,
+24,
+354888,
+349
+],
+"map/Earth/data/provinces/514": [
+"3cf8e63a1566df56",
+"207608dc052b93cd",
+470,
+24,
+355237,
+198
+],
+"map/Earth/data/provinces/515": [
+"d3e8978f53218c2c",
+"73c164bf7a1de83d",
+391,
+9,
+355435,
+233
+],
+"map/Earth/data/provinces/592": [
+"45cfbf1f4b9041a1",
+"ae8b6a926c2a3607",
+469,
+6521,
+355668,
+23
+],
+"map/Earth/data/provinces/593": [
+"739e7193861df866",
+"99379f20d8e9f0b8",
+391,
+450,
+355691,
+132
+],
+"map/Earth/data/provinces/596": [
+"33d886e7af91750a",
+"b20a56895ba4455d",
+391,
+8,
+355823,
+257
+],
+"map/Earth/data/provinces/598": [
+"34f203b7c00fca24",
+"c265c2f81aa9ec2c",
+391,
+9,
+356080,
+179
+],
+"map/Earth/data/provinces/599": [
+"8781dfbc3ba9d922",
+"04dcc62b44a3ed05",
+391,
+306,
+356259,
+216
+],
+"map/Earth/data/provinces/600": [
+"407ba55c63ed2352",
+"20afb6a98f550425",
+391,
+24,
+356475,
+318
+],
+"map/Earth/data/provinces/601": [
+"ce0a0f21169b2040",
+"b281e73940d2fbbe",
+391,
+24,
+356793,
+251
+],
+"map/Earth/data/provinces/602": [
+"51c17ad8bbe376e2",
+"98ec17fa9de3dac0",
+391,
+24,
+357044,
+291
+],
+"map/Earth/data/provinces/606": [
+"86bbe405a7f27a84",
+"fbae1c5be934ab3f",
+391,
+220,
+357335,
+398
+],
+"map/Earth/data/provinces/607": [
+"d0fc435da3a817d3",
+"b0d001d3b48085a7",
+391,
+24,
+357733,
+417
+],
+"map/Earth/data/provinces/615": [
+"addede5809c962f9",
+"a7c24ffe7f00148c",
+469,
+24,
+358150,
+336
+],
+"map/Earth/data/provinces/617": [
+"77f8806a27ad4a9b",
+"9dae93a2c63451ba",
+391,
+24,
+358486,
+286
+],
+"map/Earth/data/provinces/618": [
+"cbef5eb4a441492b",
+"d2bf1d11cbcdf3d3",
+391,
+1874,
+358772,
+218
+],
+"map/Earth/data/provinces/619": [
+"65bbac1750c36fbc",
+"d5f3b8262b1c46d5",
+485,
+4649,
+358990,
+65
+],
+"map/Earth/data/provinces/620": [
+"08f1635e5c48e59d",
+"ff836d1a669e0bc6",
+391,
+24,
+359055,
+320
+],
+"map/Earth/data/provinces/621": [
+"67b7bf0d1a83aebd",
+"9cdf33bc4da8f94e",
+391,
+24,
+359375,
+333
+],
+"map/Earth/data/provinces/622": [
+"8573b57b4132764b",
+"156234442f0dfc5c",
+478,
+10276,
+359708,
+24
+],
+"map/Earth/data/provinces/861": [
+"d3b39845f57d3e07",
+"2648656008599b4a",
+391,
+24,
+359732,
+240
+],
+"map/Earth/data/provinces/902": [
+"7362161ffa762758",
+"05b851be2953ef6a",
+391,
+785,
+359972,
+142
+],
+"map/Earth/data/provinces/903": [
+"a8dfeb42f0952a5f",
+"c64d4c79d4254a76",
+333,
+24,
+360114,
+384
+],
+"map/Earth/data/provinces/904": [
+"83f61a9a88e79ff9",
+"3577cea0a1143132",
+391,
+8,
+360498,
+232
+],
+"map/Earth/data/provinces/906": [
+"730df7cad7e78652",
+"954215551defe40b",
+391,
+1217,
+360730,
+147
+],
+"map/Earth/data/provinces/907": [
+"3e4ded605aa1e740",
+"86f65be93ebc941c",
+391,
+24,
+360877,
+404
+],
+"map/Earth/data/provinces/908": [
+"82bf1907c50b1a3b",
+"b9bbc5ceb7d1ee5f",
+470,
+24,
+361281,
+539
+],
+"map/Earth/data/provinces/909": [
+"36c08d26958ab773",
+"d2c84d050ae07232",
+391,
+4081,
+361820,
+378
+],
+"map/Earth/data/provinces/910": [
+"cbbc1394f51ffc06",
+"96c258eb22ac03fc",
+470,
+20636,
+362198,
+26
+],
+"map/Earth/data/provinces/911": [
+"45fb6c9e5919d0c5",
+"c38d629921f5420e",
+470,
+220,
+362224,
+4857
+],
+"map/Earth/data/provinces/912": [
+"d782498a36c3b230",
+"3b52dfa004a64380",
+391,
+24,
+367081,
+955
+],
+"map/Earth/data/provinces/913": [
+"1a5acd8dce2f2a0e",
+"5702355068495797",
+333,
+24,
+368036,
+200
+],
+"map/Earth/data/provinces/915": [
+"9b28f9b5463b8765",
+"45f950ebe8991025",
+391,
+24,
+368236,
+646
+],
+"map/Earth/data/provinces/916": [
+"824d39a33720ec7d",
+"d8337c19a5ae0222",
+391,
+24,
+368882,
+774
+],
+"map/Earth/data/provinces/917": [
+"96a126ae9c12f935",
+"eb305d59fe7c984b",
+391,
+24,
+369656,
+439
+],
+"map/Earth/data/provinces/918": [
+"4aea6a6d46e5041e",
+"d34b4691420cff70",
+391,
+1282,
+370095,
+183
+],
+"map/Earth/data/provinces/919": [
+"314aff8175838161",
+"274acbaa00cf1dfd",
+485,
+1162,
+370278,
+77
+],
+"map/Earth/data/provinces/931": [
+"efcff2085daf7438",
+"843446b9be5f01e3",
+495,
+7336,
+370355,
+21
+],
+"map/Earth/data/provinces/932": [
+"472761aa6b5b8a25",
+"0e33bee1cdca4826",
+469,
+220,
+370376,
+85
+],
+"map/Earth/data/provinces/934": [
+"8719b6c53355ccb5",
+"84877212365ee1e6",
+391,
+199,
+370461,
+450
+],
+"map/Earth/data/provinces/935": [
+"a1ed56fc1660f3b0",
+"5ead638806fdd2cb",
+391,
+240,
+370911,
+1960
+],
+"map/Earth/data/provinces/936": [
+"b0451859ba8652c2",
+"c9ba3c6f1d408699",
+470,
+264,
+372871,
+961
+],
+"map/Earth/data/scales/provinces/1/1229": [
+"869938ed99566f32",
+"515ee1711d4346a7",
+2,
+0,
+373832,
+113
+],
+"map/Earth/data/scales/provinces/1/1289": [
+"a4df84e4e7169c65",
+"c1aa97905cf762fe",
+2,
+0,
+373945,
+92
+],
+"map/Earth/data/scales/provinces/1/1570": [
+"b6e4aba6e629aa66",
+"9859dcb91f4a293e",
+2,
+0,
+374037,
+115
+],
+"map/Earth/data/scales/provinces/1/1719": [
+"5ab8d8ec9f7598ab",
+"ebe927b683c891ff",
+2,
+0,
+374152,
+127
+],
+"map/Earth/data/scales/provinces/1/178": [
+"12a84e71b3c6b2cd",
+"3c584c83d918a129",
+4,
+0,
+374279,
+512
+],
+"map/Earth/data/scales/provinces/1/1842": [
+"d4b4100857e928aa",
+"8d0bc751366e8040",
+2,
+0,
+374791,
+123
+],
+"map/Earth/data/scales/provinces/1/1848": [
+"b5e93cc6ba4ddb1b",
+"de36211ea4a4b320",
+2,
+0,
+374914,
+92
+],
+"map/Earth/data/scales/provinces/1/2043": [
+"e1913011b4c8ac95",
+"2ce8565292c2b89a",
+2,
+0,
+375006,
+100
+],
+"map/Earth/data/scales/provinces/1/214": [
+"d2203275b9dfa55f",
+"59e412f514a353c6",
+2,
+0,
+375106,
+101
+],
+"map/Earth/data/scales/provinces/1/2204": [
+"64f4a1c4a2b58ed9",
+"43cb67b61c5be0c7",
+2,
+0,
+375207,
+109
+],
+"map/Earth/data/scales/provinces/1/2248": [
+"d5df500ec7de4b94",
+"3667b674c471dbbe",
+2,
+0,
+375316,
+121
+],
+"map/Earth/data/scales/provinces/1/2250": [
+"a3729399537f6362",
+"fd119051b03ff9d3",
+2,
+0,
+375437,
+110
+],
+"map/Earth/data/scales/provinces/1/227": [
+"e0cf91683630ab2b",
+"a96aaf8933a447da",
+2,
+0,
+375547,
+87
+],
+"map/Earth/data/scales/provinces/1/237": [
+"2bfa6633f509c126",
+"8f4f7af47182597c",
+2,
+0,
+375634,
+107
+],
+"map/Earth/data/scales/provinces/1/238": [
+"9d7c01355e8334f6",
+"c2682bce8fb1065f",
+2,
+0,
+375741,
+118
+],
+"map/Earth/data/scales/provinces/1/2492": [
+"069bc2c5ae2ac51d",
+"0b29c2d6a495b8b5",
+3,
+0,
+375859,
+148
+],
+"map/Earth/data/scales/provinces/1/2494": [
+"b5015d8967f062e3",
+"c2c2988cc774145e",
+2,
+0,
+376007,
+116
+],
+"map/Earth/data/scales/provinces/1/2615": [
+"2cf9cad3dc139e84",
+"d61b892c7be9ca4c",
+2,
+0,
+376123,
+82
+],
+"map/Earth/data/scales/provinces/1/2618": [
+"5f1b2b0637faf3a2",
+"2f1aa933cae4a239",
+3,
+0,
+376205,
+145
+],
+"map/Earth/data/scales/provinces/1/2643": [
+"4f26228ff0d908e4",
+"142fba27e672099b",
+2,
+0,
+376350,
+132
+],
+"map/Earth/data/scales/provinces/1/2694": [
+"d3a1e2bf4243f33a",
+"4efb77a08cda09ae",
+2,
+0,
+376482,
+109
+],
+"map/Earth/data/scales/provinces/1/2697": [
+"e47d187ecbe7eed1",
+"d97f585e11aa8388",
+2,
+0,
+376591,
+101
+],
+"map/Earth/data/scales/provinces/1/2698": [
+"b3ba04dea602ce7f",
+"711ada209e935529",
+2,
+0,
+376692,
+99
+],
+"map/Earth/data/scales/provinces/1/2702": [
+"9f6d4dacaebc956e",
+"7a2cd7a1895b0fd9",
+3,
+0,
+376791,
+122
+],
+"map/Earth/data/scales/provinces/1/2851": [
+"3256033d1a094187",
+"fdf9d80de3504ca0",
+2,
+0,
+376913,
+140
+],
+"map/Earth/data/scales/provinces/1/2853": [
+"db3807571be7af39",
+"ff0c51cb941ce7cf",
+2,
+0,
+377053,
+98
+],
+"map/Earth/data/scales/provinces/1/2888": [
+"78e23b880ccb54c1",
+"1fc9c5cb9fbe59c0",
+2,
+0,
+377151,
+158
+],
+"map/Earth/data/scales/provinces/1/2894": [
+"d1c6ff0072b9685f",
+"fd45ecd6fedeacc3",
+4,
+0,
+377309,
+256
+],
+"map/Earth/data/scales/provinces/1/2981": [
+"39cbd7e9e96b7d92",
+"2bc2bb89fda1f7c6",
+2,
+0,
+377565,
+129
+],
+"map/Earth/data/scales/provinces/1/2982": [
+"8910429b9f01fe69",
+"6893e22f436ea663",
+2,
+0,
+377694,
+117
+],
+"map/Earth/data/scales/provinces/1/2994": [
+"d216e19bef706c8d",
+"8ac75f824616f669",
+2,
+1,
+377811,
+79
+],
+"map/Earth/data/scales/provinces/1/3004": [
+"f44774594c91983f",
+"7cb8860955f930d6",
+3,
+0,
+377890,
+240
+],
+"map/Earth/data/scales/provinces/1/3005": [
+"7778f1977de1a18c",
+"4ba4d87a14709b06",
+3,
+0,
+378130,
+276
+],
+"map/Earth/data/scales/provinces/1/3028": [
+"40c9126c87d47be0",
+"76659fe39d43fa8b",
+5,
+0,
+378406,
+294
+],
+"map/Earth/data/scales/provinces/1/3092": [
+"8918a7bb3467a4ef",
+"85fd95c0a2695d65",
+3,
+0,
+378700,
+276
+],
+"map/Earth/data/scales/provinces/1/3098": [
+"c353592f481e9d5a",
+"861c9be4021bddf7",
+3,
+0,
+378976,
+259
+],
+"map/Earth/data/scales/provinces/1/3099": [
+"7d0476e983dc5a71",
+"4f87cf040044d85a",
+3,
+0,
+379235,
+359
+],
+"map/Earth/data/scales/provinces/1/3138": [
+"3eba09ea664ae3cb",
+"150aa27656033e85",
+2,
+0,
+379594,
+107
+],
+"map/Earth/data/scales/provinces/1/3155": [
+"78e782130a43a9ef",
+"eb759534715986ae",
+2,
+0,
+379701,
+118
+],
+"map/Earth/data/scales/provinces/1/3172": [
+"664a7bf2360dca48",
+"5ace441501c9fb28",
+4,
+0,
+379819,
+421
+],
+"map/Earth/data/scales/provinces/1/3332": [
+"5350b025735b6165",
+"530c5175636885b3",
+4,
+0,
+380240,
+301
+],
+"map/Earth/data/scales/provinces/1/3350": [
+"4c871e797d9fc910",
+"a238c6062d7a46c0",
+6,
+0,
+380541,
+384
+],
+"map/Earth/data/scales/provinces/1/3351": [
+"fe11db0da4206aca",
+"e4efd9d7f46793fb",
+3,
+0,
+380925,
+267
+],
+"map/Earth/data/scales/provinces/1/3354": [
+"19c0481b49bdd063",
+"1a13942778ab6645",
+3,
+0,
+381192,
+384
+],
+"map/Earth/data/scales/provinces/1/3356": [
+"c3140d7926156e1e",
+"565c9c04aa1e5f25",
+4,
+0,
+381576,
+355
+],
+"map/Earth/data/scales/provinces/1/3357": [
+"ba3a6f7bbd6ca2a2",
+"c52a1eb0bfb95f86",
+3,
+0,
+381931,
+297
+],
+"map/Earth/data/scales/provinces/1/3358": [
+"09cbdc3504625ca8",
+"3cdc891ca4a5eeca",
+3,
+0,
+382228,
+370
+],
+"map/Earth/data/scales/provinces/1/3360": [
+"3d63672a5980aa01",
+"cac15799d5261827",
+3,
+0,
+382598,
+379
+],
+"map/Earth/data/scales/provinces/1/3362": [
+"a59bd2cebdf8e9c1",
+"5a4d3f7cafae75a8",
+3,
+0,
+382977,
+328
+],
+"map/Earth/data/scales/provinces/1/3364": [
+"79fc280d8bbd4ade",
+"ccc14d104f2aeb1c",
+4,
+0,
+383305,
+328
+],
+"map/Earth/data/scales/provinces/1/3367": [
+"9d4e0990a7467f87",
+"9ff70ef66ae63574",
+3,
+0,
+383633,
+359
+],
+"map/Earth/data/scales/provinces/1/3786": [
+"8c075f78d9906798",
+"ed810d6b704804e1",
+2,
+0,
+383992,
+120
+],
+"map/Earth/data/scales/provinces/1/4038": [
+"c7bb129551f98b91",
+"33887d442abdd877",
+3,
+0,
+384112,
+354
+],
+"map/Earth/data/scales/provinces/1/4059": [
+"980aa9eaacb14c05",
+"ce43cdeb4c268d23",
+3,
+0,
+384466,
+451
+],
+"map/Earth/data/scales/provinces/1/4060": [
+"19d84e20129ff385",
+"a9355c13313e61e7",
+3,
+0,
+384917,
+429
+],
+"map/Earth/data/scales/provinces/1/447": [
+"354607215f3ddbfe",
+"b87291cac53dc8cb",
+2,
+0,
+385346,
+130
+],
+"map/Earth/data/scales/provinces/1/451": [
+"b2853c7d641e1141",
+"8edb9b968b957784",
+2,
+0,
+385476,
+126
+],
+"map/Earth/data/scales/provinces/1/478": [
+"424cfb061922beb4",
+"30927f4401b5bfa5",
+3,
+0,
+385602,
+404
+],
+"map/Earth/data/scales/provinces/1/479": [
+"b004112c0717dc4b",
+"db8a24440f5b88d9",
+3,
+0,
+386006,
+708
+],
+"map/Earth/data/scales/provinces/1/480": [
+"218f4d6ebb213780",
+"3fc1bdf82c80423d",
+3,
+0,
+386714,
+667
+],
+"map/Earth/data/scales/provinces/1/484": [
+"1eff99c7914bedcc",
+"bd5cf97b58e1d4c8",
+3,
+0,
+387381,
+299
+],
+"map/Earth/data/scales/provinces/1/485": [
+"b153a2038a9f73b9",
+"ff9179f72b16f153",
+3,
+0,
+387680,
+232
+],
+"map/Earth/data/scales/provinces/1/507": [
+"f8e42dc96535cfed",
+"11d544182b1f277a",
+3,
+0,
+387912,
+392
+],
+"map/Earth/data/scales/provinces/1/508": [
+"c73203da95a9c9b2",
+"97c13139b438b947",
+3,
+0,
+388304,
+369
+],
+"map/Earth/data/scales/provinces/1/509": [
+"02b43e62ff8a8596",
+"2fb2a660e8963102",
+3,
+0,
+388673,
+498
+],
+"map/Earth/data/scales/provinces/1/513": [
+"f0197d27df3a5245",
+"256c89818d4b1db4",
+3,
+0,
+389171,
+501
+],
+"map/Earth/data/scales/provinces/1/514": [
+"d32dc6fcf11aeb42",
+"7ed1b08aec986259",
+3,
+0,
+389672,
+288
+],
+"map/Earth/data/scales/provinces/1/515": [
+"23c5df81f92e0af1",
+"a8b39bfcf6b89738",
+3,
+0,
+389960,
+314
+],
+"map/Earth/data/scales/provinces/1/596": [
+"d6e61f62345721a0",
+"fa86b9d3c464920a",
+3,
+0,
+390274,
+252
+],
+"map/Earth/data/scales/provinces/1/598": [
+"570659a0dc6e5db3",
+"c054a1824ae2e790",
+2,
+0,
+390526,
+260
+],
+"map/Earth/data/scales/provinces/1/600": [
+"419b5977e7aadba6",
+"be7c2eef3ae932cd",
+3,
+0,
+390786,
+307
+],
+"map/Earth/data/scales/provinces/1/601": [
+"aa4ea96a5af5c8a0",
+"8223c8b178970078",
+3,
+0,
+391093,
+263
+],
+"map/Earth/data/scales/provinces/1/602": [
+"dc8b0fc65f8a6d10",
+"4eb59d3ccb4790a0",
+3,
+0,
+391356,
+315
+],
+"map/Earth/data/scales/provinces/1/606": [
+"0d7b22d799ab27ce",
+"6aee3706b2b558f8",
+3,
+0,
+391671,
+762
+],
+"map/Earth/data/scales/provinces/1/607": [
+"1990a74fca2023c1",
+"bcc25339de414827",
+3,
+0,
+392433,
+431
+],
+"map/Earth/data/scales/provinces/1/615": [
+"3123c69b23c040d7",
+"ad9b7200e07511dd",
+3,
+0,
+392864,
+381
+],
+"map/Earth/data/scales/provinces/1/617": [
+"91bd011cfd964e31",
+"2c749b5efe187497",
+3,
+0,
+393245,
+392
+],
+"map/Earth/data/scales/provinces/1/620": [
+"f3f85da3a88f7486",
+"ad4695fef111ed70",
+3,
+0,
+393637,
+458
+],
+"map/Earth/data/scales/provinces/1/621": [
+"a33b15bcf88adff5",
+"44ac505f865913fd",
+3,
+0,
+394095,
+784
+],
+"map/Earth/data/scales/provinces/1/861": [
+"57dfea785137abf6",
+"dfec4541fe8f2573",
+2,
+0,
+394879,
+237
+],
+"map/Earth/data/scales/provinces/1/903": [
+"882fd11c5ed592af",
+"bafa902173451db1",
+3,
+0,
+395116,
+451
+],
+"map/Earth/data/scales/provinces/1/904": [
+"9846e8680dd8777b",
+"8436dd3d28e3c3c9",
+3,
+0,
+395567,
+310
+],
+"map/Earth/data/scales/provinces/1/907": [
+"8b350c80451324e8",
+"9625bd3d55c6bc8a",
+3,
+0,
+395877,
+573
+],
+"map/Earth/data/scales/provinces/1/908": [
+"f14523699e24a57e",
+"c9f557912799e9e6",
+3,
+0,
+396450,
+1112
+],
+"map/Earth/data/scales/provinces/1/912": [
+"4e5ef9cfacb50bf4",
+"1ba0b56e58038942",
+3,
+0,
+397562,
+1839
+],
+"map/Earth/data/scales/provinces/1/913": [
+"bc5e0d79e95af149",
+"6d175299790a2689",
+4,
+0,
+399401,
+309
+],
+"map/Earth/data/scales/provinces/1/915": [
+"40478c04e06b3b9d",
+"8695f2da1b8916de",
+3,
+0,
+399710,
+563
+],
+"map/Earth/data/scales/provinces/1/916": [
+"5abb72255c5e35cc",
+"bfa9d8c459fc6608",
+4,
+0,
+400273,
+552
+],
+"map/Earth/data/scales/provinces/1/917": [
+"3ef66ff110aa3d5e",
+"cacb99b7c9ce03e8",
+3,
+0,
+400825,
+410
+],
+"map/Earth/data/scales/provinces/3/1229": [
+"4ff2e87925616e8a",
+"bb631bac67f8b48f",
+2,
+0,
+401235,
+312
+],
+"map/Earth/data/scales/provinces/3/1289": [
+"6cc848906709d1b6",
+"8b492e0d256b3252",
+3,
+0,
+401547,
+220
+],
+"map/Earth/data/scales/provinces/3/1570": [
+"7bb7193e3317612b",
+"d926bf2e226e1ed5",
+3,
+0,
+401767,
+326
+],
+"map/Earth/data/scales/provinces/3/1719": [
+"d17bdb70d38269fd",
+"30b5da182bbccbd5",
+3,
+0,
+402093,
+333
+],
+"map/Earth/data/scales/provinces/3/178": [
+"721cf373408324e2",
+"5fe7fca11a7b8a9f",
+3,
+0,
+402426,
+2048
+],
+"map/Earth/data/scales/provinces/3/1842": [
+"eb0d203aa3bc818c",
+"8c1809ce4f788b56",
+3,
+0,
+404474,
+346
+],
+"map/Earth/data/scales/provinces/3/1848": [
+"42b8c05e50280ab9",
+"3b0ad9c21861f3a7",
+3,
+0,
+404820,
+215
+],
+"map/Earth/data/scales/provinces/3/2043": [
+"f37289ed239ddc9b",
+"1a46e0e28bc532e7",
+3,
+0,
+405035,
+250
+],
+"map/Earth/data/scales/provinces/3/214": [
+"6750239dbe9c2b82",
+"329083c6fe2cd7ab",
+3,
+0,
+405285,
+239
+],
+"map/Earth/data/scales/provinces/3/2204": [
+"cab96d6d8c3bb2b1",
+"32aa0489f90de0c5",
+3,
+0,
+405524,
+280
+],
+"map/Earth/data/scales/provinces/3/2248": [
+"509d63afea0dd444",
+"2b7ef83a524fc3d4",
+3,
+0,
+405804,
+318
+],
+"map/Earth/data/scales/provinces/3/2250": [
+"8cbf78f9e592e1b6",
+"c119de84075d6567",
+3,
+0,
+406122,
+290
+],
+"map/Earth/data/scales/provinces/3/227": [
+"f00d019f0a49dcff",
+"5e09625088294b17",
+3,
+0,
+406412,
+197
+],
+"map/Earth/data/scales/provinces/3/237": [
+"5f48908738b25d83",
+"74f7675e8748b79e",
+3,
+0,
+406609,
+294
+],
+"map/Earth/data/scales/provinces/3/238": [
+"0e3a977d2b4fed57",
+"a975e6b7815fff7a",
+3,
+0,
+406903,
+310
+],
+"map/Earth/data/scales/provinces/3/2492": [
+"1715ce3cb9f107ec",
+"488189f8302fdde6",
+4,
+0,
+407213,
+453
+],
+"map/Earth/data/scales/provinces/3/2494": [
+"1ae0e14574fddb51",
+"d8a2224a0f1422d6",
+3,
+0,
+407666,
+317
+],
+"map/Earth/data/scales/provinces/3/2615": [
+"5ace1decd2ae342d",
+"392f7c66699c306f",
+3,
+0,
+407983,
+192
+],
+"map/Earth/data/scales/provinces/3/2618": [
+"3b82dec384510d14",
+"9810258b891f4582",
+4,
+0,
+408175,
+391
+],
+"map/Earth/data/scales/provinces/3/2643": [
+"1473d320b55c2bd9",
+"c16cc5788d07ce33",
+4,
+0,
+408566,
+360
+],
+"map/Earth/data/scales/provinces/3/2694": [
+"5fbc7da8d4fbcf80",
+"fe1ca895d5e4798e",
+3,
+0,
+408926,
+289
+],
+"map/Earth/data/scales/provinces/3/2697": [
+"7e98027c706e5629",
+"f7f2d005b9427910",
+2,
+0,
+409215,
+266
+],
+"map/Earth/data/scales/provinces/3/2698": [
+"1465eac6e135f2ef",
+"0a456315f57c2508",
+3,
+0,
+409481,
+239
+],
+"map/Earth/data/scales/provinces/3/2702": [
+"803c3f0c617fdaef",
+"0cb76abdf4bffff2",
+3,
+0,
+409720,
+317
+],
+"map/Earth/data/scales/provinces/3/2851": [
+"5646af8a1f6dcccf",
+"5763aedb1730f6b2",
+3,
+0,
+410037,
+414
+],
+"map/Earth/data/scales/provinces/3/2853": [
+"f960e8a61115deb7",
+"0339a0724c0c17ce",
+3,
+0,
+410451,
+255
+],
+"map/Earth/data/scales/provinces/3/2888": [
+"b7f9c88d55463df0",
+"e9c5c7fff94b9ff3",
+3,
+0,
+410706,
+481
+],
+"map/Earth/data/scales/provinces/3/2894": [
+"87a4293e823b9955",
+"10f921df03e1c72b",
+3,
+0,
+411187,
+976
+],
+"map/Earth/data/scales/provinces/3/2981": [
+"3ac6671d8836900d",
+"9b45b9bfc1eaab6c",
+3,
+0,
+412163,
+332
+],
+"map/Earth/data/scales/provinces/3/2982": [
+"1b0276149f514864",
+"c6edcf6d8b828488",
+3,
+0,
+412495,
+286
+],
+"map/Earth/data/scales/provinces/3/2994": [
+"ae1b15106ebaaaba",
+"e4a9b9e245fb8e8a",
+3,
+0,
+412781,
+198
+],
+"map/Earth/data/scales/provinces/3/3004": [
+"b1c07687ef645a1c",
+"0866b1d06d86336b",
+3,
+0,
+412979,
+898
+],
+"map/Earth/data/scales/provinces/3/3005": [
+"3181e9e7a74d968a",
+"af7561663cfa5f85",
+3,
+0,
+413877,
+913
+],
+"map/Earth/data/scales/provinces/3/3028": [
+"cb468a1bf295c786",
+"9034f7300156cc8c",
+3,
+0,
+414790,
+979
+],
+"map/Earth/data/scales/provinces/3/3092": [
+"700ca0355db667ca",
+"69f9233c5861c739",
+3,
+0,
+415769,
+1021
+],
+"map/Earth/data/scales/provinces/3/3098": [
+"ae27c1511a4f59c0",
+"05c0b7cf171bda66",
+3,
+0,
+416790,
+898
+],
+"map/Earth/data/scales/provinces/3/3099": [
+"4b0a837ba815bde5",
+"9c2941a278a0f80e",
+3,
+0,
+417688,
+1744
+],
+"map/Earth/data/scales/provinces/3/3138": [
+"76a3783cd53e065f",
+"f14f3b86cd234cc1",
+3,
+0,
+419432,
+290
+],
+"map/Earth/data/scales/provinces/3/3155": [
+"3f39b73f778594ac",
+"c374bcb48bb512cc",
+5,
+0,
+419722,
+332
+],
+"map/Earth/data/scales/provinces/3/3172": [
+"1cf5027144e21195",
+"45fed692110e2546",
+3,
+0,
+420054,
+1532
+],
+"map/Earth/data/scales/provinces/3/3332": [
+"bbb1e1e90ca62319",
+"04178eeb29c06d31",
+3,
+0,
+421586,
+956
+],
+"map/Earth/data/scales/provinces/3/3350": [
+"f0c81307deba86d1",
+"54b36700f4e459fd",
+3,
+0,
+422542,
+1880
+],
+"map/Earth/data/scales/provinces/3/3351": [
+"19d7eca521a966e2",
+"a7fddbaf81970e22",
+3,
+0,
+424422,
+943
+],
+"map/Earth/data/scales/provinces/3/3354": [
+"de33075788940c05",
+"91457bd045f976a2",
+3,
+0,
+425365,
+1837
+],
+"map/Earth/data/scales/provinces/3/3356": [
+"9f1adbc18119aa52",
+"e643f5cb5f7354c8",
+3,
+0,
+427202,
+1406
+],
+"map/Earth/data/scales/provinces/3/3357": [
+"43d558119e9f59fa",
+"00e3189d70d81c5d",
+3,
+0,
+428608,
+1163
+],
+"map/Earth/data/scales/provinces/3/3358": [
+"f10abdeab0aaf8c0",
+"a5ddbf92984f7ad7",
+3,
+0,
+429771,
+1561
+],
+"map/Earth/data/scales/provinces/3/3360": [
+"1fbe0d268363ee74",
+"1f7224211c21cfac",
+3,
+0,
+431332,
+1754
+],
+"map/Earth/data/scales/provinces/3/3362": [
+"a90ca36941d690ea",
+"0af917ac8bcdea7c",
+3,
+0,
+433086,
+1295
+],
+"map/Earth/data/scales/provinces/3/3364": [
+"87e820ab13f27252",
+"42ff2a9fd43d1e5a",
+3,
+0,
+434381,
+1042
+],
+"map/Earth/data/scales/provinces/3/3367": [
+"34b41443533327eb",
+"c53c54973b7ea30f",
+3,
+0,
+435423,
+1405
+],
+"map/Earth/data/scales/provinces/3/3786": [
+"264c308249cebceb",
+"772387a682520ba2",
+3,
+0,
+436828,
+343
+],
+"map/Earth/data/scales/provinces/3/4038": [
+"4256529ea34b0a15",
+"a066c19d105a8fab",
+3,
+0,
+437171,
+1509
+],
+"map/Earth/data/scales/provinces/3/4059": [
+"34ec868dbfaf078a",
+"9692d83b561e086e",
+3,
+0,
+438680,
+2006
+],
+"map/Earth/data/scales/provinces/3/4060": [
+"913f268b1983b6ac",
+"384e7bf7c4e1aad0",
+3,
+0,
+440686,
+2013
+],
+"map/Earth/data/scales/provinces/3/447": [
+"10facd994bab32a2",
+"eededb18b49927b9",
+3,
+0,
+442699,
+357
+],
+"map/Earth/data/scales/provinces/3/451": [
+"f1ccaffb1541f8d2",
+"4ed692fe01c4df4b",
+3,
+0,
+443056,
+338
+],
+"map/Earth/data/scales/provinces/3/478": [
+"ae2d6c05b30d8edd",
+"fe154d59b7d7c79c",
+3,
+0,
+443394,
+1241
+],
+"map/Earth/data/scales/provinces/3/479": [
+"25c2d9b8eebbe83f",
+"13a3caacdf2830fa",
+3,
+0,
+444635,
+3736
+],
+"map/Earth/data/scales/provinces/3/480": [
+"8dee484c85c39850",
+"fff152857f6af87e",
+3,
+0,
+448371,
+3274
+],
+"map/Earth/data/scales/provinces/3/484": [
+"6f01a3135f19e826",
+"b9ccf11a78b5f373",
+3,
+0,
+451645,
+1448
+],
+"map/Earth/data/scales/provinces/3/485": [
+"c3104b8ed2d81af9",
+"04e9743987644aef",
+3,
+0,
+453093,
+695
+],
+"map/Earth/data/scales/provinces/3/507": [
+"9b67f0ac2ce77f11",
+"befb352465bd7252",
+4,
+0,
+453788,
+1749
+],
+"map/Earth/data/scales/provinces/3/508": [
+"88062405af5e0d4e",
+"a607ff78f292269d",
+3,
+0,
+455537,
+1268
+],
+"map/Earth/data/scales/provinces/3/509": [
+"b72587f99092a217",
+"4c7dccb55d688b83",
+4,
+0,
+456805,
+2036
+],
+"map/Earth/data/scales/provinces/3/513": [
+"7b19ba5d8f67103b",
+"23f0e34af4e83578",
+3,
+0,
+458841,
+2152
+],
+"map/Earth/data/scales/provinces/3/514": [
+"231d1d0e48c7817f",
+"5e30be80f1c62566",
+3,
+0,
+460993,
+1099
+],
+"map/Earth/data/scales/provinces/3/515": [
+"f9946aa903900bd6",
+"26b4d28d1411bdcb",
+3,
+0,
+462092,
+1238
+],
+"map/Earth/data/scales/provinces/3/596": [
+"6bac6bb827dbc81a",
+"b506563658de7046",
+3,
+0,
+463330,
+892
+],
+"map/Earth/data/scales/provinces/3/598": [
+"91e623a7234e2dfe",
+"bb246c2215996ff3",
+3,
+0,
+464222,
+872
+],
+"map/Earth/data/scales/provinces/3/600": [
+"d7c917f47ca042ee",
+"c4159335352ad6ff",
+3,
+0,
+465094,
+1322
+],
+"map/Earth/data/scales/provinces/3/601": [
+"1e23cfa592da74e1",
+"60fe496675f8ce2a",
+3,
+0,
+466416,
+912
+],
+"map/Earth/data/scales/provinces/3/602": [
+"f43f9899c728360f",
+"81098ea73f3e9a76",
+3,
+0,
+467328,
+1002
+],
+"map/Earth/data/scales/provinces/3/606": [
+"e701608c3bede810",
+"a5ccbba4eb3261f8",
+3,
+0,
+468330,
+3220
+],
+"map/Earth/data/scales/provinces/3/607": [
+"21e89e9d4df1e52c",
+"9eb9ca76773406e0",
+3,
+0,
+471550,
+1989
+],
+"map/Earth/data/scales/provinces/3/615": [
+"c388b6a5b37512f6",
+"404e6b39875c97f1",
+3,
+0,
+473539,
+1584
+],
+"map/Earth/data/scales/provinces/3/617": [
+"af4f49719d394437",
+"5fb156010230d352",
+3,
+0,
+475123,
+1796
+],
+"map/Earth/data/scales/provinces/3/620": [
+"18bda3247a3cbaf3",
+"192cc4ad97102ad3",
+3,
+0,
+476919,
+1708
+],
+"map/Earth/data/scales/provinces/3/621": [
+"eedcf3245686131b",
+"c0bbab7a4ab42872",
+4,
+0,
+478627,
+3259
+],
+"map/Earth/data/scales/provinces/3/861": [
+"e2b0f3d430f57e40",
+"6a1334e5f1e1131b",
+3,
+0,
+481886,
+734
+],
+"map/Earth/data/scales/provinces/3/903": [
+"8a6dfcb281ce60ff",
+"8a525ac19ba674e2",
+3,
+0,
+482620,
+2260
+],
+"map/Earth/data/scales/provinces/3/904": [
+"3317d4b980d8dc5c",
+"3cdffc1eaa823836",
+3,
+0,
+484880,
+1200
+],
+"map/Earth/data/scales/provinces/3/907": [
+"39c56762ffe88e41",
+"323b44ea0f618df4",
+3,
+0,
+486080,
+2605
+],
+"map/Earth/data/scales/provinces/3/908": [
+"7e3e29865818d6a8",
+"9c090809703f0249",
+3,
+0,
+488685,
+4868
+],
+"map/Earth/data/scales/provinces/3/912": [
+"73d16ab6c2078b38",
+"4c879ec3e9036919",
+4,
+0,
+493553,
+8151
+],
+"map/Earth/data/scales/provinces/3/913": [
+"dd8a5c4ed5acac3e",
+"961b37dbc1500233",
+3,
+0,
+501704,
+1249
+],
+"map/Earth/data/scales/provinces/3/915": [
+"e79b0b113776ecc8",
+"17e2ca13ae41df56",
+3,
+0,
+502953,
+2770
+],
+"map/Earth/data/scales/provinces/3/916": [
+"1dc36b08a96d8602",
+"62c5133c31bce379",
+3,
+0,
+505723,
+2617
+],
+"map/Earth/data/scales/provinces/3/917": [
+"1d983d74553383d2",
+"0bbd151eb5ca611b",
+3,
+0,
+508340,
+1856
+],
+"map/Earth/data/scales/provinces/4/1229": [
+"b418e96a2bc84e09",
+"79b4b6a38fa3bfc7",
+3,
+0,
+510196,
+415
+],
+"map/Earth/data/scales/provinces/4/1289": [
+"74770909d4de91fc",
+"75c6689bdd7a9f72",
+3,
+0,
+510611,
+302
+],
+"map/Earth/data/scales/provinces/4/1570": [
+"e33b11f65c18d186",
+"4efdc712e11c4be4",
+3,
+0,
+510913,
+446
+],
+"map/Earth/data/scales/provinces/4/1719": [
+"64e9d4b3ccac93eb",
+"91db3473c0124c38",
+3,
+0,
+511359,
+449
+],
+"map/Earth/data/scales/provinces/4/178": [
+"2a1d4d310e016e04",
+"148c02b52ac0e913",
+3,
+0,
+511808,
+3013
+],
+"map/Earth/data/scales/provinces/4/1842": [
+"5acd99da81fe9717",
+"ae4a7d42bb89a6f9",
+2,
+0,
+514821,
+460
+],
+"map/Earth/data/scales/provinces/4/1848": [
+"09ab5807a66fc4c9",
+"cd0c8ef4412b49e4",
+3,
+0,
+515281,
+275
+],
+"map/Earth/data/scales/provinces/4/2043": [
+"d17f629db80273c9",
+"78de4aae07b8d7ba",
+3,
+0,
+515556,
+329
+],
+"map/Earth/data/scales/provinces/4/214": [
+"3da3a8f4a28c11a3",
+"c253e10b626d2ab0",
+3,
+0,
+515885,
+317
+],
+"map/Earth/data/scales/provinces/4/2204": [
+"4f86a6d2c71225e9",
+"b454791de3b765a1",
+3,
+0,
+516202,
+352
+],
+"map/Earth/data/scales/provinces/4/2248": [
+"7ba9ccac31c04f71",
+"27283d104ccbdb1a",
+3,
+0,
+516554,
+403
+],
+"map/Earth/data/scales/provinces/4/2250": [
+"51519ea35ddaa671",
+"b4c9f6589dae7d34",
+3,
+0,
+516957,
+382
+],
+"map/Earth/data/scales/provinces/4/227": [
+"ffef771c2b8b8e8f",
+"efa0837d0e16337c",
+3,
+0,
+517339,
+269
+],
+"map/Earth/data/scales/provinces/4/237": [
+"e6d3019c16bf0aa3",
+"4d39d0c7fe13a30b",
+3,
+0,
+517608,
+385
+],
+"map/Earth/data/scales/provinces/4/238": [
+"779408bcbe6f5cdd",
+"443eb9426a13d9b2",
+4,
+0,
+517993,
+395
+],
+"map/Earth/data/scales/provinces/4/2492": [
+"ddd0eaae00977333",
+"8f02540532977127",
+3,
+0,
+518388,
+599
+],
+"map/Earth/data/scales/provinces/4/2494": [
+"1e4446358d3d4ada",
+"a5524454ae5b0217",
+3,
+0,
+518987,
+458
+],
+"map/Earth/data/scales/provinces/4/2615": [
+"c86d3bde8b767c94",
+"edc5259c7efd5b86",
+3,
+0,
+519445,
+239
+],
+"map/Earth/data/scales/provinces/4/2618": [
+"89241d1a62cc95c8",
+"98ff9c6a7e2718c3",
+3,
+0,
+519684,
+519
+],
+"map/Earth/data/scales/provinces/4/2643": [
+"065ffcde8677dc9a",
+"204869a6ed09d4f0",
+3,
+0,
+520203,
+507
+],
+"map/Earth/data/scales/provinces/4/2694": [
+"8139f7c00df848a8",
+"fb9f52ca97d09b1f",
+3,
+0,
+520710,
+390
+],
+"map/Earth/data/scales/provinces/4/2697": [
+"6e029feb0acac221",
+"2cc1a289adbf58fe",
+3,
+0,
+521100,
+345
+],
+"map/Earth/data/scales/provinces/4/2698": [
+"8814da91519050d0",
+"7bc989a66bd9f84e",
+3,
+0,
+521445,
+325
+],
+"map/Earth/data/scales/provinces/4/2702": [
+"3161ce776a404575",
+"5ecd8d665d897430",
+3,
+0,
+521770,
+408
+],
+"map/Earth/data/scales/provinces/4/2851": [
+"9ed246dc00e8470e",
+"d1b0e41983d80740",
+3,
+0,
+522178,
+551
+],
+"map/Earth/data/scales/provinces/4/2853": [
+"2af1636007ca4628",
+"658a8dcba6bee07c",
+3,
+0,
+522729,
+342
+],
+"map/Earth/data/scales/provinces/4/2888": [
+"3910ca92f0cd8ca1",
+"f0d1c24b7803ffb0",
+3,
+0,
+523071,
+621
+],
+"map/Earth/data/scales/provinces/4/2894": [
+"502fc8690f5d93eb",
+"1609ccdd8e37f524",
+3,
+0,
+523692,
+1565
+],
+"map/Earth/data/scales/provinces/4/2981": [
+"6383e28a049c7625",
+"3886d6e49dddab56",
+3,
+0,
+525257,
+451
+],
+"map/Earth/data/scales/provinces/4/2982": [
+"f702677f160abd88",
+"5bb1d6d7de32ad24",
+3,
+0,
+525708,
+404
+],
+"map/Earth/data/scales/provinces/4/2994": [
+"e253f5eb775e5122",
+"4df96c843779d078",
+3,
+0,
+526112,
+273
+],
+"map/Earth/data/scales/provinces/4/3004": [
+"c9ade3cceb5c9a9e",
+"6d172b2814131bdd",
+3,
+0,
+526385,
+1611
+],
+"map/Earth/data/scales/provinces/4/3005": [
+"eaf14d59be367a19",
+"1467d527b44e90c1",
+3,
+0,
+527996,
+1333
+],
+"map/Earth/data/scales/provinces/4/3028": [
+"ec5bca9fae99cd19",
+"af979656ef750675",
+3,
+0,
+529329,
+1852
+],
+"map/Earth/data/scales/provinces/4/3092": [
+"3fed343c1120af1d",
+"d2171a7f2779feeb",
+3,
+0,
+531181,
+1441
+],
+"map/Earth/data/scales/provinces/4/3098": [
+"f69a6a236f9814e6",
+"f56ebe9fa198e4ec",
+3,
+0,
+532622,
+1336
+],
+"map/Earth/data/scales/provinces/4/3099": [
+"8b8b420331f592a4",
+"078972cd59edfcb0",
+3,
+0,
+533958,
+2511
+],
+"map/Earth/data/scales/provinces/4/3138": [
+"34459cc696790a8a",
+"4280cd1ebdf28315",
+3,
+0,
+536469,
+374
+],
+"map/Earth/data/scales/provinces/4/3155": [
+"14d5994329f80933",
+"f6c632cffe3afa7b",
+3,
+0,
+536843,
+440
+],
+"map/Earth/data/scales/provinces/4/3172": [
+"53f117ef75595613",
+"7e2eeec99df783af",
+3,
+0,
+537283,
+2311
+],
+"map/Earth/data/scales/provinces/4/3332": [
+"b0650e858544c3c4",
+"a322b49080ca20e8",
+3,
+0,
+539594,
+1383
+],
+"map/Earth/data/scales/provinces/4/3350": [
+"081554acdc949a9b",
+"d72def1696a8b4ab",
+4,
+0,
+540977,
+2654
+],
+"map/Earth/data/scales/provinces/4/3351": [
+"5e020e6a431b5346",
+"c179dd2fb7da0420",
+3,
+0,
+543631,
+1303
+],
+"map/Earth/data/scales/provinces/4/3354": [
+"c52362b664bf4175",
+"54c657ad1bf1dc14",
+3,
+0,
+544934,
+2600
+],
+"map/Earth/data/scales/provinces/4/3356": [
+"decda19577dbcf2c",
+"c96680c95a6cd911",
+3,
+0,
+547534,
+2273
+],
+"map/Earth/data/scales/provinces/4/3357": [
+"c69499098be9c640",
+"86e2a3c5b070e408",
+3,
+0,
+549807,
+1838
+],
+"map/Earth/data/scales/provinces/4/3358": [
+"f2855c170ae6777e",
+"2f5f4ff9dd558133",
+3,
+0,
+551645,
+2289
+],
+"map/Earth/data/scales/provinces/4/3360": [
+"23fd73a73eb744cb",
+"352f002d20c6ebf5",
+3,
+0,
+553934,
+2756
+],
+"map/Earth/data/scales/provinces/4/3362": [
+"c1d544de60b3bc5c",
+"be11255283627d16",
+3,
+0,
+556690,
+1974
+],
+"map/Earth/data/scales/provinces/4/3364": [
+"026e6ea741fc7f9f",
+"0c381a0a9cefd0fd",
+3,
+0,
+558664,
+1558
+],
+"map/Earth/data/scales/provinces/4/3367": [
+"1a15c521aa77b5a7",
+"579b17dc4e1d3aa9",
+3,
+0,
+560222,
+2184
+],
+"map/Earth/data/scales/provinces/4/3786": [
+"ee6624a5f68b3306",
+"94188c5bf0fee1e7",
+3,
+0,
+562406,
+458
+],
+"map/Earth/data/scales/provinces/4/4038": [
+"53446568181059a8",
+"813f270c6f76ceef",
+3,
+0,
+562864,
+2146
+],
+"map/Earth/data/scales/provinces/4/4059": [
+"7a7af744a2e03364",
+"1d44c93ec07388d3",
+3,
+0,
+565010,
+2755
+],
+"map/Earth/data/scales/provinces/4/4060": [
+"92d84a24c29f2b89",
+"d646fd1fb8b58180",
+3,
+0,
+567765,
+3082
+],
+"map/Earth/data/scales/provinces/4/447": [
+"b431d4671f696ede",
+"85d3847a540ae917",
+3,
+0,
+570847,
+476
+],
+"map/Earth/data/scales/provinces/4/451": [
+"3c73b3e08e5cee55",
+"2539fd75f84a9ff7",
+3,
+0,
+571323,
+444
+],
+"map/Earth/data/scales/provinces/4/478": [
+"680a7ba5edb6fce3",
+"8cdd3a1eb6f306f4",
+3,
+0,
+571767,
+2502
+],
+"map/Earth/data/scales/provinces/4/479": [
+"3bbb94c8983d2d3e",
+"008933d4bff48ec1",
+3,
+0,
+574269,
+5267
+],
+"map/Earth/data/scales/provinces/4/480": [
+"629611314f96dbef",
+"3b29aa06118ddb03",
+3,
+0,
+579536,
+4501
+],
+"map/Earth/data/scales/provinces/4/484": [
+"d57fa2a4d02b4fd5",
+"a2e6cecd490ca1e7",
+3,
+0,
+584037,
+2110
+],
+"map/Earth/data/scales/provinces/4/485": [
+"d5377a9c9126408f",
+"c232c4d2c610fb82",
+5,
+0,
+586147,
+1178
+],
+"map/Earth/data/scales/provinces/4/507": [
+"a5fe4e4f16f47917",
+"3802574cc384aa89",
+4,
+0,
+587325,
+2487
+],
+"map/Earth/data/scales/provinces/4/508": [
+"da9c3cb835d89188",
+"f5bb4568222df327",
+3,
+0,
+589812,
+2021
+],
+"map/Earth/data/scales/provinces/4/509": [
+"b4db829b087fba68",
+"f2c7349e601d4653",
+3,
+0,
+591833,
+2974
+],
+"map/Earth/data/scales/provinces/4/513": [
+"1c7571205c3d2763",
+"85d63f5d56a97053",
+3,
+0,
+594807,
+3012
+],
+"map/Earth/data/scales/provinces/4/514": [
+"3322d9ce2c47c937",
+"f35c4a967f033be2",
+3,
+0,
+597819,
+1881
+],
+"map/Earth/data/scales/provinces/4/515": [
+"bf30be8b34f496c7",
+"befc0addba35b2fe",
+3,
+0,
+599700,
+1654
+],
+"map/Earth/data/scales/provinces/4/596": [
+"da3d41226a921506",
+"cce31d0c362b1165",
+3,
+0,
+601354,
+1328
+],
+"map/Earth/data/scales/provinces/4/598": [
+"7188ffd57aabefd8",
+"9ab6fc34b0465903",
+3,
+0,
+602682,
+1311
+],
+"map/Earth/data/scales/provinces/4/600": [
+"8067305e1fbd9108",
+"c0ae2cffafb666ef",
+3,
+0,
+603993,
+1875
+],
+"map/Earth/data/scales/provinces/4/601": [
+"559501fb7a02d381",
+"792c22000ee19bf7",
+3,
+0,
+605868,
+1436
+],
+"map/Earth/data/scales/provinces/4/602": [
+"b969b674952f1021",
+"14a18a53f6e274ce",
+3,
+0,
+607304,
+1602
+],
+"map/Earth/data/scales/provinces/4/606": [
+"76e60174229c01b4",
+"ffd0ccef43a6415d",
+3,
+1,
+608906,
+4613
+],
+"map/Earth/data/scales/provinces/4/607": [
+"10d241c7dbf0c003",
+"7968a79efca8bd6c",
+3,
+0,
+613519,
+2898
+],
+"map/Earth/data/scales/provinces/4/615": [
+"17b05536b0c619eb",
+"e1d54280345c3c19",
+3,
+0,
+616417,
+2426
+],
+"map/Earth/data/scales/provinces/4/617": [
+"afc197eead4295f2",
+"da9ac80cbe43831b",
+3,
+0,
+618843,
+2791
+],
+"map/Earth/data/scales/provinces/4/620": [
+"c71085d4430518c1",
+"073c678758feb777",
+3,
+0,
+621634,
+2713
+],
+"map/Earth/data/scales/provinces/4/621": [
+"f8c2a0c0580808e3",
+"94fa895126500648",
+3,
+0,
+624347,
+4573
+],
+"map/Earth/data/scales/provinces/4/861": [
+"69ccbace1de4a378",
+"f59ed315aa92c96a",
+3,
+0,
+628920,
+1039
+],
+"map/Earth/data/scales/provinces/4/903": [
+"6164295e5099dbfb",
+"499a034b3db9448b",
+3,
+0,
+629959,
+3132
+],
+"map/Earth/data/scales/provinces/4/904": [
+"c53ab94d8cbf9559",
+"136f6b43a25d467c",
+3,
+0,
+633091,
+2026
+],
+"map/Earth/data/scales/provinces/4/907": [
+"b253b15b56eed5e3",
+"f94a12696743e5c8",
+3,
+0,
+635117,
+3797
+],
+"map/Earth/data/scales/provinces/4/908": [
+"f9a804dfc670a085",
+"e0434fa5a72a79eb",
+2,
+0,
+638914,
+7140
+],
+"map/Earth/data/scales/provinces/4/912": [
+"d873309f7fcf2f1d",
+"90a6d34b9e7da7bf",
+2,
+0,
+646054,
+11314
+],
+"map/Earth/data/scales/provinces/4/913": [
+"6129e351aacf4bca",
+"12ca0e0d6cfee382",
+3,
+0,
+657368,
+1814
+],
+"map/Earth/data/scales/provinces/4/915": [
+"37a60cf7906a0874",
+"69cad5d87e075a4e",
+4,
+0,
+659182,
+3721
+],
+"map/Earth/data/scales/provinces/4/916": [
+"501dcfa554baf157",
+"c13798deed8b5b5f",
+3,
+0,
+662903,
+3651
+],
+"map/Earth/data/scales/provinces/4/917": [
+"bf44ce7afd2040f7",
+"aa406b7468dd4736",
+3,
+0,
+666554,
+2818
+],
+"map/Earth/data/scales/provinces/5/1229": [
+"d2b72ce187b67ac0",
+"ab287e13bcdeafc1",
+3,
+0,
+669372,
+505
+],
+"map/Earth/data/scales/provinces/5/1289": [
+"72f027e677f93799",
+"b96ff20114ffba85",
+3,
+0,
+669877,
+365
+],
+"map/Earth/data/scales/provinces/5/1570": [
+"56c188f3c2d0a229",
+"cc3efc1f11a54269",
+3,
+0,
+670242,
+542
+],
+"map/Earth/data/scales/provinces/5/1719": [
+"3743dfe24175c73d",
+"4f991c897a878578",
+3,
+0,
+670784,
+561
+],
+"map/Earth/data/scales/provinces/5/178": [
+"2760cde674636781",
+"6ee61a5129d3468a",
+3,
+0,
+671345,
+4497
+],
+"map/Earth/data/scales/provinces/5/1842": [
+"642130ae9d1a9d3f",
+"1b851b8860c295a4",
+3,
+0,
+675842,
+544
+],
+"map/Earth/data/scales/provinces/5/1848": [
+"55896b33998a03ae",
+"77977935388f114f",
+3,
+0,
+676386,
+326
+],
+"map/Earth/data/scales/provinces/5/2043": [
+"ff1ff825260630a3",
+"6800eb714c6d6e03",
+3,
+0,
+676712,
+403
+],
+"map/Earth/data/scales/provinces/5/214": [
+"c673c966c9f13c5a",
+"c3161eaad96e3217",
+3,
+0,
+677115,
+411
+],
+"map/Earth/data/scales/provinces/5/2204": [
+"e4bb3197ea3a27e9",
+"c0b988311b5ee2e0",
+3,
+0,
+677526,
+474
+],
+"map/Earth/data/scales/provinces/5/2248": [
+"1ebbc842a6df043e",
+"ac1332ae5bec7a29",
+3,
+0,
+678000,
+564
+],
+"map/Earth/data/scales/provinces/5/2250": [
+"1a6c8b1ac74eb772",
+"86b2b709ebe2e907",
+3,
+0,
+678564,
+474
+],
+"map/Earth/data/scales/provinces/5/227": [
+"46b5f4bf1eaea12c",
+"a555f0f3b41c2555",
+3,
+0,
+679038,
+331
+],
+"map/Earth/data/scales/provinces/5/237": [
+"6ba2e09087dc1b43",
+"710e110daf17a93c",
+3,
+0,
+679369,
+478
+],
+"map/Earth/data/scales/provinces/5/238": [
+"cf0eca2d659b3cf6",
+"3ad566c59c62053a",
+3,
+0,
+679847,
+477
+],
+"map/Earth/data/scales/provinces/5/2492": [
+"40a4373cfaaa923b",
+"8861801e0633d2d2",
+4,
+0,
+680324,
+799
+],
+"map/Earth/data/scales/provinces/5/2494": [
+"d18fa80a59c04be2",
+"4ca21dd8da542638",
+3,
+0,
+681123,
+616
+],
+"map/Earth/data/scales/provinces/5/2615": [
+"705699123bb16fe0",
+"3e45b7ac1c111583",
+3,
+0,
+681739,
+301
+],
+"map/Earth/data/scales/provinces/5/2618": [
+"2f06442587952484",
+"61136df0aaba553f",
+3,
+0,
+682040,
+712
+],
+"map/Earth/data/scales/provinces/5/2643": [
+"55ad263eda54191f",
+"30f462494e7de23b",
+3,
+0,
+682752,
+625
+],
+"map/Earth/data/scales/provinces/5/2694": [
+"05e2a2daeb5b19c8",
+"2a683f92337ece7b",
+3,
+0,
+683377,
+650
+],
+"map/Earth/data/scales/provinces/5/2697": [
+"4ee8be55e2aad729",
+"70b969409fcb522d",
+3,
+0,
+684027,
+410
+],
+"map/Earth/data/scales/provinces/5/2698": [
+"0480faf0d6514199",
+"d7e8ac1840f99f55",
+3,
+0,
+684437,
+426
+],
+"map/Earth/data/scales/provinces/5/2702": [
+"e74d8f5304a55160",
+"677ee600a70178b0",
+3,
+0,
+684863,
+500
+],
+"map/Earth/data/scales/provinces/5/2851": [
+"a15da50a877fcdcc",
+"063b4c6d44b81604",
+3,
+0,
+685363,
+773
+],
+"map/Earth/data/scales/provinces/5/2853": [
+"dda9357a1f07e699",
+"1205e3f3979dfff2",
+3,
+0,
+686136,
+432
+],
+"map/Earth/data/scales/provinces/5/2888": [
+"c24f68062ec9c961",
+"49488a5793ae9668",
+3,
+0,
+686568,
+789
+],
+"map/Earth/data/scales/provinces/5/2894": [
+"3c3a4f8ac7007ac1",
+"fa9c706ee7cdf141",
+3,
+0,
+687357,
+1983
+],
+"map/Earth/data/scales/provinces/5/2981": [
+"8193922ed768a988",
+"cb8bde4d2d04a0eb",
+3,
+0,
+689340,
+574
+],
+"map/Earth/data/scales/provinces/5/2982": [
+"9ed74361c0659c09",
+"f42888a40ae9f3b3",
+3,
+0,
+689914,
+505
+],
+"map/Earth/data/scales/provinces/5/2994": [
+"7db884eebd54f56f",
+"3d95658a4a224962",
+3,
+0,
+690419,
+338
+],
+"map/Earth/data/scales/provinces/5/3004": [
+"92fe40c20efcf2c6",
+"7aee4735284343d3",
+3,
+0,
+690757,
+2030
+],
+"map/Earth/data/scales/provinces/5/3005": [
+"2c6a3618eab6ffb6",
+"b36b920ba4f74655",
+3,
+0,
+692787,
+1772
+],
+"map/Earth/data/scales/provinces/5/3028": [
+"c987254cdb6944ec",
+"14d7086e8f50209f",
+3,
+0,
+694559,
+2616
+],
+"map/Earth/data/scales/provinces/5/3092": [
+"d5fcc866d49df8f3",
+"eabe2a4eabc7047c",
+4,
+0,
+697175,
+2061
+],
+"map/Earth/data/scales/provinces/5/3098": [
+"909069d8a370b3b4",
+"a4ac3484fbafc115",
+3,
+0,
+699236,
+2163
+],
+"map/Earth/data/scales/provinces/5/3099": [
+"d416082dd005c59c",
+"25aa7ccc845c335d",
+3,
+0,
+701399,
+3228
+],
+"map/Earth/data/scales/provinces/5/3138": [
+"f0a72bc231291bbd",
+"a8945bc0d31fe121",
+4,
+0,
+704627,
+463
+],
+"map/Earth/data/scales/provinces/5/3155": [
+"b234c9492bded7bb",
+"8a3806ee1e84a1ce",
+3,
+0,
+705090,
+571
+],
+"map/Earth/data/scales/provinces/5/3172": [
+"ee3dab0401095a6e",
+"bc53f581c04a83ac",
+4,
+0,
+705661,
+2717
+],
+"map/Earth/data/scales/provinces/5/3332": [
+"1badd2b2535b70fe",
+"4f7901051372cff6",
+3,
+0,
+708378,
+1932
+],
+"map/Earth/data/scales/provinces/5/3350": [
+"261e7c30954c08bf",
+"6ed840910fb892aa",
+4,
+0,
+710310,
+3421
+],
+"map/Earth/data/scales/provinces/5/3351": [
+"94b5535837974183",
+"b288f7cec76ef747",
+3,
+0,
+713731,
+1937
+],
+"map/Earth/data/scales/provinces/5/3354": [
+"80b6b9b4986810f3",
+"e559a5aac2f04fd8",
+3,
+0,
+715668,
+3504
+],
+"map/Earth/data/scales/provinces/5/3356": [
+"d0fe0ef3c6b8da32",
+"fc18b094940fadcc",
+3,
+0,
+719172,
+3084
+],
+"map/Earth/data/scales/provinces/5/3357": [
+"4c0d8097fe6d981d",
+"4671e905077df552",
+3,
+0,
+722256,
+2508
+],
+"map/Earth/data/scales/provinces/5/3358": [
+"17bd591994a72578",
+"d450686655f904ce",
+3,
+0,
+724764,
+2993
+],
+"map/Earth/data/scales/provinces/5/3360": [
+"1a65b0cd1054c42a",
+"5972f59bf355a14d",
+4,
+0,
+727757,
+3419
+],
+"map/Earth/data/scales/provinces/5/3362": [
+"285715cb62519b5a",
+"1f3e2f484b24b275",
+3,
+0,
+731176,
+2543
+],
+"map/Earth/data/scales/provinces/5/3364": [
+"2147a5efea6674ba",
+"4d732672a7120140",
+3,
+0,
+733719,
+2145
+],
+"map/Earth/data/scales/provinces/5/3367": [
+"e08a0529b4042b6a",
+"8189bc033e2d98e3",
+3,
+0,
+735864,
+2843
+],
+"map/Earth/data/scales/provinces/5/3786": [
+"6adf2ac9d525db65",
+"5a9a3fbe0081d0af",
+4,
+0,
+738707,
+611
+],
+"map/Earth/data/scales/provinces/5/4038": [
+"2ad1ea870138461f",
+"0672fd2cd1915ce1",
+3,
+0,
+739318,
+2914
+],
+"map/Earth/data/scales/provinces/5/4059": [
+"7a1d262979a646db",
+"a7fabba8d88b1570",
+3,
+0,
+742232,
+3571
+],
+"map/Earth/data/scales/provinces/5/4060": [
+"0b69ad62a30c942a",
+"98c4251bba4ddfa5",
+3,
+0,
+745803,
+3805
+],
+"map/Earth/data/scales/provinces/5/447": [
+"020720b186b22b37",
+"680001fe5f43d7c6",
+3,
+0,
+749608,
+602
+],
+"map/Earth/data/scales/provinces/5/451": [
+"440d35cd163acf8f",
+"d36fae5ccc637f28",
+3,
+0,
+750210,
+574
+],
+"map/Earth/data/scales/provinces/5/478": [
+"43f9878eeb5a005b",
+"d94caffbb1487d0c",
+6,
+0,
+750784,
+3274
+],
+"map/Earth/data/scales/provinces/5/479": [
+"71873046ac215e93",
+"7656c2e13a7cf195",
+4,
+0,
+754058,
+6939
+],
+"map/Earth/data/scales/provinces/5/480": [
+"246b848597783613",
+"1286d365bcdfd8aa",
+3,
+0,
+760997,
+5771
+],
+"map/Earth/data/scales/provinces/5/484": [
+"89ad61ab82a233ec",
+"161291a0299b949f",
+4,
+0,
+766768,
+2790
+],
+"map/Earth/data/scales/provinces/5/485": [
+"d79ee12c5ba872b1",
+"02c063b4e3ee3785",
+3,
+0,
+769558,
+1503
+],
+"map/Earth/data/scales/provinces/5/507": [
+"5071e39fd72ddd02",
+"fbb9b8047a5338b6",
+4,
+0,
+771061,
+3304
+],
+"map/Earth/data/scales/provinces/5/508": [
+"3542d9f76313a83f",
+"319282272a796682",
+3,
+0,
+774365,
+2828
+],
+"map/Earth/data/scales/provinces/5/509": [
+"383f42fd68628002",
+"a86bd5a84e5af030",
+4,
+0,
+777193,
+4017
+],
+"map/Earth/data/scales/provinces/5/513": [
+"0461ef4f35918a4e",
+"e362a84defa349a8",
+3,
+0,
+781210,
+4055
+],
+"map/Earth/data/scales/provinces/5/514": [
+"af4bf7cc053f66cf",
+"00dc11aa693c4671",
+3,
+0,
+785265,
+2465
+],
+"map/Earth/data/scales/provinces/5/515": [
+"726a3ce2ee01b488",
+"aa240e2c16af2371",
+3,
+0,
+787730,
+2195
+],
+"map/Earth/data/scales/provinces/5/596": [
+"3bd6dd6298277545",
+"f6a29974d13cc2ff",
+3,
+0,
+789925,
+1831
+],
+"map/Earth/data/scales/provinces/5/598": [
+"4a1351b2975fb35e",
+"8c1d304c693e76a4",
+3,
+0,
+791756,
+1788
+],
+"map/Earth/data/scales/provinces/5/600": [
+"4c920288d2567ab0",
+"b20e8736cb44fc00",
+3,
+0,
+793544,
+2749
+],
+"map/Earth/data/scales/provinces/5/601": [
+"110e5ded5074584c",
+"0966da7d4900cc50",
+3,
+0,
+796293,
+1968
+],
+"map/Earth/data/scales/provinces/5/602": [
+"3abb00b4ff1726cb",
+"8dcec03f80eb9c3e",
+3,
+0,
+798261,
+2206
+],
+"map/Earth/data/scales/provinces/5/606": [
+"8ee73eecbafcb877",
+"ccc4e18708f1b279",
+2,
+0,
+800467,
+6166
+],
+"map/Earth/data/scales/provinces/5/607": [
+"cb39e214522affe1",
+"b025879913ae8cdd",
+3,
+0,
+806633,
+3600
+],
+"map/Earth/data/scales/provinces/5/615": [
+"3210aebd2c1177d7",
+"38273350b55d416b",
+3,
+0,
+810233,
+3089
+],
+"map/Earth/data/scales/provinces/5/617": [
+"16722d4dc9b76428",
+"1b3b6b93efa7b207",
+3,
+0,
+813322,
+3498
+],
+"map/Earth/data/scales/provinces/5/620": [
+"351fbf6066c0fd8c",
+"5b1b01f6f4105024",
+3,
+0,
+816820,
+3856
+],
+"map/Earth/data/scales/provinces/5/621": [
+"b6fa4ddc34fdebd5",
+"fd928a8ae9b18d49",
+3,
+0,
+820676,
+6110
+],
+"map/Earth/data/scales/provinces/5/861": [
+"809c42375e6e2875",
+"2c7b4ec7a8fdd972",
+3,
+0,
+826786,
+1414
+],
+"map/Earth/data/scales/provinces/5/903": [
+"f63a5397641d65d0",
+"293737c000b17086",
+3,
+0,
+828200,
+4066
+],
+"map/Earth/data/scales/provinces/5/904": [
+"180d29da778ffbac",
+"7650c55b8c65f5ef",
+3,
+0,
+832266,
+2652
+],
+"map/Earth/data/scales/provinces/5/907": [
+"5f19b1e4e1382495",
+"908b15704f6f6271",
+3,
+0,
+834918,
+4903
+],
+"map/Earth/data/scales/provinces/5/908": [
+"6cfb199362d94d90",
+"517985b2a57aee72",
+2,
+0,
+839821,
+9762
+],
+"map/Earth/data/scales/provinces/5/912": [
+"4278fb8942008079",
+"c4e6a432703f6cb8",
+3,
+0,
+849583,
+15108
+],
+"map/Earth/data/scales/provinces/5/913": [
+"db69b057340ff8fd",
+"c933c392c9ed6b93",
+4,
+0,
+864691,
+2358
+],
+"map/Earth/data/scales/provinces/5/915": [
+"366318d788aa6cf7",
+"f9067790072c09b9",
+3,
+0,
+867049,
+4877
+],
+"map/Earth/data/scales/provinces/5/916": [
+"cab93259c1186aca",
+"dea51d8933f0f36e",
+3,
+0,
+871926,
+4786
+],
+"map/Earth/data/scales/provinces/5/917": [
+"d3325aeda0bfea3c",
+"ebd65d8ef1faecbb",
+3,
+0,
+876712,
+3827
+],
+"map/Earth/data/scales/provinces/6/1229": [
+"806080489835e58f",
+"8fe8a53d963a6b59",
+3,
+0,
+880539,
+607
+],
+"map/Earth/data/scales/provinces/6/1289": [
+"b44d53c947649491",
+"b5e24dbdf283f551",
+3,
+0,
+881146,
+428
+],
+"map/Earth/data/scales/provinces/6/1570": [
+"da55905377a7b849",
+"01b95fc5d3bc02c2",
+3,
+0,
+881574,
+688
+],
+"map/Earth/data/scales/provinces/6/1719": [
+"f2b4224eeb060525",
+"6697f6ea56e729b0",
+3,
+0,
+882262,
+697
+],
+"map/Earth/data/scales/provinces/6/178": [
+"8e15034132d3f1ac",
+"2422695e404103c7",
+3,
+0,
+882959,
+5569
+],
+"map/Earth/data/scales/provinces/6/1842": [
+"da2cb24651cc4211",
+"4277f65468d1510d",
+3,
+0,
+888528,
+643
+],
+"map/Earth/data/scales/provinces/6/1848": [
+"8d5f5755a67420bb",
+"a87e8c0a1176565a",
+3,
+0,
+889171,
+306
+],
+"map/Earth/data/scales/provinces/6/2043": [
+"a67fc527f9d70d3c",
+"85a61bb508c3d37b",
+3,
+0,
+889477,
+520
+],
+"map/Earth/data/scales/provinces/6/214": [
+"eae7f26cd687af45",
+"9688392157cbc83d",
+4,
+0,
+889997,
+445
+],
+"map/Earth/data/scales/provinces/6/2204": [
+"a09e444cc8a50d1f",
+"9db4082c89216802",
+3,
+0,
+890442,
+542
+],
+"map/Earth/data/scales/provinces/6/2248": [
+"c976258d61eb5f41",
+"79944c9c6268f0ff",
+3,
+0,
+890984,
+721
+],
+"map/Earth/data/scales/provinces/6/2250": [
+"de290b9a0118ad38",
+"8d1082827586d3eb",
+3,
+0,
+891705,
+576
+],
+"map/Earth/data/scales/provinces/6/227": [
+"89e2f570fdc98c76",
+"62a3d57f45690d54",
+3,
+0,
+892281,
+394
+],
+"map/Earth/data/scales/provinces/6/237": [
+"85e7cfc49f1bf579",
+"b43f6659b6acacdc",
+3,
+0,
+892675,
+600
+],
+"map/Earth/data/scales/provinces/6/238": [
+"0fb3591ccbaab4b0",
+"c517a187665aece4",
+3,
+0,
+893275,
+548
+],
+"map/Earth/data/scales/provinces/6/2492": [
+"340893fff34875e6",
+"8d392aa39833a29c",
+4,
+0,
+893823,
+1028
+],
+"map/Earth/data/scales/provinces/6/2494": [
+"acb23eb82868ebf9",
+"c59ca778375964ba",
+4,
+0,
+894851,
+744
+],
+"map/Earth/data/scales/provinces/6/2615": [
+"f2e958b61b63a7ce",
+"f03c255b1e588b78",
+3,
+0,
+895595,
+368
+],
+"map/Earth/data/scales/provinces/6/2618": [
+"7cf9abb6e8ddd159",
+"0abb44ce31c06d32",
+3,
+0,
+895963,
+890
+],
+"map/Earth/data/scales/provinces/6/2643": [
+"54cce1fc5a6d6018",
+"bfc345ab1e60464c",
+3,
+0,
+896853,
+798
+],
+"map/Earth/data/scales/provinces/6/2694": [
+"86cb203a8941e983",
+"469361ed8086fc81",
+3,
+0,
+897651,
+850
+],
+"map/Earth/data/scales/provinces/6/2697": [
+"31dfbc0a9ed79ac7",
+"5859e680f48619e2",
+3,
+0,
+898501,
+542
+],
+"map/Earth/data/scales/provinces/6/2698": [
+"7dd055f4cc64bdca",
+"712b249b5dc70417",
+3,
+0,
+899043,
+546
+],
+"map/Earth/data/scales/provinces/6/2702": [
+"07325032aed90020",
+"e2477f6563ed9c63",
+3,
+0,
+899589,
+604
+],
+"map/Earth/data/scales/provinces/6/2851": [
+"f7ca855d7165cf97",
+"de2a15474002e1d3",
+3,
+0,
+900193,
+922
+],
+"map/Earth/data/scales/provinces/6/2853": [
+"4f1f4e0c24fa55a4",
+"be9269db64e98612",
+3,
+0,
+901115,
+501
+],
+"map/Earth/data/scales/provinces/6/2888": [
+"70d95ccbeb5055f3",
+"38ea7de403308479",
+3,
+0,
+901616,
+928
+],
+"map/Earth/data/scales/provinces/6/2894": [
+"f9b6eec4f764c3e4",
+"769c2efc703be780",
+3,
+0,
+902544,
+2745
+],
+"map/Earth/data/scales/provinces/6/2981": [
+"c88271cad4b52ab3",
+"cd8c4471c3d9fd13",
+3,
+0,
+905289,
+645
+],
+"map/Earth/data/scales/provinces/6/2982": [
+"777c99156ad9d4f5",
+"86e811f11cfd3942",
+3,
+0,
+905934,
+602
+],
+"map/Earth/data/scales/provinces/6/2994": [
+"bbca186cba42921e",
+"42c2125228893ca7",
+3,
+0,
+906536,
+397
+],
+"map/Earth/data/scales/provinces/6/3004": [
+"8ed3114ff98b544b",
+"6738665f176bbf76",
+3,
+0,
+906933,
+2372
+],
+"map/Earth/data/scales/provinces/6/3005": [
+"e712c05a0de3af15",
+"3ca6485d33da4d5a",
+3,
+0,
+909305,
+2524
+],
+"map/Earth/data/scales/provinces/6/3028": [
+"7aed8ec56364f2b7",
+"8a3c2ccc1e7733a8",
+3,
+0,
+911829,
+3257
+],
+"map/Earth/data/scales/provinces/6/3092": [
+"5959c6ae68ba25fa",
+"8dfa355c79394a4e",
+3,
+0,
+915086,
+2413
+],
+"map/Earth/data/scales/provinces/6/3098": [
+"e2ca8b26355c58bc",
+"d8fb888e94d67372",
+3,
+0,
+917499,
+2833
+],
+"map/Earth/data/scales/provinces/6/3099": [
+"0d516bf243dccfe5",
+"f4e90d398a4363dc",
+3,
+0,
+920332,
+3996
+],
+"map/Earth/data/scales/provinces/6/3138": [
+"4791f49c2a8a85ce",
+"7283d7c29427e373",
+3,
+0,
+924328,
+550
+],
+"map/Earth/data/scales/provinces/6/3155": [
+"86aa8cf405fe0372",
+"44546ca153e6ea28",
+3,
+0,
+924878,
+746
+],
+"map/Earth/data/scales/provinces/6/3172": [
+"20a0ee0bea7c91d9",
+"62185460da4fde91",
+3,
+0,
+925624,
+3720
+],
+"map/Earth/data/scales/provinces/6/3332": [
+"7f066f2b14542b2a",
+"8b3ef868efa83220",
+3,
+0,
+929344,
+2685
+],
+"map/Earth/data/scales/provinces/6/3350": [
+"4c4aad9936ca12a4",
+"6d1b2fb34ce80b98",
+4,
+0,
+932029,
+4180
+],
+"map/Earth/data/scales/provinces/6/3351": [
+"3c8e4a889eb7b354",
+"032bcb79f093d7e4",
+3,
+0,
+936209,
+2720
+],
+"map/Earth/data/scales/provinces/6/3354": [
+"5857bcc634825032",
+"6ec0438e76921dad",
+3,
+0,
+938929,
+4229
+],
+"map/Earth/data/scales/provinces/6/3356": [
+"b348c764fe27b0a2",
+"3ce43aafb46a44aa",
+4,
+0,
+943158,
+3872
+],
+"map/Earth/data/scales/provinces/6/3357": [
+"aa4596708a9271f6",
+"13f05c820e7a67c1",
+3,
+0,
+947030,
+2766
+],
+"map/Earth/data/scales/provinces/6/3358": [
+"d7305843d135d607",
+"1a52724801ad9f68",
+3,
+0,
+949796,
+3874
+],
+"map/Earth/data/scales/provinces/6/3360": [
+"0cccc5f871bdfba0",
+"6a7d5c570a7837f1",
+3,
+0,
+953670,
+4270
+],
+"map/Earth/data/scales/provinces/6/3362": [
+"12d2fd3a64cd2f28",
+"dc8c2f60d43d7f2b",
+3,
+0,
+957940,
+3389
+],
+"map/Earth/data/scales/provinces/6/3364": [
+"7e23ee8d40edba88",
+"a1c0acf07ddd6477",
+3,
+0,
+961329,
+2644
+],
+"map/Earth/data/scales/provinces/6/3367": [
+"9169abd2c6aa70ff",
+"cc6afa5ee36d1b61",
+3,
+0,
+963973,
+3787
+],
+"map/Earth/data/scales/provinces/6/3786": [
+"5b5cfee90363a2a9",
+"960e4801ebb09823",
+3,
+0,
+967760,
+738
+],
+"map/Earth/data/scales/provinces/6/4038": [
+"c7cd7e10a41a79d8",
+"42ef1d1fe3bea423",
+3,
+0,
+968498,
+3552
+],
+"map/Earth/data/scales/provinces/6/4059": [
+"9f905046c9db27d0",
+"910cf694f2e08ef5",
+3,
+0,
+972050,
+4569
+],
+"map/Earth/data/scales/provinces/6/4060": [
+"91e68003d09bb916",
+"905a279b444a5ab1",
+3,
+0,
+976619,
+4988
+],
+"map/Earth/data/scales/provinces/6/447": [
+"68f3a23aa71cb1be",
+"0c905d4cbf972bf7",
+3,
+0,
+981607,
+904
+],
+"map/Earth/data/scales/provinces/6/451": [
+"c084545260af0022",
+"68a224e1981513e9",
+3,
+0,
+982511,
+710
+],
+"map/Earth/data/scales/provinces/6/478": [
+"4bba35fb69425aba",
+"6fff25e85dfdb765",
+3,
+0,
+983221,
+4441
+],
+"map/Earth/data/scales/provinces/6/479": [
+"12b937b363907537",
+"aee8606a4a83d5a2",
+6,
+0,
+987662,
+8671
+],
+"map/Earth/data/scales/provinces/6/480": [
+"5bcd8416ec95462d",
+"400e71722cd33fc1",
+2,
+0,
+996333,
+7313
+],
+"map/Earth/data/scales/provinces/6/484": [
+"271fb481151d3e6b",
+"3cda4c8eab90e537",
+3,
+0,
+1003646,
+3260
+],
+"map/Earth/data/scales/provinces/6/485": [
+"4e776358ac2160a5",
+"eff097e19ae2eb65",
+3,
+0,
+1006906,
+2046
+],
+"map/Earth/data/scales/provinces/6/507": [
+"444f421932292b1b",
+"4bf4d24bd21cf24f",
+4,
+0,
+1008952,
+4155
+],
+"map/Earth/data/scales/provinces/6/508": [
+"d99854fde8865dde",
+"63778197b8919fc4",
+3,
+0,
+1013107,
+3794
+],
+"map/Earth/data/scales/provinces/6/509": [
+"a9b6891fa6a57426",
+"bec2075252bb3fe9",
+3,
+0,
+1016901,
+5367
+],
+"map/Earth/data/scales/provinces/6/513": [
+"cc524cb3b17d07a0",
+"1f42701b8fb0fcf1",
+3,
+0,
+1022268,
+5100
+],
+"map/Earth/data/scales/provinces/6/514": [
+"7c0513f18e855249",
+"d77c784d2b2726fb",
+3,
+0,
+1027368,
+3074
+],
+"map/Earth/data/scales/provinces/6/515": [
+"57da95ccfafeaeea",
+"4dd672827dd64cba",
+3,
+0,
+1030442,
+2876
+],
+"map/Earth/data/scales/provinces/6/596": [
+"81fb5ef0df6803e5",
+"b0a90a30a935e63b",
+3,
+0,
+1033318,
+2283
+],
+"map/Earth/data/scales/provinces/6/598": [
+"cc154eb991f8c5ab",
+"0d9c4a9340afd932",
+3,
+0,
+1035601,
+2318
+],
+"map/Earth/data/scales/provinces/6/600": [
+"dc7a1b00afb167e6",
+"f255a54f0bfb9d2f",
+3,
+0,
+1037919,
+3345
+],
+"map/Earth/data/scales/provinces/6/601": [
+"142c049e98e21728",
+"bd0161d3d2b20bc8",
+3,
+0,
+1041264,
+2567
+],
+"map/Earth/data/scales/provinces/6/602": [
+"70cb50449c0ecbe5",
+"daa1d13c80473552",
+3,
+0,
+1043831,
+2878
+],
+"map/Earth/data/scales/provinces/6/606": [
+"36df8d2956daf687",
+"c4e7580e1024a6c9",
+2,
+0,
+1046709,
+7631
+],
+"map/Earth/data/scales/provinces/6/607": [
+"338c68f9b27ee7e7",
+"a49ed51d67b33452",
+3,
+0,
+1054340,
+4596
+],
+"map/Earth/data/scales/provinces/6/615": [
+"f57ab5c7f192ab2f",
+"13bde027e035a006",
+6,
+0,
+1058936,
+4011
+],
+"map/Earth/data/scales/provinces/6/617": [
+"2cf453b777584767",
+"7ee84fd2f22dcc29",
+3,
+0,
+1062947,
+4418
+],
+"map/Earth/data/scales/provinces/6/620": [
+"3a5c91626bded5ad",
+"fd17cb9a1550c2b1",
+3,
+0,
+1067365,
+4487
+],
+"map/Earth/data/scales/provinces/6/621": [
+"262e079333dcc913",
+"b45eb29ebfe51074",
+2,
+0,
+1071852,
+7473
+],
+"map/Earth/data/scales/provinces/6/861": [
+"165d2dd10e31178a",
+"b4353997bdf2ed26",
+3,
+0,
+1079325,
+1949
+],
+"map/Earth/data/scales/provinces/6/903": [
+"c96b410524d4a216",
+"9dffe8dcc85b003c",
+3,
+0,
+1081274,
+4917
+],
+"map/Earth/data/scales/provinces/6/904": [
+"dedc13f7b76ad8e3",
+"9c246c9935173a4b",
+3,
+0,
+1086191,
+3382
+],
+"map/Earth/data/scales/provinces/6/907": [
+"0923c66f3eae99c1",
+"940c7d39290fb6db",
+3,
+0,
+1089573,
+6135
+],
+"map/Earth/data/scales/provinces/6/908": [
+"c7fb55520b7db367",
+"89001e2d809a1c25",
+3,
+0,
+1095708,
+12203
+],
+"map/Earth/data/scales/provinces/6/912": [
+"3bf8befa171614ad",
+"06e2f5b3540d96fb",
+3,
+0,
+1107911,
+18782
+],
+"map/Earth/data/scales/provinces/6/913": [
+"23ea547e0b9676fd",
+"ee4a795796a4b5e5",
+4,
+0,
+1126693,
+2974
+],
+"map/Earth/data/scales/provinces/6/915": [
+"54e27c38dcc3dc00",
+"8bc6e34036a07091",
+2,
+0,
+1129667,
+6427
+],
+"map/Earth/data/scales/provinces/6/916": [
+"024477c36848535e",
+"537f0fa32288b950",
+3,
+0,
+1136094,
+6131
+],
+"map/Earth/data/scales/provinces/6/917": [
+"6ae06b3fca9e5d5b",
+"f7f1a8e9629297a9",
+3,
+0,
+1142225,
+4627
+],
+"map/Earth/data/scales/provinces/7/1229": [
+"f49ed40e5a1efd31",
+"f7e16d0bb489255a",
+3,
+0,
+1146852,
+731
+],
+"map/Earth/data/scales/provinces/7/1289": [
+"77d187e4a6736db7",
+"5727ac0724816fe9",
+3,
+0,
+1147583,
+580
+],
+"map/Earth/data/scales/provinces/7/1570": [
+"5dcc9ea0ef402168",
+"e66ec187dc2ecf84",
+3,
+0,
+1148163,
+808
+],
+"map/Earth/data/scales/provinces/7/1719": [
+"7b70ba4c6addb2ed",
+"c6f5767fe43608d6",
+3,
+0,
+1148971,
+900
+],
+"map/Earth/data/scales/provinces/7/178": [
+"bf883ade611af6aa",
+"fec6340ee6b465f8",
+4,
+0,
+1149871,
+6748
+],
+"map/Earth/data/scales/provinces/7/1842": [
+"62016028ac540a8c",
+"655de60a13983cb2",
+3,
+0,
+1156619,
+708
+],
+"map/Earth/data/scales/provinces/7/1848": [
+"69bb4fab4dd48481",
+"b8577cf825f6b7cc",
+3,
+0,
+1157327,
+345
+],
+"map/Earth/data/scales/provinces/7/2043": [
+"af391847825b294e",
+"3aaa0c06e422ab67",
+3,
+0,
+1157672,
+642
+],
+"map/Earth/data/scales/provinces/7/214": [
+"30e3106bd5d57f1d",
+"605a96b83b278f55",
+3,
+0,
+1158314,
+551
+],
+"map/Earth/data/scales/provinces/7/2204": [
+"9a618e0c77b98c0e",
+"1fda03eeea5590d1",
+3,
+0,
+1158865,
+601
+],
+"map/Earth/data/scales/provinces/7/2248": [
+"0c1b4c477f802c10",
+"4509e1989742e890",
+3,
+0,
+1159466,
+859
+],
+"map/Earth/data/scales/provinces/7/2250": [
+"595f63bb11ec2709",
+"bb863bdd60634434",
+3,
+0,
+1160325,
+698
+],
+"map/Earth/data/scales/provinces/7/227": [
+"bb7823ae53be97b9",
+"3b31a4c5e8806b37",
+3,
+0,
+1161023,
+459
+],
+"map/Earth/data/scales/provinces/7/237": [
+"fdf71911d265b290",
+"554ca0ea872c2f84",
+3,
+0,
+1161482,
+654
+],
+"map/Earth/data/scales/provinces/7/238": [
+"d29bd6aec33fac8e",
+"2b30409bc191f458",
+3,
+0,
+1162136,
+678
+],
+"map/Earth/data/scales/provinces/7/2492": [
+"53b1220d4a9c680a",
+"f6eae4d373981ae5",
+4,
+0,
+1162814,
+1155
+],
+"map/Earth/data/scales/provinces/7/2494": [
+"b6a1abba4f863dce",
+"53d995330ce5bcca",
+3,
+0,
+1163969,
+957
+],
+"map/Earth/data/scales/provinces/7/2615": [
+"7cf297ab00c29b27",
+"97e1af7ab60cc236",
+3,
+0,
+1164926,
+388
+],
+"map/Earth/data/scales/provinces/7/2618": [
+"b32c92023b089f4e",
+"8b2584e3ff54b995",
+3,
+0,
+1165314,
+1017
+],
+"map/Earth/data/scales/provinces/7/2643": [
+"27ea8246ec5eabfa",
+"ee5b9ee31b2ff6cb",
+3,
+0,
+1166331,
+981
+],
+"map/Earth/data/scales/provinces/7/2694": [
+"63ac9242da5fe7af",
+"657e53b2045cfd72",
+3,
+0,
+1167312,
+849
+],
+"map/Earth/data/scales/provinces/7/2697": [
+"31ff6408cac875a3",
+"6d67b6aebe612e70",
+3,
+0,
+1168161,
+591
+],
+"map/Earth/data/scales/provinces/7/2698": [
+"7819d343a4cd6f07",
+"573d3bb1b012a09b",
+3,
+0,
+1168752,
+668
+],
+"map/Earth/data/scales/provinces/7/2702": [
+"e117a16150c95454",
+"489e5505de441998",
+3,
+0,
+1169420,
+750
+],
+"map/Earth/data/scales/provinces/7/2851": [
+"547c54a066dc686b",
+"69b3e9457ba942fb",
+3,
+0,
+1170170,
+1111
+],
+"map/Earth/data/scales/provinces/7/2853": [
+"602713c4285922dd",
+"523f70c2dfd6518e",
+3,
+0,
+1171281,
+605
+],
+"map/Earth/data/scales/provinces/7/2888": [
+"cb2be60b153f2b8e",
+"03cdac9361e192c2",
+3,
+0,
+1171886,
+1170
+],
+"map/Earth/data/scales/provinces/7/2894": [
+"13da2dfa1cd98f66",
+"3b47e55068c2b671",
+3,
+0,
+1173056,
+3172
+],
+"map/Earth/data/scales/provinces/7/2981": [
+"b073b5687234519b",
+"a2ed4c1fc3e8c064",
+3,
+0,
+1176228,
+828
+],
+"map/Earth/data/scales/provinces/7/2982": [
+"da8dd7cf09693a6d",
+"b798b0d7f563c0f2",
+3,
+0,
+1177056,
+734
+],
+"map/Earth/data/scales/provinces/7/2994": [
+"13c5db4c1eab1ced",
+"2d0f1427531c7c4a",
+3,
+0,
+1177790,
+448
+],
+"map/Earth/data/scales/provinces/7/3004": [
+"b05f2c669b0b27f2",
+"b62b20d254a50a66",
+3,
+0,
+1178238,
+2735
+],
+"map/Earth/data/scales/provinces/7/3005": [
+"b3e56dce15ad5a6a",
+"9b482ad7a2d760fb",
+4,
+0,
+1180973,
+2836
+],
+"map/Earth/data/scales/provinces/7/3028": [
+"612852efcf2b4d40",
+"634e1dad656422a9",
+3,
+0,
+1183809,
+3938
+],
+"map/Earth/data/scales/provinces/7/3092": [
+"f19f038cebf30eb3",
+"d9e3d63838bf7558",
+3,
+0,
+1187747,
+3102
+],
+"map/Earth/data/scales/provinces/7/3098": [
+"a4fcbd546ddae868",
+"fad84e54957c46c8",
+3,
+0,
+1190849,
+3623
+],
+"map/Earth/data/scales/provinces/7/3099": [
+"83206e02d8588693",
+"e4cb6e48b6d58e87",
+3,
+0,
+1194472,
+4966
+],
+"map/Earth/data/scales/provinces/7/3138": [
+"8bd75424b77cdfb9",
+"c75ed9b8e69842ee",
+3,
+0,
+1199438,
+675
+],
+"map/Earth/data/scales/provinces/7/3155": [
+"d877eb1098de9dd9",
+"48677e97405b75a7",
+3,
+0,
+1200113,
+984
+],
+"map/Earth/data/scales/provinces/7/3172": [
+"edacfce4c7608d3c",
+"13141e2772a43efc",
+3,
+0,
+1201097,
+4438
+],
+"map/Earth/data/scales/provinces/7/3332": [
+"4acf260700b19bf2",
+"ad11c0dd7182c5d2",
+3,
+0,
+1205535,
+3131
+],
+"map/Earth/data/scales/provinces/7/3350": [
+"edf6548cb948805e",
+"951632bf904ea009",
+4,
+0,
+1208666,
+5132
+],
+"map/Earth/data/scales/provinces/7/3351": [
+"ee988aa6da08a55b",
+"31c5cddcde87e14d",
+3,
+1,
+1213798,
+3290
+],
+"map/Earth/data/scales/provinces/7/3354": [
+"6e0c2a9e6a48f392",
+"3e805ce90e78bd6d",
+3,
+0,
+1217088,
+5018
+],
+"map/Earth/data/scales/provinces/7/3356": [
+"1c40cc5b5404397d",
+"fccc65414fa6adb7",
+4,
+0,
+1222106,
+4524
+],
+"map/Earth/data/scales/provinces/7/3357": [
+"16825c1d15476123",
+"7b028b291b2daad6",
+3,
+0,
+1226630,
+3706
+],
+"map/Earth/data/scales/provinces/7/3358": [
+"5ae624d614e7c763",
+"d03ee8fdcb494758",
+3,
+0,
+1230336,
+4639
+],
+"map/Earth/data/scales/provinces/7/3360": [
+"5efb7732b791116e",
+"ed291c180b9d7d03",
+5,
+0,
+1234975,
+5137
+],
+"map/Earth/data/scales/provinces/7/3362": [
+"64dfe45fe083bb32",
+"13d5c36f6abe1766",
+3,
+0,
+1240112,
+4072
+],
+"map/Earth/data/scales/provinces/7/3364": [
+"caca431bb2f19e81",
+"3ce6af3a520e6101",
+3,
+0,
+1244184,
+3613
+],
+"map/Earth/data/scales/provinces/7/3367": [
+"6556cdf1357aae5a",
+"6188560a272c992c",
+3,
+0,
+1247797,
+4566
+],
+"map/Earth/data/scales/provinces/7/3786": [
+"c5f68d6e841b4e69",
+"60bc58597b0da275",
+3,
+0,
+1252363,
+836
+],
+"map/Earth/data/scales/provinces/7/4038": [
+"5e4243bad521e301",
+"9c96c46775c1ea69",
+3,
+0,
+1253199,
+4422
+],
+"map/Earth/data/scales/provinces/7/4059": [
+"8412b5c0937db462",
+"250fe49c5deb07fa",
+3,
+0,
+1257621,
+5639
+],
+"map/Earth/data/scales/provinces/7/4060": [
+"403543dd93f434de",
+"82770cc82a3b702c",
+3,
+0,
+1263260,
+5885
+],
+"map/Earth/data/scales/provinces/7/447": [
+"f7d32a42485c66ad",
+"4a37ee0921ce7b6a",
+3,
+0,
+1269145,
+1125
+],
+"map/Earth/data/scales/provinces/7/451": [
+"de9524a6fbaa64f8",
+"58e50f527ec88f3b",
+3,
+0,
+1270270,
+850
+],
+"map/Earth/data/scales/provinces/7/478": [
+"7e97a379b73684c8",
+"c168553ce981e070",
+3,
+0,
+1271120,
+5309
+],
+"map/Earth/data/scales/provinces/7/479": [
+"1a9a47603aee9312",
+"180bb14f8d8a4cae",
+2,
+0,
+1276429,
+10606
+],
+"map/Earth/data/scales/provinces/7/480": [
+"96d0c7a2b29b31ea",
+"5605571ffbb4ddd7",
+2,
+0,
+1287035,
+8551
+],
+"map/Earth/data/scales/provinces/7/484": [
+"f5960fd38de82d6c",
+"2bce30a8f3d120c4",
+3,
+0,
+1295586,
+3943
+],
+"map/Earth/data/scales/provinces/7/485": [
+"5ab4b647d862619f",
+"3b0a6fceb1577c67",
+3,
+0,
+1299529,
+2518
+],
+"map/Earth/data/scales/provinces/7/507": [
+"d14569a148deb1b3",
+"63d3316cd50d8ad2",
+5,
+0,
+1302047,
+4981
+],
+"map/Earth/data/scales/provinces/7/508": [
+"cb444f736359f5da",
+"3f545490bf2467a3",
+3,
+0,
+1307028,
+4401
+],
+"map/Earth/data/scales/provinces/7/509": [
+"901d92c69b687b5d",
+"6875d9ea11e68b4d",
+2,
+0,
+1311429,
+6386
+],
+"map/Earth/data/scales/provinces/7/513": [
+"2b5104cb2abb087b",
+"a23a913a9078f0fc",
+3,
+0,
+1317815,
+6327
+],
+"map/Earth/data/scales/provinces/7/514": [
+"33ecd892486e012b",
+"01416aa0a533edd9",
+3,
+0,
+1324142,
+3621
+],
+"map/Earth/data/scales/provinces/7/515": [
+"ac64c17f7914342d",
+"3152e02078e2aaa9",
+3,
+0,
+1327763,
+3518
+],
+"map/Earth/data/scales/provinces/7/596": [
+"6e833ecf77c1b8a0",
+"ebea19429f9e1e9e",
+3,
+0,
+1331281,
+2798
+],
+"map/Earth/data/scales/provinces/7/598": [
+"b3565583cc239316",
+"222ca9261b184d0b",
+3,
+0,
+1334079,
+2936
+],
+"map/Earth/data/scales/provinces/7/600": [
+"8e8072d764423c35",
+"366ed3fcd7261f85",
+3,
+0,
+1337015,
+3899
+],
+"map/Earth/data/scales/provinces/7/601": [
+"2dff82d5a79a4d74",
+"5ac449831b75467e",
+4,
+0,
+1340914,
+3120
+],
+"map/Earth/data/scales/provinces/7/602": [
+"8e247312aa5e1fb9",
+"781d0d30233d70de",
+4,
+0,
+1344034,
+3770
+],
+"map/Earth/data/scales/provinces/7/606": [
+"8d05ff56f7bf61f3",
+"6f73d10d4d5b735e",
+2,
+0,
+1347804,
+9302
+],
+"map/Earth/data/scales/provinces/7/607": [
+"b238b7569945cc57",
+"481ed69695f3c025",
+3,
+0,
+1357106,
+5446
+],
+"map/Earth/data/scales/provinces/7/615": [
+"eb6060342f76783b",
+"bfc81f2474cd9f1a",
+3,
+0,
+1362552,
+4932
+],
+"map/Earth/data/scales/provinces/7/617": [
+"419d6add8876649a",
+"9c39a7992b849c5c",
+3,
+0,
+1367484,
+5147
+],
+"map/Earth/data/scales/provinces/7/620": [
+"926623dee60a1a2e",
+"83500cc09184bea7",
+3,
+0,
+1372631,
+5916
+],
+"map/Earth/data/scales/provinces/7/621": [
+"529da132d52c2c15",
+"0238f9dbce986b22",
+2,
+0,
+1378547,
+8493
+],
+"map/Earth/data/scales/provinces/7/861": [
+"173725332afb1fe3",
+"c512cd51c60544fd",
+3,
+0,
+1387040,
+2480
+],
+"map/Earth/data/scales/provinces/7/903": [
+"20ec7cb23fae1aca",
+"b73c209c2e3ffa41",
+3,
+0,
+1389520,
+6162
+],
+"map/Earth/data/scales/provinces/7/904": [
+"e861e79cb21e38c6",
+"d8120628fd131d53",
+3,
+0,
+1395682,
+4563
+],
+"map/Earth/data/scales/provinces/7/907": [
+"59ad2475085ca4ca",
+"da7db79ee7966714",
+3,
+0,
+1400245,
+7335
+],
+"map/Earth/data/scales/provinces/7/908": [
+"8eae34a965a27a6e",
+"a7d44ec16200f3ca",
+3,
+0,
+1407580,
+15051
+],
+"map/Earth/data/scales/provinces/7/912": [
+"4de51eff2c0f3d9e",
+"ffc4067783f9c194",
+3,
+0,
+1422631,
+22529
+],
+"map/Earth/data/scales/provinces/7/913": [
+"361991501650aae5",
+"ba7e95a63060989c",
+4,
+0,
+1445160,
+3513
+],
+"map/Earth/data/scales/provinces/7/915": [
+"19d7e277599d73f4",
+"ca553463f4402aab",
+2,
+0,
+1448673,
+7093
+],
+"map/Earth/data/scales/provinces/7/916": [
+"137b5021afb8c941",
+"3c6c925a5bf92f75",
+3,
+0,
+1455766,
+7583
+],
+"map/Earth/data/scales/provinces/7/917": [
+"aa33fcbd7476c71f",
+"44045fdbe004726f",
+3,
+0,
+1463349,
+6139
+],
+"map/Earth/data/wasteland_maps/1491322554874fgiricbv": [
+"dfaa94316a0f15ce",
+"26ac4c20cf0f9305",
+198,
+15,
+1469488,
+1759
+],
+"map/Earth/data/wasteland_maps/1491322696111bgqbzcvv": [
+"a5fc399ff7ec1442",
+"11c28a5c6bf45550",
+198,
+27,
+1471247,
+2232
+],
+"map/Earth/data/wasteland_maps/1491747166054nwkzsfau": [
+"608a7b04b5ffefe2",
+"bb3b119fa3e9c523",
+199,
+16,
+1473479,
+2000
+],
+"map/Earth/data/wasteland_maps/1522413782878swtppavl": [
+"1e2adf2c00fd98bb",
+"6af218f494789703",
+198,
+28,
+1475479,
+1833
+],
+"map/Earth/data/wasteland_maps/1541172304467wwdeebku": [
+"abbd0457cef4e703",
+"0c5fa58df1433886",
+198,
+9,
+1477312,
+1703
+],
+"map/Earth/data/wasteland_maps/1701447300681qdgvqtoz": [
+"0bd036ffe38650f5",
+"d626bc8588547f45",
+199,
+10,
+1479015,
+552
+],
+"map/Earth/formable_civs/acaa": [
+"805e02a4cab577a1",
+"3c43418fe3bcf9ea",
+240,
+31,
+1479567,
+112
+],
+"map/Earth/formable_civs/arab": [
+"8b7da49017779ead",
+"058576593ba1d4f9",
+240,
+212,
+1479679,
+149
+],
+"map/Earth/formable_civs/arm_m": [
+"e6d8fb2bc371781d",
+"b2027defcb26f05c",
+240,
+32,
+1479828,
+28
+],
+"map/Earth/formable_civs/durr": [
+"5b0088f946b71505",
+"5f5ff609be6198b2",
+240,
+39,
+1479856,
+43
+],
+"map/Earth/formable_civs/estt": [
+"5982ac9f350fe32d",
+"86876d195c4a48f9",
+240,
+33,
+1479899,
+27
+],
+"map/Earth/formable_civs/hype": [
+"2ee321d59a875a19",
+"9cd8bd216aaeddfd",
+240,
+42,
+1479926,
+96
+],
+"map/Earth/formable_civs/mon_m": [
+"9b287e829926bbc6",
+"92f0df337f65a63d",
+240,
+52,
+1480022,
+159
+],
+"map/Earth/formable_civs/qin": [
+"ded01a2b75cd8bd1",
+"d41fa7ae0225ae16",
+240,
+59,
+1480181,
+54
+],
+"map/Earth/formable_civs/qin_f": [
+"1174e1e1e16b2286",
+"fb10bb66349ab504",
+240,
+32,
+1480235,
+51
+],
+"map/Earth/formable_civs/rus2": [
+"9ce207c689be68ba",
+"533d21df4dd85042",
+240,
+32,
+1480286,
+41
+],
+"map/Earth/formable_civs/rus_c": [
+"669cde2b4c7c86e2",
+"59d0ac01aff62856",
+239,
+64,
+1480327,
+206
+],
+"map/Earth/formable_civs/rus_m": [
+"5575e00ed2af4f58",
+"035f8b2b283240c1",
+240,
+67,
+1480533,
+227
+],
+"map/Earth/formable_civs/selj": [
+"76b4c3bdfcae419a",
+"2aad46a3866b2f0c",
+240,
+43,
+1480760,
+95
+],
+"map/Earth/formable_civs/slavia": [
+"0ce989d04ad4308b",
+"98b9617ab4561be5",
+240,
+76,
+1480855,
+58
+],
+"map/Earth/formable_civs/spqr": [
+"e1dac3ac0545680e",
+"7769e4b70d7444cf",
+240,
+182,
+1480913,
+88
+],
+"map/Earth/formable_civs/tib2": [
+"34052be1406d6ace",
+"3c73298ff303640c",
+240,
+31,
+1481001,
+36
+],
+"map/Earth/formable_civs/tukk": [
+"2574b77df6624a46",
+"143f60eda751ccde",
+240,
+50,
+1481037,
+39
+],
+"map/Earth/formable_civs/tur_m": [
+"31fa4dcb1ca6a445",
+"f17aa8d2102aeb5e",
+240,
+56,
+1481076,
+58
+],
+"map/Earth/formable_civs/turr": [
+"7bcdda62670f7146",
+"9e8490850cb8a45f",
+240,
+54,
+1481134,
+44
+],
+"map/Earth/formable_civs/umayy": [
+"5d92270a71e3f4f0",
+"15a35953efafc07e",
+240,
+42,
+1481178,
+157
+],
+"map/Earth/formable_civs/vslavia": [
+"1ab1137c127852f7",
+"bcb1fdedcd831fe6",
+240,
+94,
+1481335,
+48
+],
+"map/Earth/formable_civs/xitur": [
+"f56520c7d0239b83",
+"023902acacd16c0a",
+240,
+39,
+1481383,
+47
+],
+"map/Earth/formable_civs/yuan": [
+"092d53eaaa6a2dec",
+"bb4c177d1fcac957",
+240,
+32,
+1481430,
+55
+],
+"map/Earth/province_names/names": [
+"c9367d4fad63a2b6",
+"67234fb10c6f8f61",
+0,
+0,
+1481485,
+1390
+],
+"map/Earth/scenarios/Age_of_Civilizations": [
+"52e7d3a2a828ec2a",
+"842e7bd62338cd19",
+1,
+1,
+1482875,
+41
+],
+"map/Earth/scenarios/worldwar2/events/worldwar2_E": [
+"aaaeace6e52c0e16",
+"381a2e3d7c61f58a",
+16286,
+25,
+1482916,
+341080
+],
+"map/Earth/scenarios/worldwar2/worldwar2_C": [
+"8d4f593b2c7c68ee",
+"636da0e492d554aa",
+160,
+2,
+1823996,
+6785
+],
+"map/Earth/scenarios/worldwar2/worldwar2_PD": [
+"2d41b6787bbb77af",
+"5976d2941a21e214",
+168,
+1,
+1830781,
+372
+],
+"map/Earth/scenarios/worldwar2/worldwar2_W": [
+"619731c84a2350f2",
+"c08744256ad13905",
+185,
+1,
+1831153,
+43
+],
+"map/Earth/scenarios/worldwar2e/events/worldwar2e_E": [
+"32d3e0521a5d078a",
+"1b04b92d15917d6c",
+16797,
+121,
+1831196,
+433591
+],
+"map/Earth/scenarios/worldwar2e/worldwar2e_C": [
+"67cf932ca7131dbc",
+"b48937ec2872259d",
+160,
+2,
+2264787,
+7609
+],
+"map/Earth/scenarios/worldwar2e/worldwar2e_PD": [
+"104aef0a8fb72cc4",
+"c61a03ca6ea86bd6",
+168,
+1,
+2272396,
+380
+],
+"map/Earth/scenarios/worldwar2e/worldwar2e_W": [
+"619731c84a2350f2",
+"c08744256ad13905",
+185,
+1,
+2272776,
+43
+],
+"map/Earth/scenarios/worldwar2i/worldwar2i_C": [
+"ad8dbf9ceb513646",
+"0fbb8d5aab332187",
+160,
+2,
+2272819,
+6769
+],
+"map/Earth/scenarios/worldwar2i/worldwar2i_PD": [
+"29025f1f915ac427",
+"9c73f174fd2421a4",
+168,
+1,
+2279588,
+366
+],
+"map/Earth/scenarios/worldwar2i/worldwar2i_W": [
+"619731c84a2350f2",
+"c08744256ad13905",
+185,
+1,
+2279954,
+43
+],
+"map/Earth/scenarios/worldwar2n/events/worldwar2n_E": [
+"32d03894308da01e",
+"ebbbac27069b46d4",
+13056,
+25,
+2279997,
+520
+],
+"map/Earth/scenarios/worldwar2n/worldwar2n_C": [
+"dc6d1cfcc877d0b4",
+"89b3b868be708f2a",
+160,
+2,
+2280517,
+5415
+],
+"map/Earth/scenarios/worldwar2n/worldwar2n_PD": [
+"f58ca7ffb9e8be63",
+"c005ca94c29c05b1",
+168,
+1,
+2285932,
+375
+],
+"map/Earth/scenarios/worldwar2n/worldwar2n_W": [
+"6c871537d095d0cb",
+"4151d18209d52b3f",
+185,
+1,
+2286307,
+36
+],
+"music/Age_of_Civilizations": [
+"323c2dfb92d3a303",
+"7a9048745f328b97",
+0,
+141,
+2286343,
+52
+]
+},
+"left_out": [
+"map/Earth/scenarios/1440",
+"map/Earth/scenarios/1618709262337ewlvmxtm",
+"map/Earth/scenarios/1688487048256qyteqazn",
+"map/Earth/scenarios/1688592245852mmxvpgmu",
+"map/Earth/scenarios/1697883762415tblkmkyf",
+"map/Earth/scenarios/1715548091503dwqretjf",
+"map/Earth/scenarios/1720715353810inyjzryw",
+"map/Earth/scenarios/coldwar",
+"map/Earth/scenarios/highcastle",
+"map/Earth/scenarios/modernworld"
+]
+}

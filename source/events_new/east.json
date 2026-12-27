@@ -1,0 +1,5268 @@
+[
+ {
+  "id": "al_revolt",
+  "date": "1914-05-23",
+  "who": "ALB",
+  "title": "Rebels at the Gates of Durrës",
+  "text": "Peasants of central Albania, suspicious of the foreign prince and his advisers, rise and close in on Durrës. The prince briefly takes refuge on an Italian ship.",
+  "article": "1914–1915 Muslim revolts in Albania",
+  "source": "Miranda Vickers, The Albanians: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold out and ask the powers for help",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "ITA": -3
+     }
+    }
+   },
+   {
+    "label": "Meet the rebels' demands",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_suttner",
+  "date": "1914-06-21",
+  "who": "AUH",
+  "title": "The Peace Baroness Is Gone",
+  "text": "Bertha von Suttner, author of Lay Down Your Arms and winner of the Nobel Peace Prize, dies in Vienna. A peace congress she had helped to plan was to meet there in the autumn.",
+  "article": "Bertha von Suttner",
+  "source": "Brigitte Hamann, Bertha von Suttner: A Life for Peace",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour her work",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "USA": 3
+     }
+    }
+   },
+   {
+    "label": "Let the moment pass quietly",
+    "real": false,
+    "fx": {}
+   }
+  ]
+ },
+ {
+  "id": "au_sarajevo_riots",
+  "date": "1914-06-29",
+  "who": "AUH",
+  "title": "A Night Against the Serbs",
+  "text": "The morning after the Archduke's murder, crowds in Sarajevo wreck Serb shops, homes, a school and a hotel. The authorities are slow to step in.",
+  "article": "Anti-Serb riots in Sarajevo",
+  "source": "Christopher Clark, The Sleepwalkers",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the crowds run, then declare martial law",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Protect Serb subjects at once",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_loan",
+  "date": "1914-07-15",
+  "who": "BUL",
+  "title": "A Loan From Berlin",
+  "text": "Bulgaria needs money after two wars. A consortium led by the German Disconto bank offers a large loan with strings on mines and railways. Deputies shout and throw things as it is pushed through.",
+  "article": "Disconto-Gesellschaft",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take the German loan",
+    "real": true,
+    "fx": {
+     "money": 220,
+     "opinion": {
+      "GER": 15,
+      "RUS": -8,
+      "FRA": -6
+     }
+    }
+   },
+   {
+    "label": "Seek money in Paris",
+    "real": false,
+    "fx": {
+     "money": 100,
+     "opinion": {
+      "FRA": 8,
+      "GER": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_polish_legions",
+  "date": "1914-08-06",
+  "who": "AUH",
+  "title": "Riflemen Cross the Frontier",
+  "text": "Józef Piłsudski leads a small band of Polish riflemen out of Cracow into Russian territory. Vienna soon folds them into Polish Legions under its own command.",
+  "article": "Polish Legions in World War I",
+  "source": "Norman Davies, God's Playground",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise Polish Legions",
+    "real": true,
+    "fx": {
+     "manpower": 15000,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Disband the irregulars",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_poles_manifesto",
+  "date": "1914-08-14",
+  "who": "RUS",
+  "title": "A Promise to the Poles",
+  "text": "The commander in chief issues an appeal to the Poles, promising a reunited Poland with its own faith, language and self government under the Tsar. No law stands behind it.",
+  "article": "Grand Duke Nicholas Nikolaevich of Russia (born 1856)",
+  "source": "Norman Stone, The Eastern Front 1914-1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Promise autonomy under the Tsar",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "FRA": 10,
+      "GBR": 10
+     },
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Say nothing about Poland",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Proclaim an independent Poland",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": 6,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_cer",
+  "date": "1914-08-16",
+  "who": "SER",
+  "title": "Victory on Mount Cer",
+  "text": "A badly shod and short of shells Serbian army meets the invaders on the slopes of Cer and drives them back across the Drina. It is the first Allied victory of the war.",
+  "article": "Battle of Cer",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Counterattack on Cer",
+    "real": true,
+    "fx": {
+     "manpower": -16000,
+     "prestige": 10,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Fall back to the interior",
+    "real": false,
+    "fx": {
+     "prestige": -6,
+     "stability": -0.03
+    }
+   }
+  ],
+  "need": [
+   "war:SER:AUH"
+  ]
+ },
+ {
+  "id": "se_atrocities",
+  "date": "1914-08-20",
+  "who": "SER",
+  "title": "What Was Done in the Mačva",
+  "text": "Returning troops find villages in the Mačva and around Šabac where civilians, including women and children, have been hanged, shot and burned by the invading army. A Swiss criminologist is asked to record it.",
+  "article": "Archibald Reiss",
+  "source": "R. A. Reiss, Report upon the Atrocities Committed by the Austro-Hungarian Army",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Invite a neutral inquiry",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "GBR": 8,
+      "USA": 8,
+      "FRA": 6
+     }
+    }
+   },
+   {
+    "label": "Answer in kind on prisoners",
+    "real": false,
+    "fx": {
+     "prestige": -9,
+     "opinion": {
+      "USA": -12
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:SER:AUH"
+  ]
+ },
+ {
+  "id": "ru_petrograd_name",
+  "date": "1914-08-31",
+  "who": "RUS",
+  "title": "A Name Less German",
+  "text": "Saint Petersburg sounds too German for a country at war with Germany. By order of the Tsar the capital is to be called Petrograd, and shop signs are being repainted.",
+  "article": "Saint Petersburg",
+  "source": "Joshua Sanborn, Imperial Apocalypse",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rename the capital",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Keep the old name",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_lviv_lost",
+  "date": "1914-09-03",
+  "who": "AUH",
+  "title": "Lemberg Is Given Up",
+  "text": "The armies in Galicia fall back and Lemberg, the provincial capital, passes to the Russians. Officials, families and many Jews crowd the roads and trains westward.",
+  "article": "Battle of Galicia",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Retreat to the Carpathians",
+    "real": true,
+    "fx": {
+     "manpower": -30000,
+     "prestige": -6,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Stand and fight before Lemberg",
+    "real": false,
+    "fx": {
+     "manpower": -70000,
+     "prestige": -4
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:RUS"
+  ]
+ },
+ {
+  "id": "au_thalerhof",
+  "date": "1914-09-04",
+  "who": "AUH",
+  "title": "The Camp at Thalerhof",
+  "text": "Thousands of Ruthenians from Galicia and Bukovina, suspected of loving Russia on slight or no evidence, are confined on a field near Graz. Disease kills many before proper huts are built.",
+  "article": "Thalerhof internment camp",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Intern the suspects",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Require evidence before arrest",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_refugees_vienna",
+  "date": "1914-10-01",
+  "who": "AUH",
+  "title": "Galicia Comes to Vienna",
+  "text": "Refugees from Galicia, many of them Jews, fill lodgings and soup kitchens in Vienna. Sympathy wears thin as food grows dear, and ugly talk follows.",
+  "article": "History of the Jews in Austria",
+  "source": "Maureen Healy, Vienna and the Fall of the Habsburg Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Support the refugees",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Turn them away from the capital",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_sarajevo_trial",
+  "date": "1914-10-28",
+  "who": "AUH",
+  "title": "Verdict on the Conspirators",
+  "text": "A Sarajevo court sentences the plotters of June. Princip and others under twenty cannot be hanged under the law and get long terms, while several older men are condemned to death.",
+  "article": "Gavrilo Princip",
+  "source": "Vladimir Dedijer, The Road to Sarajevo",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep to the age limit in law",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "opinion": {
+      "USA": 3
+     }
+    }
+   },
+   {
+    "label": "Hang them all regardless",
+    "real": false,
+    "fx": {
+     "prestige": -5,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_trakl",
+  "date": "1914-11-03",
+  "who": "AUH",
+  "title": "A Poet in the Military Hospital",
+  "text": "Georg Trakl, a young poet and army pharmacist, had been left to tend some ninety badly wounded men after the fighting at Gródek. He dies of an overdose in a Cracow hospital.",
+  "article": "Georg Trakl",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send trained staff to the field hospitals",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "manpower": 6000
+    }
+   },
+   {
+    "label": "Make do with what there is",
+    "real": false,
+    "fx": {
+     "manpower": -4000
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_kolubara",
+  "date": "1914-12-03",
+  "who": "SER",
+  "title": "The Old King Takes a Rifle",
+  "text": "With the army near collapse, fresh shells arrive and Marshal Putnik and General Mišić strike back. King Peter visits the trenches. Within two weeks Belgrade is free again.",
+  "article": "Battle of Kolubara",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Counterattack now",
+    "real": true,
+    "fx": {
+     "manpower": -20000,
+     "prestige": 9,
+     "stability": 0.05
+    }
+   },
+   {
+    "label": "Withdraw and save the army",
+    "real": false,
+    "fx": {
+     "prestige": -5,
+     "stability": -0.05
+    }
+   }
+  ],
+  "need": [
+   "war:SER:AUH"
+  ]
+ },
+ {
+  "id": "se_nis_declaration",
+  "date": "1914-12-07",
+  "who": "SER",
+  "title": "A War to Unite",
+  "text": "Meeting at Niš, the government declares that Serbia's aim is to free and unite all Serbs, Croats and Slovenes. The promise reaches beyond anything the Allies have agreed.",
+  "article": "Niš Declaration",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Declare for South Slav union",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3,
+     "opinion": {
+      "ITA": -8
+     }
+    }
+   },
+   {
+    "label": "Seek only Bosnia and an outlet",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "opinion": {
+      "ITA": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_potiorek",
+  "date": "1914-12-22",
+  "who": "AUH",
+  "title": "The General Who Lost Belgrade",
+  "text": "Three invasions of Serbia have failed with dreadful losses, and Belgrade has been taken and lost within a fortnight. General Potiorek is relieved of his command.",
+  "article": "Oskar Potiorek",
+  "source": "Geoffrey Wawro, A Mad Catastrophe",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Retire Potiorek",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Keep him for another attempt",
+    "real": false,
+    "fx": {
+     "manpower": -20000,
+     "stability": -0.04
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:SER"
+  ]
+ },
+ {
+  "id": "ru_sarikamish",
+  "date": "1914-12-22",
+  "who": "RUS",
+  "title": "Enver on the Mountain Passes",
+  "text": "Enver Pasha sends an Ottoman army over the winter mountains to cut off the Caucasus front. Thousands freeze before they fire a shot. The Russian command wavers, then decides to hold.",
+  "article": "Battle of Sarikamish",
+  "source": "Michael A. Reynolds, Shattering Empires",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold Sarikamish and counterattack",
+    "real": true,
+    "fx": {
+     "manpower": -25000,
+     "prestige": 6,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Withdraw toward Tiflis",
+    "real": false,
+    "fx": {
+     "prestige": -7,
+     "stability": -0.04
+    }
+   }
+  ],
+  "need": [
+   "war:RUS:OTT"
+  ]
+ },
+ {
+  "id": "ru_muromets",
+  "date": "1914-12-23",
+  "who": "RUS",
+  "title": "Giants in the Air",
+  "text": "Russia forms a squadron of four engined Ilya Muromets aircraft, designed by Igor Sikorsky. No other army has bombers so large, and the crews can walk about inside them.",
+  "article": "Sikorsky Ilya Muromets",
+  "source": "Norman Stone, The Eastern Front 1914-1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Form a heavy bomber squadron",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "prestige": 6
+    }
+   },
+   {
+    "label": "Buy small French scouts instead",
+    "real": false,
+    "fx": {
+     "money": -40,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "al_vlore_occupied",
+  "date": "1914-12-26",
+  "who": "ALB",
+  "title": "Marines Land at Vlorë",
+  "text": "With Europe at war, Italy lands marines at Vlorë, saying it is there to keep order. It has already taken the island that guards the bay.",
+  "article": "Vlorë",
+  "source": "Miranda Vickers, The Albanians: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Protest and accept the landing",
+    "real": true,
+    "fx": {
+     "prestige": -4,
+     "opinion": {
+      "ITA": 6
+     }
+    }
+   },
+   {
+    "label": "Arm the townspeople",
+    "real": false,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 3,
+     "opinion": {
+      "ITA": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_scottish",
+  "date": "1915-01-10",
+  "who": "SER",
+  "title": "Women Surgeons From Scotland",
+  "text": "A hospital unit staffed by women, raised by Scottish suffragists, begins work at Kragujevac. The British War Office had told its founder, Elsie Inglis, to go home and sit still.",
+  "article": "Scottish Women's Hospitals for Foreign Service",
+  "source": "Leah Leneman, In the Service of Life",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Welcome the women's hospitals",
+    "real": true,
+    "fx": {
+     "manpower": 8000,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "Ask for money instead",
+    "real": false,
+    "fx": {
+     "money": 40
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_typhus",
+  "date": "1915-01-15",
+  "who": "SER",
+  "title": "Typhus in Every Town",
+  "text": "Typhus spreads from crowded hospitals and prisoner camps through the whole country. More than a hundred thousand die, and many of the few doctors are among them.",
+  "article": "Ludwik Hirszfeld",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appeal for foreign medical missions",
+    "real": true,
+    "fx": {
+     "manpower": 30000,
+     "opinion": {
+      "GBR": 5,
+      "USA": 5
+     },
+     "money": -50
+    }
+   },
+   {
+    "label": "Manage with the doctors at home",
+    "real": false,
+    "fx": {
+     "manpower": -70000,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_jaegers",
+  "date": "1915-02-25",
+  "who": "FIN",
+  "title": "Secret Students of War",
+  "text": "Young Finns slip abroad to a course in Germany, disguised as a scouting camp. They will return as the Jäger battalion, trained soldiers for a country that has no army.",
+  "article": "Jäger Movement",
+  "source": "David Kirby, A Concise History of Finland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send volunteers to Germany",
+    "real": true,
+    "fx": {
+     "manpower": 2000,
+     "opinion": {
+      "GER": 10,
+      "RUS": -12
+     }
+    }
+   },
+   {
+    "label": "Stay loyal and quiet",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "RUS": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_resignation",
+  "date": "1915-03-06",
+  "who": "GRE",
+  "title": "Venizelos Walks Out",
+  "text": "Venizelos wants Greek troops sent to the Dardanelles. The King and the General Staff refuse, and the prime minister resigns. The country begins to split in two.",
+  "article": "Eleftherios Venizelos",
+  "source": "George B. Leontaritis, Greece and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep out and let him go",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "GER": 8,
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Send a force to the Dardanelles",
+    "real": false,
+    "fx": {
+     "manpower": -15000,
+     "opinion": {
+      "GBR": 20,
+      "FRA": 15,
+      "OTT": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_przemysl_falls",
+  "date": "1915-03-22",
+  "who": "RUS",
+  "title": "The Fortress Starves",
+  "text": "After months of siege the Austrian garrison of Przemyśl blows up its forts and surrenders with more than 100,000 men. It is the best news Russia has had since the autumn.",
+  "article": "Siege of Przemyśl",
+  "source": "Alexander Watson, The Fortress",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Celebrate and press into the Carpathians",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "manpower": -30000,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Celebrate and dig in",
+    "real": false,
+    "fx": {
+     "prestige": 5,
+     "stability": 0.01
+    }
+   }
+  ],
+  "need": [
+   "war:RUS:AUH"
+  ]
+ },
+ {
+  "id": "au_28th",
+  "date": "1915-04-03",
+  "who": "AUH",
+  "title": "The Regiment From Prague",
+  "text": "A large part of a Prague infantry regiment is captured in the Carpathians. The high command calls it desertion and the regiment is struck from the rolls, and Czechs are marked as unreliable.",
+  "article": "Carpathian Mountains",
+  "source": "Richard Lein, Pflichterfüllung oder Hochverrat",
+  "disputed": "Historians dispute whether the men deserted or were simply overrun.",
+  "choices": [
+   {
+    "label": "Dissolve the regiment in disgrace",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "manpower": -3000
+    }
+   },
+   {
+    "label": "Hold an inquiry first",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_petrovic",
+  "date": "1915-04-03",
+  "who": "SER",
+  "title": "The Painter as Nurse",
+  "text": "Nadežda Petrović, one of the country's finest painters and a volunteer nurse since the Balkan Wars, dies of typhus at the military hospital in Valjevo.",
+  "article": "Nadežda Petrović",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give the volunteer nurses supplies",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "manpower": 5000
+    }
+   },
+   {
+    "label": "Spend it all on ammunition",
+    "real": false,
+    "fx": {
+     "manpower": -3000
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_bread_cards",
+  "date": "1915-04-11",
+  "who": "AUH",
+  "title": "Bread by Ticket",
+  "text": "Vienna begins to issue cards for bread and flour. A card is a right to buy, not a promise that there will be anything to buy, and the queues start in the night.",
+  "article": "Rationing",
+  "source": "Maureen Healy, Vienna and the Fall of the Habsburg Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ration bread",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "money": -20
+    }
+   },
+   {
+    "label": "Leave prices to the market",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_gambetta",
+  "date": "1915-04-27",
+  "who": "AUH",
+  "title": "Torpedo Off Italy",
+  "text": "An Austrian submarine under Georg von Trapp torpedoes the French cruiser Léon Gambetta at night. Most of her crew are lost, and the French pull their big ships farther south.",
+  "article": "French cruiser Léon Gambetta",
+  "source": "Paul G. Halpern, A Naval History of World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the submarines hunting",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "money": -40
+    }
+   },
+   {
+    "label": "Keep them near harbour",
+    "real": false,
+    "fx": {
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:FRA"
+  ]
+ },
+ {
+  "id": "au_yugoslav_committee",
+  "date": "1915-04-30",
+  "who": "AUH",
+  "title": "South Slavs Abroad",
+  "text": "Croat, Serb and Slovene exiles form a Yugoslav Committee to argue in London and Paris for a South Slav state outside the Habsburg realm.",
+  "article": "Yugoslav Committee",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Charge the exiles with treason",
+    "real": true,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Offer the South Slavs reform",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_gorlice",
+  "date": "1915-05-02",
+  "who": "AUH",
+  "title": "Breakthrough at Gorlice",
+  "text": "After a short and heavy bombardment, German and Austrian troops break the Russian line between Gorlice and Tarnów. Within weeks Przemyśl is taken back and Lemberg follows.",
+  "article": "Gorlice–Tarnów offensive",
+  "source": "Norman Stone, The Eastern Front 1914-1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack beside the Germans",
+    "real": true,
+    "fx": {
+     "manpower": -40000,
+     "prestige": 7,
+     "opinion": {
+      "GER": 8
+     }
+    }
+   },
+   {
+    "label": "Insist on an Austrian plan alone",
+    "real": false,
+    "fx": {
+     "manpower": -60000,
+     "opinion": {
+      "GER": -15
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:RUS"
+  ]
+ },
+ {
+  "id": "ru_jews_expelled",
+  "date": "1915-05-05",
+  "who": "RUS",
+  "title": "Ordered Out in a Day",
+  "text": "The army, seeking someone to blame for its defeats, orders Jews out of large parts of Kovno and Courland with a day or two of notice. Families leave in goods wagons. Charges of spying are unfounded.",
+  "article": "History of the Jews in Russia",
+  "source": "Eric Lohr, Nationalizing the Russian Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Carry out the expulsions",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -4,
+     "opinion": {
+      "USA": -12,
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Overrule the generals",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "USA": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_moscow_riot",
+  "date": "1915-06-10",
+  "who": "RUS",
+  "title": "Three Days of Broken Glass",
+  "text": "Crowds in Moscow loot shops and homes belonging to people with German names, many of them Russian subjects. Pianos are thrown from windows. The police stand by for two days before troops fire.",
+  "article": "Anti-German sentiment",
+  "source": "Eric Lohr, Nationalizing the Russian Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let it burn, then restore order",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "money": -60
+    }
+   },
+   {
+    "label": "Stop the mob on the first day",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_war_industries",
+  "date": "1915-06-10",
+  "who": "RUS",
+  "title": "Factory Owners Organise",
+  "text": "Shells and rifles are running out. Moscow businessmen set up War Industries Committees to share orders among private firms, and later invite workers to elect their own delegates.",
+  "article": "Alexander Guchkov",
+  "source": "Peter Gatrell, Russia's First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let industry organise",
+    "real": true,
+    "fx": {
+     "money": -60,
+     "stability": 0.02,
+     "manpower": 8000
+    }
+   },
+   {
+    "label": "Leave supply to the War Ministry",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_hus",
+  "date": "1915-07-06",
+  "who": "AUH",
+  "title": "Five Hundred Years After Hus",
+  "text": "In Geneva, on the anniversary of the burning of Jan Hus, Professor Masaryk declares openly against the monarchy and for an independent Czech nation.",
+  "article": "Tomáš Masaryk",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Arrest his friends and family",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Court the Czech deputies",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_warsaw_lost",
+  "date": "1915-08-05",
+  "who": "RUS",
+  "title": "Leaving Warsaw",
+  "text": "The army abandons Warsaw, blowing the Vistula bridges behind it. Factories are stripped, church bells are taken down, and the roads east fill with carts.",
+  "article": "Great Retreat (Russia)",
+  "source": "Norman Stone, The Eastern Front 1914-1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give up Warsaw and save the army",
+    "real": true,
+    "fx": {
+     "prestige": -7,
+     "stability": -0.02,
+     "manpower": -10000
+    }
+   },
+   {
+    "label": "Hold the city at any cost",
+    "real": false,
+    "fx": {
+     "manpower": -70000,
+     "prestige": -3
+    }
+   }
+  ],
+  "need": [
+   "war:RUS:GER"
+  ]
+ },
+ {
+  "id": "ru_progressive_bloc",
+  "date": "1915-09-07",
+  "who": "RUS",
+  "title": "A Majority Asks to Help",
+  "text": "Most of the Duma and part of the State Council unite in a Progressive Bloc. They ask for a government that has public confidence. The Tsar's answer is to suspend the session.",
+  "article": "Progressive Bloc (Russia)",
+  "source": "Orlando Figes, A People's Tragedy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the Duma home",
+    "real": true,
+    "fx": {
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Appoint ministers the Bloc can trust",
+    "real": false,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_stamboliyski_jail",
+  "date": "1915-09-17",
+  "who": "BUL",
+  "title": "A Warning to the King",
+  "text": "The peasant leader Stamboliyski tells King Ferdinand to his face that joining the Central Powers may cost him his head. He is soon arrested and sentenced to life.",
+  "article": "Aleksandar Stamboliyski",
+  "source": "John D. Bell, Peasants in Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Imprison the peasant leader",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Heed the opposition",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GER": -12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_refugees_1915",
+  "date": "1915-09-20",
+  "who": "RUS",
+  "title": "Three Million on the Road",
+  "text": "Refugees from Poland, Lithuania, Latvia and the western provinces reach cities that have no room for them. National committees and a fund named for the Grand Duchess Tatiana try to feed and house them.",
+  "article": "Grand Duchess Tatiana Nikolaevna of Russia",
+  "source": "Peter Gatrell, Russia's First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fund relief committees",
+    "real": true,
+    "fx": {
+     "money": -100,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Leave it to charity",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_salonika_landing",
+  "date": "1915-10-05",
+  "who": "GRE",
+  "title": "Guests Who Did Not Wait",
+  "text": "French and British troops come ashore at Salonika to help Serbia. Greece protests formally, while Venizelos has privately welcomed them and is forced from office the same day.",
+  "article": "Macedonian front",
+  "source": "George B. Leontaritis, Greece and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Protest but let them land",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "money": 60,
+     "opinion": {
+      "FRA": 5
+     }
+    }
+   },
+   {
+    "label": "Resist the landing",
+    "real": false,
+    "fx": {
+     "manpower": -20000,
+     "opinion": {
+      "FRA": -50,
+      "GBR": -50
+     },
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_kafka",
+  "date": "1915-10-15",
+  "who": "AUH",
+  "title": "A Traveller Wakes Changed",
+  "text": "A magazine prints a story by Franz Kafka, an insurance official in Prague, about a salesman who wakes as a monstrous insect. Few notice it in the noise of war.",
+  "article": "The Metamorphosis",
+  "source": "Reiner Stach, Kafka: The Years of Insight",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Exempt clerks of his skill from service",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "manpower": -2000
+    }
+   },
+   {
+    "label": "Every fit man to the army",
+    "real": false,
+    "fx": {
+     "manpower": 5000
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_sandes",
+  "date": "1915-11-15",
+  "who": "SER",
+  "title": "An Englishwoman Enlists",
+  "text": "Flora Sandes, who came out as a nursing volunteer, is taken into a Serbian regiment on the retreat. She will be wounded by a grenade and promoted.",
+  "article": "Flora Sandes",
+  "source": "Louise Miller, A Fine Brother",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let her serve in the ranks",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "GBR": 4
+     }
+    }
+   },
+   {
+    "label": "Send her home",
+    "real": false,
+    "fx": {}
+   }
+  ]
+ },
+ {
+  "id": "se_retreat",
+  "date": "1915-11-25",
+  "who": "SER",
+  "title": "Across the Mountains in Winter",
+  "text": "Rather than surrender, the army, the government and crowds of civilians set out through the mountains of Albania and Montenegro to the sea. Cold, hunger and attack kill a great many.",
+  "article": "Great Retreat (Serbia)",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "March to the coast",
+    "real": true,
+    "fx": {
+     "manpower": -70000,
+     "prestige": 6,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Seek terms",
+    "real": false,
+    "fx": {
+     "prestige": -10,
+     "stability": -0.07,
+     "opinion": {
+      "FRA": -35,
+      "GBR": -25
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:SER:AUH"
+  ]
+ },
+ {
+  "id": "fi_sibelius",
+  "date": "1915-12-08",
+  "who": "FIN",
+  "title": "Swans Over Ainola",
+  "text": "On his fiftieth birthday Jean Sibelius conducts the first version of his Fifth Symphony in Helsinki. The day is kept almost as a national holiday.",
+  "article": "Symphony No. 5 (Sibelius)",
+  "source": "Andrew Barnett, Sibelius",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Celebrate the composer",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Avoid a national display",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "RUS": 3
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "me_mojkovac",
+  "date": "1916-01-06",
+  "who": "MNT",
+  "title": "Christmas at Mojkovac",
+  "text": "On the Orthodox Christmas Eve and Day, a small Montenegrin force under Janko Vukotić holds the Austrians at Mojkovac and covers the Serbian army's escape.",
+  "article": "Battle of Mojkovac",
+  "source": "Elizabeth Roberts, Realm of the Black Mountain",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold to cover the Serbs",
+    "real": true,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 8,
+     "opinion": {
+      "SER": 15
+     }
+    }
+   },
+   {
+    "label": "Pull back and spare the men",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "SER": -12
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:MNT:AUH"
+  ]
+ },
+ {
+  "id": "se_corfu",
+  "date": "1916-01-20",
+  "who": "SER",
+  "title": "The Island of Recovery",
+  "text": "French ships carry the survivors to Corfu. Many arrive too weak to be saved and are buried at sea off the islet of Vido. The rest are fed, clothed and rearmed.",
+  "article": "Corfu",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rebuild the army on Corfu",
+    "real": true,
+    "fx": {
+     "manpower": 40000,
+     "opinion": {
+      "FRA": 8
+     },
+     "money": -60
+    }
+   },
+   {
+    "label": "Disperse the men as labourers",
+    "real": false,
+    "fx": {
+     "manpower": -30000,
+     "stability": -0.04
+    }
+   }
+  ],
+  "need": [
+   "war:SER:AUH"
+  ]
+ },
+ {
+  "id": "ru_erzurum",
+  "date": "1916-02-16",
+  "who": "RUS",
+  "title": "Through the Snow to Erzurum",
+  "text": "Yudenich attacks in midwinter, when nobody expects it, and takes the fortress city of Erzurum. The men wear felt boots and carry firewood on their backs.",
+  "article": "Erzurum offensive",
+  "source": "Michael A. Reynolds, Shattering Empires",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Storm the forts in winter",
+    "real": true,
+    "fx": {
+     "manpower": -12000,
+     "prestige": 8
+    }
+   },
+   {
+    "label": "Wait for spring",
+    "real": false,
+    "fx": {
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:RUS:OTT"
+  ]
+ },
+ {
+  "id": "ru_naroch",
+  "date": "1916-03-18",
+  "who": "RUS",
+  "title": "Mud at Lake Naroch",
+  "text": "France, fighting for Verdun, asks for help. Russia attacks near Lake Naroch just as the thaw turns the ground to swamp. Losses are heavy and the gains are soon lost again.",
+  "article": "Lake Naroch offensive",
+  "source": "Norman Stone, The Eastern Front 1914-1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack to relieve the French",
+    "real": true,
+    "fx": {
+     "manpower": -80000,
+     "opinion": {
+      "FRA": 15
+     },
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Wait for dry ground",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:RUS:GER"
+  ]
+ },
+ {
+  "id": "bu_calendar",
+  "date": "1916-04-14",
+  "who": "BUL",
+  "title": "April Starts Late",
+  "text": "Bulgaria adopts the western calendar used by its new allies. The last day of March is followed by the fourteenth of April.",
+  "article": "Adoption of the Gregorian calendar",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Change the calendar",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "GER": 4
+     },
+     "money": 10
+    }
+   },
+   {
+    "label": "Keep the old reckoning",
+    "real": false,
+    "fx": {}
+   }
+  ]
+ },
+ {
+  "id": "au_daylight",
+  "date": "1916-04-30",
+  "who": "AUH",
+  "title": "The Clocks Go Forward",
+  "text": "To save coal and lamp oil, the clocks are put forward an hour for the summer, as Germany is doing. Farmers complain that the cows have not been told.",
+  "article": "Daylight saving time",
+  "source": "Maureen Healy, Vienna and the Fall of the Habsburg Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Introduce summer time",
+    "real": true,
+    "fx": {
+     "money": 40
+    }
+   },
+   {
+    "label": "Leave the clocks alone",
+    "real": false,
+    "fx": {
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_asiago",
+  "date": "1916-05-15",
+  "who": "AUH",
+  "title": "Down From the Plateau",
+  "text": "Conrad moves guns and men to the Trentino and strikes south across the mountain plateaus toward the Italian plain. The attack gains ground and then stalls, while the eastern front is left thin.",
+  "article": "Battle of Asiago",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Strike at Italy from the Trentino",
+    "real": true,
+    "fx": {
+     "manpower": -55000,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Keep the divisions in the east",
+    "real": false,
+    "fx": {
+     "stability": 0.01
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:ITA"
+  ]
+ },
+ {
+  "id": "gr_rupel",
+  "date": "1916-05-26",
+  "who": "GRE",
+  "title": "The Fort Handed Over",
+  "text": "Acting on orders from Athens, the garrison gives up Fort Rupel to German and Bulgarian troops without a fight. Eastern Macedonia lies open.",
+  "article": "Fort Roupel",
+  "source": "George B. Leontaritis, Greece and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Yield the fort",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -7,
+     "opinion": {
+      "GER": 8,
+      "FRA": -20,
+      "GBR": -15
+     }
+    }
+   },
+   {
+    "label": "Defend the frontier",
+    "real": false,
+    "fx": {
+     "manpower": -6000,
+     "prestige": 4,
+     "opinion": {
+      "GER": -20,
+      "BUL": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_kramar",
+  "date": "1916-06-03",
+  "who": "AUH",
+  "title": "A Deputy Sentenced to Death",
+  "text": "A military court condemns Karel Kramář, the leading Czech deputy, for high treason on thin evidence. The sentence is not carried out and he is later set free.",
+  "article": "Karel Kramář",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Condemn him",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Stop the trial",
+    "real": false,
+    "fx": {
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_battisti",
+  "date": "1916-07-12",
+  "who": "AUH",
+  "title": "The Gallows in Trento",
+  "text": "Cesare Battisti, once a deputy in the Vienna parliament, is captured in Italian uniform and hanged as a traitor. Photographs of the smiling hangman travel abroad.",
+  "article": "Cesare Battisti (politician)",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hang him",
+    "real": true,
+    "fx": {
+     "prestige": -7,
+     "opinion": {
+      "ITA": -15,
+      "USA": -5
+     }
+    }
+   },
+   {
+    "label": "Treat him as a prisoner of war",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "stability": -0.01
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:ITA"
+  ]
+ },
+ {
+  "id": "ru_turkestan_revolt",
+  "date": "1916-07-17",
+  "who": "RUS",
+  "title": "The Labour Decree",
+  "text": "A decree drafting Central Asian men to dig behind the front, issued at harvest time and after years of lost land, sets off rising after rising. Settlers are killed, and troops answer with far greater killing.",
+  "article": "Central Asian revolt of 1916",
+  "source": "Edward Dennis Sokol, The Revolt of 1916 in Russian Central Asia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Enforce the draft by force",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "manpower": 15000,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Suspend the draft in Turkestan",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_defence",
+  "date": "1916-08-30",
+  "who": "GRE",
+  "title": "A Second Government",
+  "text": "Officers in Salonika rise against the neutral policy of Athens. Venizelos soon arrives to head a rival government, and Greece has two of everything.",
+  "article": "National Defence coup d'état",
+  "source": "George B. Leontaritis, Greece and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join the war beside the Entente",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "FRA": 20,
+      "GBR": 15
+     },
+     "manpower": 10000
+    }
+   },
+   {
+    "label": "Uphold the King's neutrality",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_turtucaia",
+  "date": "1916-09-06",
+  "who": "ROM",
+  "title": "The Fall of Turtucaia",
+  "text": "Bulgarian and German forces storm the Danube fortress of Turtucaia while the main army is busy in Transylvania. Most of the garrison is lost, and confidence with it.",
+  "article": "Battle of Turtucaia",
+  "source": "Glenn E. Torrey, The Romanian Battlefront in World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Shift forces south",
+    "real": true,
+    "fx": {
+     "manpower": -28000,
+     "prestige": -6,
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Abandon the fortress early",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "manpower": -5000
+    }
+   }
+  ],
+  "need": [
+   "war:ROM:BUL"
+  ]
+ },
+ {
+  "id": "bu_tutrakan",
+  "date": "1916-09-07",
+  "who": "BUL",
+  "title": "Revenge on the Danube",
+  "text": "In barely two days Bulgarian infantry, with German support, carry the fortress of Tutrakan and take many thousands of prisoners. Losses are heavy but the country rejoices.",
+  "article": "Battle of Turtucaia",
+  "source": "Richard C. Hall, Balkan Breakthrough",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Storm the fortress",
+    "real": true,
+    "fx": {
+     "manpower": -9000,
+     "prestige": 8,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Lay a long siege",
+    "real": false,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 1
+    }
+   }
+  ],
+  "need": [
+   "war:BUL:ROM"
+  ]
+ },
+ {
+  "id": "ru_urkun",
+  "date": "1916-09-15",
+  "who": "RUS",
+  "title": "Over the Passes to China",
+  "text": "Hundreds of thousands of Kyrgyz and Kazakhs flee reprisals toward China. Many die on the high passes of cold, hunger and gunfire, and their herds are lost.",
+  "article": "Central Asian revolt of 1916",
+  "source": "Edward Dennis Sokol, The Revolt of 1916 in Russian Central Asia",
+  "disputed": "Estimates of the dead vary widely, from tens of thousands to far higher.",
+  "choices": [
+   {
+    "label": "Pursue those who fled",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Offer an amnesty and food",
+    "real": false,
+    "fx": {
+     "money": -70,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_murman",
+  "date": "1916-10-04",
+  "who": "RUS",
+  "title": "A Port That Does Not Freeze",
+  "text": "A new town is founded at the head of the Murman railway, built in haste with the labour of peasants, migrants and prisoners of war. Allied cargo can now land in winter.",
+  "article": "Murmansk",
+  "source": "Peter Gatrell, Russia's First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Finish the line and found the port",
+    "real": true,
+    "fx": {
+     "money": -130,
+     "prestige": 3,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "Rely on Archangel",
+    "real": false,
+    "fx": {
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_stuergkh",
+  "date": "1916-10-21",
+  "who": "AUH",
+  "title": "Shots in a Vienna Dining Room",
+  "text": "Friedrich Adler, son of the leader of the Social Democrats, shoots the prime minister, Count Stürgkh, who has governed without parliament since before the war.",
+  "article": "Karl von Stürgkh",
+  "source": "Maureen Healy, Vienna and the Fall of the Habsburg Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Recall parliament in time",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Carry on governing by decree",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_poland_proclaimed",
+  "date": "1916-11-05",
+  "who": "AUH",
+  "title": "A Kingdom of Poland on Paper",
+  "text": "Vienna and Berlin proclaim a Kingdom of Poland in lands taken from Russia, without saying who will be king or where its borders lie. They hope for Polish soldiers.",
+  "article": "Act of 5th November",
+  "source": "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join Germany in the proclamation",
+    "real": true,
+    "fx": {
+     "manpower": 10000,
+     "opinion": {
+      "GER": 8,
+      "RUS": -10
+     }
+    }
+   },
+   {
+    "label": "Keep Poland's future open",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "GER": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_stupidity",
+  "date": "1916-11-14",
+  "who": "RUS",
+  "title": "Stupidity or Treason",
+  "text": "Pavel Milyukov rises in the Duma, lists the government's failures and asks after each whether it is stupidity or treason. Censors cut the speech, and typed copies pass from hand to hand.",
+  "article": "Pavel Milyukov",
+  "source": "Orlando Figes, A People's Tragedy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Dismiss Stürmer and ride it out",
+    "real": true,
+    "fx": {
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Arrest Milyukov",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Accept a responsible ministry",
+    "real": false,
+    "fx": {
+     "stability": 0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_noemvriana",
+  "date": "1916-12-01",
+  "who": "GRE",
+  "title": "Gunfire in Athens",
+  "text": "French and British sailors land to seize war material and are fought off by royalist troops. Then royalists hunt Venizelists through the streets, and a blockade follows.",
+  "article": "Noemvriana",
+  "source": "George B. Leontaritis, Greece and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fire on the landing parties",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "FRA": -30,
+      "GBR": -20
+     },
+     "stability": -0.04,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Hand over the weapons",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "FRA": 10
+     },
+     "prestige": -5
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_oil_fires",
+  "date": "1916-12-05",
+  "who": "ROM",
+  "title": "Setting the Wells Alight",
+  "text": "Before the enemy arrives, a British mission led by Norton-Griffiths helps wreck the oil wells, tanks and refineries of Prahova. Black smoke hangs over the valleys for days.",
+  "article": "John Norton-Griffiths",
+  "source": "Glenn E. Torrey, The Romanian Battlefront in World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Destroy the oil works",
+    "real": true,
+    "fx": {
+     "money": -200,
+     "opinion": {
+      "GBR": 12,
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Leave them intact",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "opinion": {
+      "GBR": -15,
+      "FRA": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:ROM:GER"
+  ]
+ },
+ {
+  "id": "ru_grain_levy",
+  "date": "1916-12-12",
+  "who": "RUS",
+  "title": "Quotas for Grain",
+  "text": "Peasants are holding back grain because money buys so little. The minister of agriculture, Rittich, sets delivery quotas for every province, at fixed prices. Few of them are met in full.",
+  "article": "Prodrazverstka",
+  "source": "Peter Gatrell, Russia's First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fix delivery quotas",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": 30
+    }
+   },
+   {
+    "label": "Raise the price of grain",
+    "real": false,
+    "fx": {
+     "money": -100,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_gold",
+  "date": "1916-12-27",
+  "who": "ROM",
+  "title": "Gold on the Train to Moscow",
+  "text": "With Bucharest lost, the national bank's gold is loaded on trains and sent to Moscow for safe keeping under Russian guarantee. It will not come back.",
+  "article": "Romanian Treasure",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the gold to Russia",
+    "real": true,
+    "fx": {
+     "money": -100,
+     "opinion": {
+      "RUS": 10
+     }
+    }
+   },
+   {
+    "label": "Keep it at Iași",
+    "real": false,
+    "fx": {
+     "money": 20,
+     "stability": -0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_coronation",
+  "date": "1916-12-30",
+  "who": "AUH",
+  "title": "A Crown in Budapest",
+  "text": "Charles is crowned King of Hungary with the crown of Saint Stephen, swearing to keep the country's laws and borders. The oath ties his hands on reform.",
+  "article": "Charles I of Austria",
+  "source": "Miklós Molnár, A Concise History of Hungary",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Be crowned and take the oath",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Delay until the realm is reformed",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_toplica",
+  "date": "1917-02-27",
+  "who": "SER",
+  "title": "Toplica Rises",
+  "text": "In occupied southern Serbia, resistance to forced recruitment by Bulgaria becomes an open rising led by Kosta Pećanac and others. It is put down with mass killing and burned villages.",
+  "article": "Kosta Pećanac",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Encourage the rising",
+    "real": true,
+    "fx": {
+     "manpower": -12000,
+     "prestige": 4,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Tell the bands to lie low",
+    "real": false,
+    "fx": {
+     "stability": 0.01
+    }
+   }
+  ],
+  "need": [
+   "war:SER:BUL"
+  ]
+ },
+ {
+  "id": "au_conrad",
+  "date": "1917-03-01",
+  "who": "AUH",
+  "title": "The Chief of Staff Goes",
+  "text": "The young Emperor removes Conrad von Hötzendorf, architect of the army's plans since before the war, and sends him to command on the Italian front.",
+  "article": "Franz Conrad von Hötzendorf",
+  "source": "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Replace Conrad",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GER": 2
+     }
+    }
+   },
+   {
+    "label": "Keep him at headquarters",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "manpower": -8000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_order_one",
+  "date": "1917-03-14",
+  "who": "RUS",
+  "title": "Order Number One",
+  "text": "The Petrograd Soviet orders units to elect committees and to keep control of their own weapons. Officers lose their old titles of address. The order travels to the front faster than any denial.",
+  "article": "Petrograd Soviet Order No. 1",
+  "source": "Rex A. Wade, The Russian Revolution, 1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let soldiers' committees stand",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "manpower": -20000
+    }
+   },
+   {
+    "label": "Defy the Soviet over the army",
+    "real": false,
+    "fx": {
+     "stability": -0.08
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_sixtus",
+  "date": "1917-03-24",
+  "who": "AUH",
+  "title": "A Letter Through the Family",
+  "text": "Charles sends word to France through his wife's brother, Prince Sixtus, that he would support French claims to Alsace and Lorraine in a peace. Germany knows nothing of it.",
+  "article": "Sixtus Affair",
+  "source": "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sound out peace in secret",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "FRA": 6,
+      "GER": -6
+     },
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Stay wholly loyal to Berlin",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "GER": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_death_penalty",
+  "date": "1917-03-25",
+  "who": "RUS",
+  "title": "No More Gallows",
+  "text": "The Provisional Government abolishes the death penalty, one of the first promises of the new freedom. By summer, with desertion spreading, it will be asked to bring it back at the front.",
+  "article": "Capital punishment in Russia",
+  "source": "Rex A. Wade, The Russian Revolution, 1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Abolish the death penalty",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Keep it for soldiers",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "manpower": 10000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_women_march",
+  "date": "1917-04-01",
+  "who": "RUS",
+  "title": "Forty Thousand Women",
+  "text": "A great procession of women marches to the Duma and the Soviet to demand the vote. Vera Figner and Poliksena Shishkina-Iavein are among the leaders. The government agrees.",
+  "article": "League for Women's Equality",
+  "source": "Richard Stites, The Women's Liberation Movement in Russia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant women the vote",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Leave it for the Assembly",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_pale_ends",
+  "date": "1917-04-02",
+  "who": "RUS",
+  "title": "The Pale Is Gone",
+  "text": "A single decree sweeps away the laws that limited people by faith or nationality. Jews may now live where they like, study, hold office and serve as officers.",
+  "article": "Pale of Settlement",
+  "source": "Rex A. Wade, The Russian Revolution, 1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Abolish all such limits",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 5,
+     "opinion": {
+      "USA": 15
+     }
+    }
+   },
+   {
+    "label": "Put it off until after the war",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "USA": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_king_promise",
+  "date": "1917-04-05",
+  "who": "ROM",
+  "title": "The King Promises Land",
+  "text": "King Ferdinand tells the soldiers in the trenches that those who fought will receive land and the right to vote. Revolution next door gives the words their urgency.",
+  "article": "Ferdinand I of Romania",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Promise land and the vote",
+    "real": true,
+    "fx": {
+     "stability": 0.06,
+     "manpower": 8000
+    }
+   },
+   {
+    "label": "Make no promises in wartime",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_estonia_autonomy",
+  "date": "1917-04-12",
+  "who": "RUS",
+  "title": "One Province for Estonians",
+  "text": "After tens of thousands of Estonians march in Petrograd, the government joins the Estonian lands into one province with an elected assembly of its own.",
+  "article": "Autonomous Governorate of Estonia",
+  "source": "Toivo U. Raun, Estonia and the Estonians",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant Estonian autonomy",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Refuse to redraw provinces",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_april_theses",
+  "date": "1917-04-17",
+  "who": "RUS",
+  "title": "Ten Points From Lenin",
+  "text": "Back from exile, Lenin tells his own party to give no support to the government or the war, and to put all power in the Soviets. Many Bolsheviks at first think he has lost touch.",
+  "article": "April Theses",
+  "source": "Rex A. Wade, The Russian Revolution, 1917",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let him speak freely",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Arrest him as a German agent",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "FRA": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_adler_trial",
+  "date": "1917-05-18",
+  "who": "AUH",
+  "title": "The Accused Accuses",
+  "text": "Friedrich Adler turns his trial into an indictment of war and rule by decree, and many in Vienna listen with sympathy. He is condemned to death, later commuted.",
+  "article": "Friedrich Adler (politician)",
+  "source": "Maureen Healy, Vienna and the Fall of the Habsburg Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Commute the sentence",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Carry out the sentence",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_tisza_falls",
+  "date": "1917-05-23",
+  "who": "AUH",
+  "title": "Tisza Resigns",
+  "text": "The new King wants a wider vote in Hungary. Count Tisza will not have it and resigns, though his party still holds the parliament.",
+  "article": "István Tisza",
+  "source": "Miklós Molnár, A Concise History of Hungary",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press for franchise reform",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Keep Tisza and the old franchise",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "manpower": 3000
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_bolevec",
+  "date": "1917-05-25",
+  "who": "AUH",
+  "title": "Explosion Near Pilsen",
+  "text": "A munitions works at Bolevec outside Pilsen blows up. Some two hundred workers or more are killed, many of them women and young people.",
+  "article": "Škoda Works",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Aid the families and inspect the works",
+    "real": true,
+    "fx": {
+     "money": -70,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Restart production at once",
+    "real": false,
+    "fx": {
+     "money": 20,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_reichsrat",
+  "date": "1917-05-30",
+  "who": "AUH",
+  "title": "Parliament Sits Again",
+  "text": "After three years of silence the Austrian parliament meets. Czechs and South Slavs at once read declarations asking for states of their own under the dynasty.",
+  "article": "Imperial Council (Austria)",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Listen and offer federal reform",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Refuse all talk of federation",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_exile",
+  "date": "1917-06-11",
+  "who": "GRE",
+  "title": "The King Leaves",
+  "text": "Under an Allied ultimatum, Constantine leaves without formally abdicating, and his second son Alexander takes the throne. Venizelos returns to Athens.",
+  "article": "Constantine I of Greece",
+  "source": "Richard Clogg, A Concise History of Greece",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "The King goes into exile",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "FRA": 30,
+      "GBR": 25,
+      "GER": -20
+     }
+    }
+   },
+   {
+    "label": "Defy the ultimatum",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "opinion": {
+      "FRA": -35,
+      "GBR": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_salonika_trial",
+  "date": "1917-06-26",
+  "who": "SER",
+  "title": "Apis Before the Firing Squad",
+  "text": "Colonel Dragutin Dimitrijević, known as Apis, head of the secret Black Hand, is shot after a military trial on a doubtful charge of plotting against the Regent.",
+  "article": "Dragutin Dimitrijević",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": "Most historians hold that the main charge was not proved.",
+  "choices": [
+   {
+    "label": "Carry out the sentence",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Commute it to prison",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_amnesty",
+  "date": "1917-07-02",
+  "who": "AUH",
+  "title": "Pardon for the Traitors",
+  "text": "The Emperor pardons political prisoners, Kramář and Rašín among them. Germans in Austria are furious, and the freed men are met as heroes.",
+  "article": "Alois Rašín",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant the amnesty",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3,
+     "manpower": -1000
+    }
+   },
+   {
+    "label": "Leave the sentences standing",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_womens_battalion",
+  "date": "1917-07-04",
+  "who": "RUS",
+  "title": "The Battalion of Death",
+  "text": "Maria Bochkareva, a peasant woman wounded at the front, receives a banner for her women's battalion. It is meant to shame wavering men into fighting.",
+  "article": "Women's Battalion",
+  "source": "Melissa K. Stockdale, Mobilizing the Russian Nation",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send women to the front",
+    "real": true,
+    "fx": {
+     "manpower": 2000,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Keep women in the rear",
+    "real": false,
+    "fx": {
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_july_days",
+  "date": "1917-07-16",
+  "who": "RUS",
+  "title": "The July Days",
+  "text": "Soldiers, sailors and workers pour into the streets demanding power for the Soviet. The Bolshevik leaders hesitate. Loyal troops arrive, shooting leaves hundreds dead or hurt, and Lenin goes into hiding.",
+  "article": "July Days",
+  "source": "Alexander Rabinowitch, Prelude to Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the rising and blame the Bolsheviks",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Give the Soviet the government",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "FRA": -20,
+      "GBR": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_corfu_declaration",
+  "date": "1917-07-20",
+  "who": "SER",
+  "title": "One State, Three Names",
+  "text": "Prime Minister Pašić and the Yugoslav Committee agree that Serbs, Croats and Slovenes will form one kingdom under the Serbian dynasty. How it will be run is left open.",
+  "article": "Corfu Declaration",
+  "source": "Andrej Mitrović, Serbia's Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the Corfu agreement",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Insist on a greater Serbia",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "FRA": -6,
+      "GBR": -6
+     },
+     "stability": -0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_marasesti",
+  "date": "1917-08-06",
+  "who": "ROM",
+  "title": "They Shall Not Pass Here",
+  "text": "The rebuilt army, trained with French help, stands at Mărășești against Mackensen's attacks and holds what is left of the country.",
+  "article": "Battle of Mărășești",
+  "source": "Glenn E. Torrey, The Romanian Battlefront in World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold at Mărășești",
+    "real": true,
+    "fx": {
+     "manpower": -27000,
+     "prestige": 9,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Retreat into Russia",
+    "real": false,
+    "fx": {
+     "prestige": -10,
+     "stability": -0.08
+    }
+   }
+  ],
+  "need": [
+   "war:ROM:GER"
+  ]
+ },
+ {
+  "id": "gr_fire",
+  "date": "1917-08-18",
+  "who": "GRE",
+  "title": "Salonika Burns",
+  "text": "A kitchen fire, driven by a strong wind, destroys much of Salonika. About seventy thousand people lose their homes, most of them Jews whose community had been there for centuries.",
+  "article": "Great Thessaloniki Fire of 1917",
+  "source": "Mark Mazower, Salonica, City of Ghosts",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Plan a new city",
+    "real": true,
+    "fx": {
+     "money": -150,
+     "stability": 0.01,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Let owners rebuild as before",
+    "real": false,
+    "fx": {
+     "money": -50,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_teodoroiu",
+  "date": "1917-09-03",
+  "who": "ROM",
+  "title": "The Girl Lieutenant",
+  "text": "Ecaterina Teodoroiu, a young woman from Oltenia who had joined the infantry and been made an officer, is killed by machine gun fire while leading her platoon.",
+  "article": "Ecaterina Teodoroiu",
+  "source": "Glenn E. Torrey, The Romanian Battlefront in World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour her before the army",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Note her death with the others",
+    "real": false,
+    "fx": {}
+   }
+  ]
+ },
+ {
+  "id": "au_caporetto",
+  "date": "1917-10-24",
+  "who": "AUH",
+  "title": "Gas in the Isonzo Valley",
+  "text": "With German help the army attacks near Caporetto, using gas and small groups that push past strongpoints. The Italian front collapses back to the Piave.",
+  "article": "Battle of Caporetto",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack with German help",
+    "real": true,
+    "fx": {
+     "manpower": -30000,
+     "prestige": 10,
+     "stability": 0.04,
+     "opinion": {
+      "GER": 6
+     }
+    }
+   },
+   {
+    "label": "Stay on the defensive",
+    "real": false,
+    "fx": {
+     "manpower": -25000,
+     "stability": -0.02
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:ITA"
+  ]
+ },
+ {
+  "id": "ru_land_decree",
+  "date": "1917-11-08",
+  "who": "RUS",
+  "title": "The Land Is Theirs",
+  "text": "The new Soviet government abolishes private ownership of the great estates without payment and hands the land to peasant committees. It borrows much of the programme of its rivals.",
+  "article": "Decree on Land",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give the land to the peasants",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -80
+    }
+   },
+   {
+    "label": "Keep estates as state farms",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "money": 60
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_general_strike",
+  "date": "1917-11-14",
+  "who": "FIN",
+  "title": "A Week Without Work",
+  "text": "The labour movement calls a general strike over hunger and power. Red Guards make arrests, some people are murdered, and each side begins to arm in earnest.",
+  "article": "Red Guards (Finland)",
+  "source": "Anthony F. Upton, The Finnish Revolution, 1917-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Call off the strike after reforms",
+    "real": true,
+    "fx": {
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Seize power now",
+    "real": false,
+    "fx": {
+     "stability": -0.12,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_independence",
+  "date": "1917-12-06",
+  "who": "FIN",
+  "title": "Independence Is Declared",
+  "text": "Parliament approves the declaration put forward by Svinhufvud's senate. Recognition from the Soviet government follows within the month.",
+  "article": "Finnish Declaration of Independence",
+  "source": "David Kirby, A Concise History of Finland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Declare independence",
+    "real": true,
+    "fx": {
+     "prestige": 10,
+     "stability": 0.02,
+     "opinion": {
+      "RUS": -5,
+      "GER": 8
+     }
+    }
+   },
+   {
+    "label": "Negotiate autonomy with Russia",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "RUS": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_cheka",
+  "date": "1917-12-20",
+  "who": "RUS",
+  "title": "A Commission Against Sabotage",
+  "text": "The Soviet government sets up the Extraordinary Commission under Felix Dzerzhinsky. It begins with a few rooms and a handful of staff, and soon arrests and shoots without trial.",
+  "article": "Cheka",
+  "source": "George Leggett, The Cheka: Lenin's Political Police",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Create the Cheka",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Leave justice to the courts",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_january_strikes",
+  "date": "1918-01-14",
+  "who": "AUH",
+  "title": "The Bread Ration Is Cut",
+  "text": "A cut in the flour ration stops work at Wiener Neustadt, and within days hundreds of thousands are on strike, asking for bread and peace.",
+  "article": "Wiener Neustadt",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Promise food and a quick peace",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": -90
+    }
+   },
+   {
+    "label": "Send troops against the strikers",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "manpower": -3000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_red_army",
+  "date": "1918-01-28",
+  "who": "RUS",
+  "title": "An Army of a New Kind",
+  "text": "The old army has melted away. The government decrees a Workers' and Peasants' Red Army of volunteers. Within months Trotsky will bring back conscription, discipline and former officers.",
+  "article": "Red Army",
+  "source": "Evan Mawdsley, The Russian Civil War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise a Red Army",
+    "real": true,
+    "fx": {
+     "manpower": 40000,
+     "money": -100
+    }
+   },
+   {
+    "label": "Trust in armed workers alone",
+    "real": false,
+    "fx": {
+     "manpower": -20000,
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_cattaro",
+  "date": "1918-02-01",
+  "who": "AUH",
+  "title": "Red Flags in the Gulf",
+  "text": "Sailors of the fleet at Cattaro, badly fed and long idle, raise red flags and ask for peace. The rising ends after two days and four men are shot.",
+  "article": "Bay of Kotor",
+  "source": "Paul G. Halpern, A Naval History of World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Suppress it and shoot the leaders",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Improve rations and leave",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_church_state",
+  "date": "1918-02-05",
+  "who": "RUS",
+  "title": "Church and State Part Ways",
+  "text": "A decree separates church from state and school from church, and takes away church property. Patriarch Tikhon protests, and clergy are among the early victims of the new order.",
+  "article": "Patriarch Tikhon of Moscow",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Separate church and state",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Leave the Church its property",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_debts",
+  "date": "1918-02-10",
+  "who": "RUS",
+  "title": "The Debts Are Cancelled",
+  "text": "The Soviet government cancels the debts of the Tsar, at home and abroad. Millions of small French savers find that their Russian bonds are worthless paper.",
+  "article": "Russian Revolution",
+  "source": "Hassan Malik, Bankers and Bolsheviks",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Repudiate every loan",
+    "real": true,
+    "fx": {
+     "money": 220,
+     "opinion": {
+      "FRA": -40,
+      "GBR": -25
+     }
+    }
+   },
+   {
+    "label": "Honour the foreign debt",
+    "real": false,
+    "fx": {
+     "money": -200,
+     "opinion": {
+      "FRA": 15,
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_calendar",
+  "date": "1918-02-14",
+  "who": "RUS",
+  "title": "Thirteen Days Vanish",
+  "text": "Russia moves to the calendar used by the rest of Europe. The last day of January is followed by the fourteenth of February. The Church keeps to the old reckoning.",
+  "article": "Adoption of the Gregorian calendar",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Adopt the western calendar",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "money": 20
+    }
+   },
+   {
+    "label": "Keep the old calendar",
+    "real": false,
+    "fx": {
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_moscow_capital",
+  "date": "1918-03-12",
+  "who": "RUS",
+  "title": "Government by Night Train",
+  "text": "With German troops too close to Petrograd, Lenin and the government slip away to Moscow and settle in the Kremlin. The move is called temporary.",
+  "article": "Moscow",
+  "source": "Orlando Figes, A People's Tragedy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Move the capital to Moscow",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Stay in Petrograd",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_airmail",
+  "date": "1918-03-31",
+  "who": "AUH",
+  "title": "Letters by Air to the East",
+  "text": "Military aircraft begin a regular air mail service from Vienna by way of Cracow and Lemberg toward Kyiv. A letter can now cross half a continent in a day.",
+  "article": "Airmail",
+  "source": "R. E. G. Davies, A History of the World's Airlines",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Open the air mail route",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Keep the aircraft at the front",
+    "real": false,
+    "fx": {
+     "manpower": 1000
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_tampere",
+  "date": "1918-04-06",
+  "who": "FIN",
+  "title": "The Battle for Tampere",
+  "text": "White forces take the industrial city of Tampere street by street from the Reds. It is the largest battle yet fought in the north, and many prisoners are shot.",
+  "article": "Battle of Tampere",
+  "source": "Anthony F. Upton, The Finnish Revolution, 1917-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Storm the city",
+    "real": true,
+    "fx": {
+     "manpower": -4000,
+     "prestige": 3,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Surround it and offer terms",
+    "real": false,
+    "fx": {
+     "manpower": -1000,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_bessarabia",
+  "date": "1918-04-09",
+  "who": "ROM",
+  "title": "Bessarabia Votes",
+  "text": "The council at Chișinău votes for union with Romania, with conditions on autonomy and land, while Romanian troops are in the province. Moscow refuses to accept it.",
+  "article": "Sfatul Țării",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": "The freedom of the vote under military occupation is disputed.",
+  "choices": [
+   {
+    "label": "Accept the union",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "manpower": 20000,
+     "opinion": {
+      "RUS": -30
+     }
+    }
+   },
+   {
+    "label": "Leave Bessarabia independent",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "RUS": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_peace_1918",
+  "date": "1918-05-07",
+  "who": "ROM",
+  "title": "A Peace at Bucharest",
+  "text": "Cut off by Russia's collapse, the government signs a harsh peace giving up Dobruja and the mountain passes and leasing the oil to Germany. The King never ratifies it.",
+  "article": "Treaty of Bucharest (1918)",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and wait for better days",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": -150,
+     "prestige": -7
+    }
+   },
+   {
+    "label": "Fight on alone",
+    "real": false,
+    "fx": {
+     "manpower": -70000,
+     "prestige": 3,
+     "stability": -0.08
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_womens_riots",
+  "date": "1918-05-10",
+  "who": "BUL",
+  "title": "Women Before the Bakeries",
+  "text": "With food requisitioned and much of it sent to allies, women in many towns march on town halls and storehouses demanding bread and the return of their men.",
+  "article": "Bulgaria during World War I",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Curb exports and share out grain",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -80,
+     "opinion": {
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Disperse the women by force",
+    "real": false,
+    "fx": {
+     "stability": -0.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_rumburg",
+  "date": "1918-05-21",
+  "who": "AUH",
+  "title": "Mutiny at Rumburg",
+  "text": "Soldiers home from Russian captivity, ordered back to the front, rise in the barracks at Rumburg and march out. They are stopped, and ten are shot.",
+  "article": "Rumburk rebellion",
+  "source": "Richard Georg Plaschka, Avantgarde des Widerstands",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Shoot the ringleaders",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "manpower": 5000
+    }
+   },
+   {
+    "label": "Grant returned prisoners long leave",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "manpower": -8000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_czech_legion",
+  "date": "1918-05-25",
+  "who": "RUS",
+  "title": "The Legion on the Railway",
+  "text": "The Czechoslovak Legion, travelling east to reach France, resists an order to give up its arms. Within weeks its trains control long stretches of the railway, and anti Bolshevik governments rise behind it.",
+  "article": "Revolt of the Czechoslovak Legion",
+  "source": "Evan Mawdsley, The Russian Civil War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order the Legion disarmed",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "manpower": -15000
+    }
+   },
+   {
+    "label": "Let the Czechs pass with their rifles",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GER": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_szent_istvan",
+  "date": "1918-06-10",
+  "who": "AUH",
+  "title": "A Dreadnought Rolls Over",
+  "text": "An Italian motor torpedo boat hits the battleship Szent István off the Dalmatian coast. She capsizes slowly, and the end is caught on film. The planned raid is called off.",
+  "article": "SMS Szent István",
+  "source": "Paul G. Halpern, A Naval History of World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Abandon the raid and keep the fleet",
+    "real": true,
+    "fx": {
+     "prestige": -5
+    }
+   },
+   {
+    "label": "Press the attack on the barrage anyway",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "manpower": -3000,
+     "money": -80
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:ITA"
+  ]
+ },
+ {
+  "id": "au_piave",
+  "date": "1918-06-15",
+  "who": "AUH",
+  "title": "The River in Flood",
+  "text": "The army's last great offensive crosses the Piave with too little food and too few shells. The river rises behind the attackers and they are driven back.",
+  "article": "Second Battle of the Piave River",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Launch the offensive",
+    "real": true,
+    "fx": {
+     "manpower": -80000,
+     "stability": -0.08,
+     "prestige": -6
+    }
+   },
+   {
+    "label": "Hold the line and hoard supplies",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GER": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:AUH:ITA"
+  ]
+ },
+ {
+  "id": "fi_prison_camps",
+  "date": "1918-06-15",
+  "who": "FIN",
+  "title": "Behind the Wire",
+  "text": "Some eighty thousand Red prisoners are held in camps. Hunger and disease kill more than ten thousand before most are released.",
+  "article": "Finnish Civil War prison camps",
+  "source": "Anthony F. Upton, The Finnish Revolution, 1917-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep them confined until judged",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "manpower": -10000,
+     "prestige": -5,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Release the rank and file quickly",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_national_committee",
+  "date": "1918-07-13",
+  "who": "AUH",
+  "title": "A Government in Waiting",
+  "text": "Czech parties in Prague form a National Committee that speaks openly of preparing for a state of their own. The police can no longer stop it.",
+  "article": "Antonín Švehla",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Tolerate the committee",
+    "real": true,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Arrest its members",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_antisemitism_decree",
+  "date": "1918-07-27",
+  "who": "RUS",
+  "title": "Against the Pogrom Makers",
+  "text": "The government declares that organisers of pogroms are outlaws. It is not enough to stop the slaughter of the civil war, in which tens of thousands of Jews die, mostly at the hands of its enemies and some at Red hands.",
+  "article": "Pogroms during the Russian Civil War",
+  "source": "Oleg Budnitskii, Russian Jews Between the Reds and the Whites",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Outlaw pogrom organisers",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Say nothing, for fear of the villages",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_kaplan",
+  "date": "1918-08-30",
+  "who": "RUS",
+  "title": "Two Bullets at the Factory",
+  "text": "Leaving a meeting at a Moscow factory, Lenin is shot and badly wounded. Fanny Kaplan, a Socialist Revolutionary, is seized and shot within days without a public trial.",
+  "article": "Fanny Kaplan",
+  "source": "Orlando Figes, A People's Tragedy",
+  "disputed": "Historians still argue over whether Kaplan fired the shots.",
+  "choices": [
+   {
+    "label": "Answer with mass reprisals",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -8
+    }
+   },
+   {
+    "label": "Try the accused in open court",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_red_terror",
+  "date": "1918-09-05",
+  "who": "RUS",
+  "title": "The Red Terror",
+  "text": "A decree orders class enemies into camps and death for anyone linked to White conspiracies. The Cheka shoots hostages by the hundred, chosen for who they are and not for what they did.",
+  "article": "Red Terror",
+  "source": "George Leggett, The Cheka: Lenin's Political Police",
+  "disputed": "The number of victims of the Red Terror is widely disputed.",
+  "choices": [
+   {
+    "label": "Proclaim the Terror",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": -10,
+     "manpower": -20000
+    }
+   },
+   {
+    "label": "Restrain the Cheka",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_radomir",
+  "date": "1918-09-27",
+  "who": "BUL",
+  "title": "Soldiers March on Sofia",
+  "text": "Men fleeing the broken front turn toward the capital. Stamboliyski, sent to calm them, joins a proclamation of a republic. Government and German troops crush the march.",
+  "article": "Rayko Daskalov",
+  "source": "John D. Bell, Peasants in Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the mutiny",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "manpower": -3000
+    }
+   },
+   {
+    "label": "Accept a republic",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_abdication",
+  "date": "1918-10-03",
+  "who": "BUL",
+  "title": "Ferdinand Takes the Train",
+  "text": "With the war lost, King Ferdinand gives up the throne to his son Boris and leaves the country with his collections and his memories.",
+  "article": "Ferdinand I of Bulgaria",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Abdicate in favour of Boris",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Cling to the throne",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "opinion": {
+      "FRA": -10,
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_manifesto",
+  "date": "1918-10-16",
+  "who": "AUH",
+  "title": "A Federation Too Late",
+  "text": "Charles offers to turn Austria into a union of national states, leaving Hungary untouched. The nations take it as leave to go their own way.",
+  "article": "Charles I of Austria",
+  "source": "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue the manifesto",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Say nothing and hold on by force",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "manpower": -10000
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_czech_state",
+  "date": "1918-10-28",
+  "who": "AUH",
+  "title": "Independence in Prague",
+  "text": "News of the request for an armistice brings crowds into the streets of Prague. The National Committee takes over offices and grain stores, and hardly a shot is fired.",
+  "article": "First Czechoslovak Republic",
+  "source": "Pieter M. Judson, The Habsburg Empire: A New History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let power pass without bloodshed",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -6
+    }
+   },
+   {
+    "label": "Order the garrison to fire",
+    "real": false,
+    "fx": {
+     "stability": -0.12,
+     "prestige": -10,
+     "manpower": -5000
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_aster",
+  "date": "1918-10-31",
+  "who": "AUH",
+  "title": "Asters in Their Caps",
+  "text": "Soldiers in Budapest pin asters to their caps and side with the National Council. Count Mihály Károlyi becomes prime minister.",
+  "article": "Aster Revolution",
+  "source": "Miklós Molnár, A Concise History of Hungary",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appoint Károlyi",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Put the capital under military rule",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "manpower": -6000
+    }
+   }
+  ]
+ },
+ {
+  "id": "au_tisza",
+  "date": "1918-10-31",
+  "who": "AUH",
+  "title": "Soldiers at Tisza's Villa",
+  "text": "Armed soldiers break into the villa of István Tisza, twice prime minister and to many the face of the war, and shoot him dead before his family.",
+  "article": "István Tisza",
+  "source": "Miklós Molnár, A Concise History of Hungary",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Seek out and try the killers",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Let the matter drop",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "me_podgorica",
+  "date": "1918-11-26",
+  "who": "MNT",
+  "title": "The King Deposed",
+  "text": "An assembly chosen in haste, with Serbian troops in the country, deposes King Nicholas and votes for union with Serbia.",
+  "article": "Podgorica Assembly",
+  "source": "Elizabeth Roberts, Realm of the Black Mountain",
+  "disputed": "The fairness of the election and the vote is still disputed.",
+  "choices": [
+   {
+    "label": "Vote for union",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "SER": 30
+     },
+     "manpower": 5000
+    }
+   },
+   {
+    "label": "Keep a separate crown",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "SER": -40
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_alba_iulia",
+  "date": "1918-12-01",
+  "who": "ROM",
+  "title": "The Assembly at Alba Iulia",
+  "text": "Delegates and a vast crowd of Transylvanian Romanians meet at Alba Iulia and declare for union with Romania, promising equal rights to the other peoples.",
+  "article": "Great Union Day",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Proclaim the union",
+    "real": true,
+    "fx": {
+     "prestige": 10,
+     "stability": 0.04,
+     "manpower": 50000
+    }
+   },
+   {
+    "label": "Wait for the peace conference",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "me_christmas_rising",
+  "date": "1919-01-07",
+  "who": "MNT",
+  "title": "A Rising at Christmas",
+  "text": "Opponents of unconditional union, known as the Greens, rise around Cetinje. The revolt is put down, though guerrilla fighting goes on for years.",
+  "article": "Christmas Uprising",
+  "source": "Elizabeth Roberts, Realm of the Black Mountain",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Besiege Cetinje for the old order",
+    "real": true,
+    "fx": {
+     "manpower": -2000,
+     "stability": -0.06
+    }
+   },
+   {
+    "label": "Accept union and seek autonomy",
+    "real": false,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_decossack",
+  "date": "1919-01-24",
+  "who": "RUS",
+  "title": "Orders Against the Cossacks",
+  "text": "The party's central organisers order mass terror against Cossacks who opposed Soviet power. Shootings and seizures on the Don help to set off a great rising in the spring.",
+  "article": "De-Cossackization",
+  "source": "Peter Holquist, Making War, Forging Revolution",
+  "disputed": "Historians differ on whether this amounted to an attempt to destroy the Cossacks as a people.",
+  "choices": [
+   {
+    "label": "Carry out the directive",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -6,
+     "manpower": -25000
+    }
+   },
+   {
+    "label": "Offer the Cossacks peace",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "manpower": 10000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_comintern",
+  "date": "1919-03-02",
+  "who": "RUS",
+  "title": "An International in Moscow",
+  "text": "Delegates, some of them chosen in a hurry from those already in Moscow, found the Third International. Its aim is revolution everywhere.",
+  "article": "Communist International",
+  "source": "Kevin McDermott and Jeremy Agnew, The Comintern",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Found the Communist International",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "opinion": {
+      "GBR": -15,
+      "FRA": -15,
+      "USA": -10
+     }
+    }
+   },
+   {
+    "label": "Put diplomacy before revolution",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_prohibition",
+  "date": "1919-06-01",
+  "who": "FIN",
+  "title": "Finland Bans the Bottle",
+  "text": "A law passed with great hopes bans alcohol. Smugglers' boats from across the Gulf are soon doing a brisk trade.",
+  "article": "Prohibition",
+  "source": "John H. Wuorinen, The Prohibition Experiment in Finland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Enforce prohibition",
+    "real": true,
+    "fx": {
+     "money": -70,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Tax drink instead",
+    "real": false,
+    "fx": {
+     "money": 90
+    }
+   }
+  ]
+ },
+ {
+  "id": "fi_republic",
+  "date": "1919-07-25",
+  "who": "FIN",
+  "title": "The First President",
+  "text": "After a republican constitution is confirmed, parliament elects the lawyer K. J. Ståhlberg president, passing over General Mannerheim.",
+  "article": "Kaarlo Juho Ståhlberg",
+  "source": "David Kirby, A Concise History of Finland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Elect Ståhlberg",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Elect Mannerheim",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 3,
+     "opinion": {
+      "RUS": -12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_budapest",
+  "date": "1919-08-04",
+  "who": "ROM",
+  "title": "Romanian Troops in Budapest",
+  "text": "After repelling an attack by Béla Kun's Soviet republic, the army marches into Budapest. It stays for months and ships home rolling stock and goods, to the anger of the Allies.",
+  "article": "Hungarian–Romanian War",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Occupy the city and take reparation",
+    "real": true,
+    "fx": {
+     "money": 200,
+     "opinion": {
+      "FRA": -8,
+      "GBR": -10,
+      "USA": -10
+     }
+    }
+   },
+   {
+    "label": "Stop at the armistice line",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "FRA": 8,
+      "USA": 6
+     },
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_peasant_premier",
+  "date": "1919-10-06",
+  "who": "BUL",
+  "title": "A Peasant at the Head",
+  "text": "The Agrarian Union comes first in the elections and Stamboliyski forms a government. He promises to put the village before the town, the court and the army.",
+  "article": "Bulgarian Agrarian National Union",
+  "source": "John D. Bell, Peasants in Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the Agrarians govern",
+    "real": true,
+    "fx": {
+     "stability": 0.03
+    }
+   },
+   {
+    "label": "Keep the old parties in office",
+    "real": false,
+    "fx": {
+     "stability": -0.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_neuilly",
+  "date": "1919-11-27",
+  "who": "BUL",
+  "title": "The Pen at Neuilly",
+  "text": "Bulgaria must give up Thrace and frontier districts, shrink its army and pay heavy reparations. Stamboliyski signs, then breaks the pen.",
+  "article": "Treaty of Neuilly-sur-Seine",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the treaty",
+    "real": true,
+    "fx": {
+     "money": -200,
+     "prestige": -8,
+     "opinion": {
+      "FRA": 10,
+      "GBR": 10
+     }
+    }
+   },
+   {
+    "label": "Refuse to sign",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "FRA": -25,
+      "GBR": -25
+     },
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_typhus",
+  "date": "1919-12-05",
+  "who": "RUS",
+  "title": "Either the Louse or Socialism",
+  "text": "Typhus rides with soldiers and refugees along the railways and kills in vast numbers, doctors among them. Lenin warns the Congress of Soviets that the louse may yet defeat the revolution.",
+  "article": "Typhus",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Mobilise against the lice",
+    "real": true,
+    "fx": {
+     "money": -150,
+     "manpower": 30000
+    }
+   },
+   {
+    "label": "Every resource to the fronts",
+    "real": false,
+    "fx": {
+     "manpower": -70000,
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_likbez",
+  "date": "1919-12-26",
+  "who": "RUS",
+  "title": "Everyone Shall Read",
+  "text": "A decree requires everyone from eight to fifty who cannot read to learn, in Russian or in their own language. There is little paper, and some classrooms have no light.",
+  "article": "Likbez",
+  "source": "Sheila Fitzpatrick, The Commissariat of Enlightenment",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order a campaign against illiteracy",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "stability": 0.02,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Wait until the war is over",
+    "real": false,
+    "fx": {
+     "stability": -0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "al_lushnje",
+  "date": "1920-01-28",
+  "who": "ALB",
+  "title": "A Congress at Lushnjë",
+  "text": "With the great powers discussing how to divide the country, delegates meet at Lushnjë, reject partition, form a government and name Tirana as its seat.",
+  "article": "Congress of Lushnjë",
+  "source": "Miranda Vickers, The Albanians: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Form a national government",
+    "real": true,
+    "fx": {
+     "stability": 0.06,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Accept a foreign mandate",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "stability": -0.06,
+     "opinion": {
+      "ITA": 15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_tartu",
+  "date": "1920-02-02",
+  "who": "RUS",
+  "title": "Peace With Estonia",
+  "text": "At Tartu, Soviet Russia recognises the independence of Estonia and renounces claims upon it. It is the first breach in the ring around the Soviet state.",
+  "article": "Treaty of Tartu (Estonia–Russia)",
+  "source": "Toivo U. Raun, Estonia and the Estonians",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and recognise Estonia",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -30,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Keep up the war",
+    "real": false,
+    "fx": {
+     "manpower": -25000,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_baku",
+  "date": "1920-04-28",
+  "who": "RUS",
+  "title": "The Oil of Baku",
+  "text": "The Red Army crosses into Azerbaijan, meeting little resistance, and a Soviet republic is proclaimed in Baku. Fuel starts to flow north again.",
+  "article": "Soviet invasion of Azerbaijan",
+  "source": "Tadeusz Swietochowski, Russia and Azerbaijan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "March on Baku",
+    "real": true,
+    "fx": {
+     "money": 200,
+     "prestige": -2,
+     "opinion": {
+      "GBR": -12
+     }
+    }
+   },
+   {
+    "label": "Trade with an independent Azerbaijan",
+    "real": false,
+    "fx": {
+     "money": 40,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_labour_service",
+  "date": "1920-05-23",
+  "who": "BUL",
+  "title": "A Year of Spades",
+  "text": "Forbidden a large army, the government calls up young men, and young women too, to build roads, plant trees and drain marshes.",
+  "article": "Construction Corps (Bulgaria)",
+  "source": "John D. Bell, Peasants in Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Introduce compulsory labour service",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "stability": 0.02,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Hire labour at market wages",
+    "real": false,
+    "fx": {
+     "money": -90,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_milankovic",
+  "date": "1920-06-15",
+  "who": "SER",
+  "title": "A Calculation of Ice Ages",
+  "text": "A Belgrade professor, Milutin Milanković, publishes in Paris a mathematical theory of how changes in the Earth's orbit govern the sunlight that reaches it, and perhaps the ice ages.",
+  "article": "Milutin Milanković",
+  "source": "John Imbrie and Katherine Palmer Imbrie, Ice Ages",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Support the university's research",
+    "real": true,
+    "fx": {
+     "money": -20,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Funds are needed for rebuilding",
+    "real": false,
+    "fx": {
+     "money": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": "al_vlora_war",
+  "date": "1920-08-02",
+  "who": "ALB",
+  "title": "Italy Leaves Vlorë",
+  "text": "After a summer of attacks by Albanian volunteers, and with trouble at home, Italy agrees to withdraw from Vlorë, keeping only the island of Sazan.",
+  "article": "Vlora War",
+  "source": "Miranda Vickers, The Albanians: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Drive them out by arms",
+    "real": true,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 8,
+     "stability": 0.04,
+     "opinion": {
+      "ITA": -10
+     }
+    }
+   },
+   {
+    "label": "Wait for the powers to decide",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_attempt",
+  "date": "1920-08-12",
+  "who": "GRE",
+  "title": "Shots at the Station in Paris",
+  "text": "Two royalist former officers shoot and wound Venizelos at the Gare de Lyon as he starts for home with the Treaty of Sèvres. In Athens a leading opponent, Ion Dragoumis, is killed in reprisal.",
+  "article": "Ion Dragoumis",
+  "source": "Michael Llewellyn-Smith, Ionian Vision",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rein in your own supporters",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Allow reprisals on the opposition",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_tambov",
+  "date": "1920-08-19",
+  "who": "RUS",
+  "title": "Tambov Takes Up Arms",
+  "text": "Grain seizures drive the villages of Tambov into open revolt under Alexander Antonov. The army will answer with hostages, camps, burnings and, in places, poison gas.",
+  "article": "Tambov Rebellion",
+  "source": "Erik C. Landis, Bandits and Partisans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the peasants by force",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "manpower": -30000,
+     "prestige": -6
+    }
+   },
+   {
+    "label": "End the grain seizures in Tambov",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -90
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_bukhara",
+  "date": "1920-09-02",
+  "who": "RUS",
+  "title": "The Emir Flies",
+  "text": "Red troops under Mikhail Frunze storm Bukhara with artillery and aircraft. The emir escapes, much of the old city burns, and a people's republic is declared.",
+  "article": "Bukhara operation (1920)",
+  "source": "Adeeb Khalid, Making Uzbekistan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Storm the city",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "prestige": -2,
+     "manpower": -8000
+    }
+   },
+   {
+    "label": "Leave the emir on his throne",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_general_strike",
+  "date": "1920-10-20",
+  "who": "ROM",
+  "title": "Romania Stops Work",
+  "text": "Workers across the country stop work over wages and union rights. The government calls up railwaymen, arrests leaders and breaks the strike within days.",
+  "article": "1920 Romanian general strike",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Break the strike by force",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": -20,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Negotiate with the unions",
+    "real": false,
+    "fx": {
+     "money": -80,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_monkey",
+  "date": "1920-10-25",
+  "who": "GRE",
+  "title": "A Bite in the Palace Garden",
+  "text": "The young King Alexander dies of blood poisoning after being bitten by a monkey while defending his dog. The question of his father returns at once.",
+  "article": "Alexander of Greece",
+  "source": "Richard Clogg, A Concise History of Greece",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Offer the throne to another son",
+    "real": true,
+    "fx": {
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Put the question to an election",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_election_1920",
+  "date": "1920-11-14",
+  "who": "GRE",
+  "title": "Voters Turn on the Victor",
+  "text": "Weary of war and of arbitrary rule, voters throw out Venizelos, who loses even his own seat. A plebiscite soon brings Constantine back, and the Allies turn cool.",
+  "article": "1920 Greek parliamentary election",
+  "source": "Michael Llewellyn-Smith, Ionian Vision",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the result and recall the King",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "FRA": -25,
+      "GBR": -12,
+      "ITA": -5
+     }
+    }
+   },
+   {
+    "label": "Set the result aside",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "prestige": -6
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_abortion",
+  "date": "1920-11-18",
+  "who": "RUS",
+  "title": "A Law on Abortion",
+  "text": "Russia becomes the first modern state to permit abortion on request, if performed by a doctor in a hospital. The aim is to end the deaths caused by secret operations.",
+  "article": "Women in Russia",
+  "source": "Wendy Z. Goldman, Women, the State and Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make abortion legal and free",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Keep the old ban",
+    "real": false,
+    "fx": {
+     "manpower": 3000,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_league",
+  "date": "1920-12-16",
+  "who": "BUL",
+  "title": "Sofia Is Let Into the League",
+  "text": "Bulgaria is admitted to the League of Nations, the first of the defeated powers of the war to be let in.",
+  "article": "League of Nations",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Apply and keep the treaty",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "opinion": {
+      "FRA": 8,
+      "GBR": 8
+     }
+    }
+   },
+   {
+    "label": "Stand aloof from the victors",
+    "real": false,
+    "fx": {
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "al_league",
+  "date": "1920-12-17",
+  "who": "ALB",
+  "title": "Albania Joins the League",
+  "text": "The League of Nations admits Albania. Membership is a shield of sorts for a state whose borders are still not settled.",
+  "article": "Fan Noli",
+  "source": "Miranda Vickers, The Albanians: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Apply for membership",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   },
+   {
+    "label": "Rely on the clans and rifles",
+    "real": false,
+    "fx": {
+     "manpower": 2000,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_goelro",
+  "date": "1920-12-22",
+  "who": "RUS",
+  "title": "The Map of Lights",
+  "text": "Before the Congress of Soviets stands a map that lights up to show power stations not yet built. Lenin calls communism Soviet power together with electrification.",
+  "article": "GOELRO",
+  "source": "Jonathan Coopersmith, The Electrification of Russia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Adopt the electrification plan",
+    "real": true,
+    "fx": {
+     "money": -200,
+     "prestige": 6,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Repair what exists first",
+    "real": false,
+    "fx": {
+     "money": 60
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_pavlov",
+  "date": "1921-01-24",
+  "who": "RUS",
+  "title": "Rations for Professor Pavlov",
+  "text": "Pavlov, a Nobel laureate and open critic of the government, is short of food and fuel and speaks of leaving. Lenin signs a decree giving special conditions to his work.",
+  "article": "Ivan Pavlov",
+  "source": "Daniel P. Todes, Ivan Pavlov: A Russian Life in Science",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Feed the laboratory",
+    "real": true,
+    "fx": {
+     "money": -20,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Let the old man emigrate",
+    "real": false,
+    "fx": {
+     "prestige": -5
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_tiflis",
+  "date": "1921-02-25",
+  "who": "RUS",
+  "title": "Red Flags Over Tiflis",
+  "text": "Less than a year after recognising Georgia by treaty, Moscow sends the Red Army in. Tiflis falls and the Menshevik government goes into exile.",
+  "article": "Soviet invasion of Georgia",
+  "source": "Ronald Grigor Suny, The Making of the Georgian Nation",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take Georgia",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "stability": -0.01,
+     "prestige": -5,
+     "manpower": -10000
+    }
+   },
+   {
+    "label": "Honour the treaty",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_kronstadt",
+  "date": "1921-03-01",
+  "who": "RUS",
+  "title": "Kronstadt Speaks",
+  "text": "Sailors at the naval fortress, once heroes of the revolution, demand free elections to the soviets and an end to grain seizures. The army attacks across the ice. Executions and camps follow.",
+  "article": "Kronstadt rebellion",
+  "source": "Paul Avrich, Kronstadt 1921",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Storm Kronstadt",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "manpower": -10000,
+     "prestige": -6
+    }
+   },
+   {
+    "label": "Negotiate with the sailors",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_nep",
+  "date": "1921-03-15",
+  "who": "RUS",
+  "title": "A Retreat to the Market",
+  "text": "The party replaces grain seizure with a tax in kind, and lets peasants sell what is left. Small traders soon reappear. Some comrades call it surrender.",
+  "article": "New Economic Policy",
+  "source": "Alan M. Ball, Russia's Last Capitalists",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Adopt the New Economic Policy",
+    "real": true,
+    "fx": {
+     "money": 200,
+     "stability": 0.07
+    }
+   },
+   {
+    "label": "Keep war communism",
+    "real": false,
+    "fx": {
+     "money": -150,
+     "stability": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_trade_london",
+  "date": "1921-03-16",
+  "who": "RUS",
+  "title": "Buyers From London",
+  "text": "Britain and Soviet Russia sign a trade agreement, each promising to stop hostile propaganda. It is recognition in all but name.",
+  "article": "Leonid Krasin",
+  "source": "Christine A. White, British and American Commercial Relations with Soviet Russia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the agreement",
+    "real": true,
+    "fx": {
+     "money": 150,
+     "opinion": {
+      "GBR": 20
+     },
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Refuse to curb propaganda",
+    "real": false,
+    "fx": {
+     "prestige": 1,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_land_reform",
+  "date": "1921-04-15",
+  "who": "BUL",
+  "title": "Land for Those Who Till",
+  "text": "A law limits how much land a household may own and passes the surplus, with state and church land, to those with little or none.",
+  "article": "Aleksandar Stamboliyski",
+  "source": "John D. Bell, Peasants in Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Cap the size of holdings",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "money": -30
+    }
+   },
+   {
+    "label": "Leave property alone",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_vidovdan",
+  "date": "1921-06-28",
+  "who": "SER",
+  "title": "The Saint Vitus Day Charter",
+  "text": "The assembly of the new kingdom passes a centralist constitution on a narrow majority, with the main Croatian party staying away.",
+  "article": "Nikola Pašić",
+  "source": "John R. Lampe, Yugoslavia as History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pass a centralist constitution",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Negotiate a federal settlement",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_draskovic",
+  "date": "1921-07-21",
+  "who": "SER",
+  "title": "Assassination at Delnice",
+  "text": "A young communist shoots Milorad Drašković, the former interior minister who had banned party work. Parliament answers with a law that drives the Communist Party underground.",
+  "article": "Milorad Drašković",
+  "source": "John R. Lampe, Yugoslavia as History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Outlaw the Communist Party",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Punish only the guilty",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_ara",
+  "date": "1921-08-20",
+  "who": "RUS",
+  "title": "American Grain on the Volga",
+  "text": "Drought and years of requisition have brought famine to the Volga and Ukraine. Moscow signs with Herbert Hoover's relief administration, which at its height feeds about ten million people a day.",
+  "article": "American Relief Administration",
+  "source": "Bertrand M. Patenaude, The Big Show in Bololand",
+  "disputed": "The famine is thought to have killed about five million people, though estimates vary.",
+  "choices": [
+   {
+    "label": "Accept American relief",
+    "real": true,
+    "fx": {
+     "manpower": 60000,
+     "stability": 0.03,
+     "opinion": {
+      "USA": 15
+     }
+    }
+   },
+   {
+    "label": "Refuse help from capitalists",
+    "real": false,
+    "fx": {
+     "manpower": -80000,
+     "stability": -0.08,
+     "prestige": -8
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_insulin",
+  "date": "1921-08-31",
+  "who": "ROM",
+  "title": "Extract From the Pancreas",
+  "text": "Professor Nicolae Paulescu of Bucharest publishes findings that an extract of pancreas lowers blood sugar in diabetic dogs. A team in Toronto will soon win the prize.",
+  "article": "Nicolae Paulescu",
+  "source": "Michael Bliss, The Discovery of Insulin",
+  "disputed": "Priority in the discovery of insulin is still argued over.",
+  "choices": [
+   {
+    "label": "Fund his laboratory",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Leave research to richer lands",
+    "real": false,
+    "fx": {}
+   }
+  ]
+ },
+ {
+  "id": "ru_church_valuables",
+  "date": "1922-02-23",
+  "who": "RUS",
+  "title": "Silver From the Altars",
+  "text": "The government orders church valuables seized, saying they will buy bread for the starving. Believers resist in several towns, and priests are tried and shot.",
+  "article": "Patriarch Tikhon of Moscow",
+  "source": "Richard Pipes, Russia Under the Bolshevik Regime",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Seize the church valuables",
+    "real": true,
+    "fx": {
+     "money": 120,
+     "stability": -0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Accept the Church's own collections",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_stalin_secretary",
+  "date": "1922-04-03",
+  "who": "RUS",
+  "title": "A Dull Office Filled",
+  "text": "The party gives Joseph Stalin the new post of General Secretary. It is thought a matter of paperwork and appointments.",
+  "article": "General Secretary of the Communist Party of the Soviet Union",
+  "source": "Robert Service, Stalin: A Biography",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appoint Stalin",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Share the secretariat among several",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_revolution_1922",
+  "date": "1922-09-11",
+  "who": "GRE",
+  "title": "The Army Comes Home",
+  "text": "Officers of the beaten army, led by Plastiras and Gonatas, land near Athens and demand that the King go. Constantine abdicates again.",
+  "article": "11 September 1922 Revolution",
+  "source": "Michael Llewellyn-Smith, Ionian Vision",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Yield to the officers",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Fight them in the streets",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "manpower": -5000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_philosophers_ship",
+  "date": "1922-09-29",
+  "who": "RUS",
+  "title": "A Ship Full of Professors",
+  "text": "Philosophers, economists, writers and scientists judged unreliable are put aboard a German steamer and sent abroad. They are told that return means death.",
+  "article": "Philosophers' ships",
+  "source": "Lesley Chamberlain, The Philosophy Steamer",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Expel the critics",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -4,
+     "opinion": {
+      "GER": 2
+     }
+    }
+   },
+   {
+    "label": "Let them stay and write",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_chervonets",
+  "date": "1922-10-11",
+  "who": "RUS",
+  "title": "Money That Holds Its Value",
+  "text": "Paper roubles have lost almost all meaning. The State Bank is told to issue the chervonets, a note backed partly by gold, beside the old money.",
+  "article": "Grigory Sokolnikov",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue a sound currency",
+    "real": true,
+    "fx": {
+     "money": 180,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Keep printing roubles",
+    "real": false,
+    "fx": {
+     "money": -100,
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_coronation",
+  "date": "1922-10-15",
+  "who": "ROM",
+  "title": "A Crowning at Alba Iulia",
+  "text": "Ferdinand and Marie are crowned King and Queen of an enlarged country in a new cathedral at Alba Iulia. The main opposition from Transylvania stays away.",
+  "article": "Coronation Cathedral, Alba Iulia",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold a lavish coronation",
+    "real": true,
+    "fx": {
+     "money": -90,
+     "prestige": 8,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Mark it modestly",
+    "real": false,
+    "fx": {
+     "money": -10,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_trial_six",
+  "date": "1922-11-28",
+  "who": "GRE",
+  "title": "Six Men Shot",
+  "text": "A military court blames five politicians and the last commander in chief in Asia Minor for the disaster there. They are shot at Goudi on the day of the verdict, despite foreign protests.",
+  "article": "Trial of the Six",
+  "source": "Michael Llewellyn-Smith, Ionian Vision",
+  "disputed": "Historians widely regard the charge of treason as unjust.",
+  "choices": [
+   {
+    "label": "Carry out the executions",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -7,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   },
+   {
+    "label": "Commute to exile",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "GBR": 8
+     },
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_ussr",
+  "date": "1922-12-30",
+  "who": "RUS",
+  "title": "A Union of Republics",
+  "text": "Russia, Ukraine, Byelorussia and the Transcaucasian federation join in a Union of Soviet Socialist Republics. On paper each may leave. The party that rules them all is one.",
+  "article": "Treaty on the Creation of the Union of Soviet Socialist Republics",
+  "source": "Terry Martin, The Affirmative Action Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Form a federal union",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Fold them all into Russia",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_exchange",
+  "date": "1923-01-30",
+  "who": "GRE",
+  "title": "Peoples Moved by Treaty",
+  "text": "Greece and Turkey agree at Lausanne to a compulsory exchange by religion. Over a million Orthodox Christians and several hundred thousand Muslims lose their homes for good.",
+  "article": "Population exchange between Greece and Turkey",
+  "source": "Bruce Clark, Twice a Stranger",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Agree to a compulsory exchange",
+    "real": true,
+    "fx": {
+     "manpower": 60000,
+     "money": -200,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Insist on a right of return",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": -80,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ro_constitution",
+  "date": "1923-03-29",
+  "who": "ROM",
+  "title": "Citizens of Every Faith",
+  "text": "A new constitution declares equal rights without regard to origin, language or religion, and at last makes citizens of most Jews. Antisemitic students protest violently.",
+  "article": "History of the Jews in Romania",
+  "source": "Keith Hitchins, Rumania 1866-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant equal citizenship",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 3,
+     "opinion": {
+      "USA": 8,
+      "GBR": 6,
+      "FRA": 6
+     }
+    }
+   },
+   {
+    "label": "Keep the old restrictions",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "USA": -10,
+      "GBR": -10,
+      "FRA": -8
+     },
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_korenizatsiia",
+  "date": "1923-04-17",
+  "who": "RUS",
+  "title": "Schools in Their Own Tongue",
+  "text": "The party congress backs a policy of training local officials and giving the many nationalities schools and newspapers in their own languages.",
+  "article": "Korenizatsiia",
+  "source": "Terry Martin, The Affirmative Action Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Promote the national languages",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "money": -50
+    }
+   },
+   {
+    "label": "Insist on Russian",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "money": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_june_coup",
+  "date": "1923-06-09",
+  "who": "BUL",
+  "title": "The Night of the Officers",
+  "text": "Officers and opposition leaders seize Sofia while Stamboliyski is in his village. He is hunted down, tortured and murdered within days.",
+  "article": "1923 Bulgarian coup d'état",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Officers overthrow the Agrarians",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -6,
+     "manpower": -3000
+    }
+   },
+   {
+    "label": "The army stays loyal",
+    "real": false,
+    "fx": {
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "gr_corfu",
+  "date": "1923-08-31",
+  "who": "GRE",
+  "title": "Italian Guns on Corfu",
+  "text": "After an Italian general surveying the Albanian frontier is murdered on Greek soil, Italy bombards and occupies Corfu. Refugees are among the dead. Greece is made to pay.",
+  "article": "Corfu incident",
+  "source": "Richard Clogg, A Concise History of Greece",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appeal and pay the indemnity",
+    "real": true,
+    "fx": {
+     "money": -100,
+     "prestige": -5,
+     "opinion": {
+      "ITA": 5,
+      "GBR": 3
+     }
+    }
+   },
+   {
+    "label": "Resist the landing",
+    "real": false,
+    "fx": {
+     "manpower": -12000,
+     "prestige": 3,
+     "opinion": {
+      "ITA": -40
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "bu_september",
+  "date": "1923-09-23",
+  "who": "BUL",
+  "title": "The September Rising",
+  "text": "Communists and Agrarians rise, mainly in the northwest, on orders pressed from Moscow. It is put down in days, and killings without trial follow.",
+  "article": "September Uprising",
+  "source": "R. J. Crampton, A Concise History of Bulgaria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the rising without mercy",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -6,
+     "manpower": -6000
+    }
+   },
+   {
+    "label": "Offer an amnesty",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ru_scissors",
+  "date": "1923-10-15",
+  "who": "RUS",
+  "title": "The Scissors Open",
+  "text": "Factory goods grow dear while grain grows cheap, and on a chart the two prices spread like the blades of scissors. Peasants stop buying and hold back their crops.",
+  "article": "Scissors Crisis",
+  "source": "S. A. Smith, Russia in Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Force down industrial prices",
+    "real": true,
+    "fx": {
+     "money": -50,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Protect the factories' prices",
+    "real": false,
+    "fx": {
+     "money": 50,
+     "stability": -0.04
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+1b6a1ae2e088c7821256c71e1e5df7b0d0b1e4ed397bede779bfe116754895ac https://dl.google.com/dl/android/maven2/com/android/tools/r8/9.6.3/r8-9.6.3.jar
+a43df4c45549e8a877a8d61b130ee255669eec8a36064f2fc8cd58206457f2a3 https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2/9.5.3-16666295/aapt2-9.5.3-16666295-osx.jar
+7ae2e5980c77d853e3513074ee7c822bbdcdcde1668889d17faa7fe8bc8aa821 https://dl.google.com/dl/android/maven2/com/android/tools/build/apksig/9.5.3/apksig-9.5.3.jar
+a87d9cb6458580cc97c9e3c4ba45b7c09524315205999d3dadea6d1fac6eab1d https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-backend-android/1.14.2/gdx-backend-android-1.14.2.aar
+222cabc63ba717d1f8937c4e2236eea48a6b5b66d98a40487f2065aea398dc5a https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-platform/1.14.2/gdx-platform-1.14.2-natives-arm64-v8a.jar
+df92a05c766bb5c0e811ae13f440969f3f635f1341962c332ad903f6ec467416 https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-platform/1.14.2/gdx-platform-1.14.2-natives-armeabi-v7a.jar
+d8a573ef6350008ac44e1231d0499b848d64cf3b468f663189ad94f0d51fc3fe https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-platform/1.14.2/gdx-platform-1.14.2-natives-x86_64.jar
+e00f53651be8afa9e17778ca4bc81223b8d731cc13022249e1f48e8021ff8fdc https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-freetype-platform/1.14.2/gdx-freetype-platform-1.14.2-natives-arm64-v8a.jar
+1d6f965768d69a7b0ae0f2be2c1bb4eec9d1d62a051088fe2d381709549f35ef https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-freetype-platform/1.14.2/gdx-freetype-platform-1.14.2-natives-armeabi-v7a.jar
+d22fbd62c9aa05e34e510f545e5fac1ce444a7d343e409ce04e8b73828cbc478 https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-freetype-platform/1.14.2/gdx-freetype-platform-1.14.2-natives-x86_64.jar
+ead18e465e8a4c2b93a59d7d7a68c1830f3cd8f1b6bcdfd96f45d658ba979ce3 https://repo1.maven.org/maven2/org/robolectric/android-all/16-robolectric-13921718-2/android-all-16-robolectric-13921718-2.jar

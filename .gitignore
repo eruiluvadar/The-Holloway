@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+source/game
+source/work/pics/
+source/work/java/
+source/work/*original*
+source/work/ww1.txt
+source/work/ww1_text.json
+source/data/data_eventpics.json
+source/data/assets/events/
+source/work/pic_answers.json
+build/

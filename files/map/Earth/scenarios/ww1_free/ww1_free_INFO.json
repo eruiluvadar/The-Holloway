@@ -1,0 +1,15 @@
+{
+"Age_of_Civilizations": "Data",
+"Data_Scenario_Info": [
+	{
+		"Name": "1914: The Great War (Non-Historical)",
+		"Author": "Ilúvatar",
+		"Wiki": "World_War_I",
+		"Civs": 168,
+		"Age": 8,
+		"Year": 1914,
+		"Month": 1,
+		"Day": 1
+	}
+]
+}

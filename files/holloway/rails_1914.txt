@@ -1,0 +1,28 @@
+ww1_rail_east15_1 19150520 19151231 holds RUS GER < 25 0
+ww1_rail_east15_2 19150520 19151231 holds RUS GER < 25 1
+ww1_rail_east16_1 19160910 19170630 holds RUS GER < 38 0
+ww1_rail_east16_2 19160910 19170630 holds RUS GER < 38 1
+ww1_rail_east17_1 19170715 19180228 holds RUS GER < 48 0
+ww1_rail_east17_2 19170715 19180228 holds RUS GER < 48 1
+ww1_rail_france_1 19140830 19181031 lost FRA > 17 0
+ww1_rail_france_2 19140830 19181031 lost FRA > 17 1
+ww1_rail_france_3 19140830 19181031 lost FRA > 17 2
+ww1_rail_germany_1 19140820 19180831 lost GER > 9 0
+ww1_rail_germany_2 19140820 19180831 lost GER > 9 1
+ww1_rail_germany_3 19140820 19180831 lost GER > 9 2
+ww1_rail_austria_1 19140901 19180930 lost AUH > 17 0
+ww1_rail_austria_2 19140901 19180930 lost AUH > 17 1
+ww1_rail_austria_3 19140901 19180930 lost AUH > 17 2
+ww1_rail_italy_1 19150701 19181015 lost ITA > 20 0
+ww1_rail_italy_2 19150701 19181015 lost ITA > 20 1
+ww1_rail_russia_1 19140815 19170228 lost RUS > 27 0
+ww1_rail_russia_2 19140815 19170228 lost RUS > 27 1
+ww1_rail_serbia_1 19140810 19150930 lost SER > 45 0
+ww1_rail_serbia_2 19140810 19150930 lost SER > 45 1
+ww1_rail_ottomans_1 19141201 19180831 lost OTT > 24 0
+ww1_rail_ottomans_2 19141201 19180831 lost OTT > 24 1
+ww1_rail_usa17 19170626 19171231 always 0
+ww1_rail_usa18 19180401 19181031 always 0
+ww1_rail_hundred_1 19180725 19181105 lost FRA > 2 0
+ww1_rail_hundred_2 19180725 19181105 lost FRA > 2 1
+ww1_rail_saloniki 19180914 19181010 always 0

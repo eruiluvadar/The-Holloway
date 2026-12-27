@@ -1,0 +1,7 @@
+9da0a18f98278e7aefd96e0db6113e79795126ed99ac97d66f8c23ab1df7143c https://repo1.maven.org/maven2/com/mobidevelop/robovm/robovm-dist/2.3.24/robovm-dist-2.3.24-nocompiler.tar.gz
+725c1518a4b94f6a09e78214c2a5c269fab17bfdbcb133281b0a4915f0da240c https://repo1.maven.org/maven2/com/mobidevelop/robovm/robovm-dist-compiler/2.3.24/robovm-dist-compiler-2.3.24.jar
+1ddea0e0674e63dbbb962933930fdcbe6e27d7a72f3e5f2e2e995f1a6bda671d https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-backend-robovm/1.14.2/gdx-backend-robovm-1.14.2.jar
+66bfbed001e75e51974b1055119d309f635b6fa25fc17e65bdd5f006ce873dd8 https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-platform/1.14.2/gdx-platform-1.14.2-natives-ios.jar
+5fbcd8eae87ef0224bdfa48f5f98c8901ac600aa53c034e55fc3ec3253d765a1 https://repo1.maven.org/maven2/com/badlogicgames/gdx/gdx-freetype-platform/1.14.2/gdx-freetype-platform-1.14.2-natives-ios.jar
+1b6a1ae2e088c7821256c71e1e5df7b0d0b1e4ed397bede779bfe116754895ac https://dl.google.com/dl/android/maven2/com/android/tools/r8/9.6.3/r8-9.6.3.jar
+ead18e465e8a4c2b93a59d7d7a68c1830f3cd8f1b6bcdfd96f45d658ba979ce3 https://repo1.maven.org/maven2/org/robolectric/android-all/16-robolectric-13921718-2/android-all-16-robolectric-13921718-2.jar

@@ -1,0 +1,7 @@
+422b8f88a4bcb3a174fe5b4ff755c0532b26d98d11f2f67cb6349359880ca7a7 https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jre_x64_windows_hotspot_27.0.1.1_4.zip
+98155b451dfc6f585089dec77a12f9c05789c4dceb8da472f9d308160101a70d https://repo1.maven.org/maven2/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows.jar
+9949c8e49998bd0c878d842884011f1383e2851005091e0b2bcf7b7671b848eb https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows.jar
+e3da7c3db25c81db8d425ef1e3dbfa15000b040d669f008b0813c94333ac96c8 https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows.jar
+f45e5f60596b03b2e3d8b98a123c855ebd0b5154c8155dc2a56b890ccc907477 https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows.jar
+d12ab866fe1169e924ac5b4d6bb7767ae7842a9fc8652798682c0069bb73fcf2 https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows.jar
+5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959 https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows.jar

@@ -1,0 +1,5309 @@
+[
+ {
+  "id": "ott_enver_minister",
+  "date": "1914-01-03",
+  "who": "OTT",
+  "title": "A Young Minister of War",
+  "text": "Enver Pasha, barely past thirty and a hero of the Unionists, takes over the War Ministry. Within days a great number of older officers are placed on the retired list, and a German military mission is already at work on the army.",
+  "article": "Enver Pasha",
+  "source": "Eugene Rogan, The Fall of the Ottomans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let Enver purge the officer corps",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "manpower": 8000,
+     "opinion": {
+      "GER": 8
+     }
+    }
+   },
+   {
+    "label": "Keep the senior commanders in their posts",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_general_strike",
+  "date": "1914-01-14",
+  "who": "SAF",
+  "title": "Martial Law on the Rand",
+  "text": "Railway workers and then the trade unions call a general strike. Smuts mobilises burgher commandos, trains a field gun on the union headquarters and ships nine leaders to England without trial.",
+  "article": "Jan Smuts",
+  "source": "David Yudelman, The Emergence of Modern South Africa",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bargain with the unions",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -60
+    }
+   },
+   {
+    "label": "Deport the strike leaders",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": 50,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_armenian_reform",
+  "date": "1914-02-08",
+  "who": "OTT",
+  "title": "Inspectors for the Eastern Provinces",
+  "text": "Under pressure from Russia and the other powers, the government signs a reform plan for the six eastern provinces where many Armenians live. Two European inspectors general are to watch over courts, police and land disputes.",
+  "article": "1914 Armenian reforms",
+  "source": "Ronald Grigor Suny, 'They Can Live in the Desert but Nowhere Else'",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the agreement and admit the inspectors",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "RUS": 8,
+      "FRA": 4
+     }
+    }
+   },
+   {
+    "label": "Reject any foreign supervision",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 1,
+     "opinion": {
+      "RUS": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_silahtaraga",
+  "date": "1914-02-11",
+  "who": "OTT",
+  "title": "Electric Light in Istanbul",
+  "text": "A coal fired power station at Silahtarağa, at the head of the Golden Horn, begins to feed current to the capital. Trams and some homes can now run on electricity, built and financed largely by a foreign company.",
+  "article": "SantralIstanbul",
+  "source": "Zeynep Çelik, The Remaking of Istanbul",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Wait for a plant under Ottoman ownership",
+    "real": false,
+    "fx": {
+     "money": -30,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Grant the concession and switch on",
+    "real": true,
+    "fx": {
+     "money": 50,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_cairo_flight",
+  "date": "1914-02-27",
+  "who": "OTT",
+  "title": "The Flight to Cairo Falls Short",
+  "text": "Two army airmen, Fethi Bey and Sadık Bey, set out to fly from Istanbul to Egypt in short stages. Their machine breaks up near the Sea of Galilee and both die. The army sends another crew to finish the journey.",
+  "article": "Blériot XI",
+  "source": "Stuart Kline, A Chronicle of Turkish Aviation",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send another crew to complete the route",
+    "real": true,
+    "fx": {
+     "money": -20,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Ground the long distance flights",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "money": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": "hai_bell",
+  "date": "1914-03-01",
+  "who": "HAI",
+  "title": "A Traveller Detained at Hail",
+  "text": "Gertrude Bell rides into Hail to find the young emir away raiding. She is lodged in comfort but not allowed to leave or to cash her letter of credit until the women of the court and the officials settle the matter.",
+  "article": "Gertrude Bell",
+  "source": "Georgina Howell, Gertrude Bell: Queen of the Desert, Shaper of Nations",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold the foreigner until the emir returns",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Let the visitor go with her money",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "GBR": 6
+     },
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_ramanujan",
+  "date": "1914-03-17",
+  "who": "IND",
+  "title": "A Clerk Sails for Cambridge",
+  "text": "Srinivasa Ramanujan, a port office clerk in Madras with little formal training, has filled notebooks with theorems. The mathematician G. H. Hardy invites him to Cambridge, and he sails despite family worries about crossing the sea.",
+  "article": "Srinivasa Ramanujan",
+  "source": "Robert Kanigel, The Man Who Knew Infinity",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fund his passage and studies",
+    "real": true,
+    "fx": {
+     "money": -10,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Keep him at his desk in Madras",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "stability": -0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "mor_taza",
+  "date": "1914-05-17",
+  "who": "MOR",
+  "title": "The French Columns Meet at Taza",
+  "text": "Columns from east and west join at Taza, opening a road between Algeria and Fez. The Sultan's name covers the operation, but the mountain tribes on both sides of the corridor go on fighting.",
+  "article": "Taza",
+  "source": "C. R. Pennell, Morocco since 1830",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the palace distance itself",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2,
+     "opinion": {
+      "FRA": -15
+     }
+    }
+   },
+   {
+    "label": "Proclaim the Sultan's peace",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "stability": 0.02,
+     "opinion": {
+      "FRA": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_hijra",
+  "date": "1914-06-15",
+  "who": "NEJ",
+  "title": "Tents Folded at al-Artawiya",
+  "text": "Bedouin who join the Ikhwan give up herding for settled colonies with mosques and fields. Preachers teach them strict doctrine. Abdulaziz Ibn Saud sees in them a ready army and helps with seed and arms.",
+  "article": "Ikhwan",
+  "source": "John S. Habib, Ibn Sa'ud's Warriors of Islam",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the tribes to their herds",
+    "real": false,
+    "fx": {
+     "money": 10,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Sponsor the settlements",
+    "real": true,
+    "fx": {
+     "manpower": 12000,
+     "money": -50,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_tilak_release",
+  "date": "1914-06-17",
+  "who": "IND",
+  "title": "Tilak Comes Home from Mandalay",
+  "text": "After six years in a Burmese prison, Bal Gangadhar Tilak returns to Poona, older and ill. He soon says that Indians should support the Empire in the war, while still pressing for self government.",
+  "article": "Bal Gangadhar Tilak",
+  "source": "Sumit Sarkar, Modern India 1885-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Find grounds to keep him confined",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "GBR": 3
+     }
+    }
+   },
+   {
+    "label": "Release him as his term ends",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_indian_relief",
+  "date": "1914-06-30",
+  "who": "SAF",
+  "title": "Smuts and Gandhi Settle",
+  "text": "After years of passive resistance, marches and jailings, parliament passes the Indian Relief Act. It ends a head tax on former indentured workers and recognises their marriages. Gandhi soon sails for good.",
+  "article": "Indian South Africans",
+  "source": "Maureen Swan, Gandhi: The South African Experience",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pass the relief act",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "opinion": {
+      "IND": 15
+     }
+    }
+   },
+   {
+    "label": "Hold firm and fill the jails",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": -30,
+     "opinion": {
+      "IND": -15,
+      "GBR": -6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_coronation",
+  "date": "1914-07-21",
+  "who": "PER",
+  "title": "A Crown for a Boy Grown Up",
+  "text": "Ahmad Shah comes of age and is crowned in Tehran. He inherits an empty treasury, foreign troops in north and south, and a parliament that has not sat for more than two years.",
+  "article": "Ahmad Shah Qajar",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Govern through the cabinet alone",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Hold elections and recall the Majles",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "money": -30,
+     "opinion": {
+      "RUS": -5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_seized_ships",
+  "date": "1914-08-03",
+  "who": "OTT",
+  "title": "Britain Keeps the Battleships",
+  "text": "Two dreadnoughts ordered from British yards were paid for partly by public collections, with schoolchildren giving coins. As war nears, London takes both ships for the Royal Navy. Crowds in Istanbul feel robbed.",
+  "article": "HMS Agincourt (1913)",
+  "source": "Mustafa Aksakal, The Ottoman Road to War in 1914",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept compensation talks quietly",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "money": 40,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "Protest and turn toward Germany",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -12,
+      "GER": 12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_war_levies",
+  "date": "1914-08-15",
+  "who": "OTT",
+  "title": "Requisition at the Door",
+  "text": "With the army mobilising, officials take grain, draught animals, carts and cloth from households in return for paper receipts. Villages that have also lost their young men to the army struggle to bring in the harvest.",
+  "article": "Ottoman Empire in World War I",
+  "source": "Yiğit Akın, When the War Came Home",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the farms their animals and seed",
+    "real": false,
+    "fx": {
+     "manpower": -10000,
+     "stability": 0.02,
+     "money": -40
+    }
+   },
+   {
+    "label": "Take what the army says it needs",
+    "real": true,
+    "fx": {
+     "manpower": 20000,
+     "stability": -0.04,
+     "money": 60
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_capitulations",
+  "date": "1914-09-09",
+  "who": "OTT",
+  "title": "An End to the Capitulations",
+  "text": "The government announces that the capitulations, old treaties giving foreigners their own courts and tax privileges, will end on the first of October. Flags go up in the streets. Every great power protests, Germany included.",
+  "article": "Capitulations of the Ottoman Empire",
+  "source": "Mustafa Aksakal, The Ottoman Road to War in 1914",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Negotiate their removal slowly",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "GER": 4
+     }
+    }
+   },
+   {
+    "label": "Abolish them while Europe is busy",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": 90,
+     "prestige": 5,
+     "opinion": {
+      "GBR": -8,
+      "FRA": -8,
+      "RUS": -6,
+      "GER": -4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_emden",
+  "date": "1914-09-22",
+  "who": "IND",
+  "title": "Shells on Madras",
+  "text": "On a quiet evening the German cruiser Emden appears off Madras and fires on the oil tanks by the harbour. The damage is modest, but the glow is seen across the city and many families leave for the countryside.",
+  "article": "SMS Emden",
+  "source": "Santanu Das, India, Empire, and First World War Culture",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Black out the port and calm the public",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Play the raid down and change nothing",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "money": -10
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "ind_troops_france",
+  "date": "1914-09-26",
+  "who": "IND",
+  "title": "The Indian Corps in France",
+  "text": "Indian soldiers land at Marseille and are soon in the line in Flanders, plugging gaps in a worn British army. They face shellfire, cold and mud with thin clothing and unfamiliar weapons.",
+  "article": "Indian Army during World War I",
+  "source": "George Morton-Jack, The Indian Empire at War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the corps to Europe",
+    "real": true,
+    "fx": {
+     "manpower": -25000,
+     "prestige": 6,
+     "opinion": {
+      "GBR": 20,
+      "FRA": 8
+     }
+    }
+   },
+   {
+    "label": "Keep the army for the frontier",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "afg_neutral",
+  "date": "1914-10-15",
+  "who": "AFG",
+  "title": "The Amir Stays Out",
+  "text": "Britain controls Afghanistan's foreign relations and pays the Amir a subsidy. Though the Ottoman Sultan is at war and many at court would follow him, Habibullah declares that the country will remain neutral.",
+  "article": "Habibullah Khan",
+  "source": "Thomas Barfield, Afghanistan: A Cultural and Political History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stay neutral and keep the subsidy",
+    "real": true,
+    "fx": {
+     "money": 70,
+     "stability": -0.02,
+     "opinion": {
+      "GBR": 20
+     }
+    }
+   },
+   {
+    "label": "Answer the Sultan's call",
+    "real": false,
+    "fx": {
+     "manpower": 20000,
+     "money": -70,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -40,
+      "OTT": 25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_neutrality",
+  "date": "1914-11-01",
+  "who": "PER",
+  "title": "Neutral on Paper",
+  "text": "The government declares that Persia will take no part in the war. Russian troops are already in Azerbaijan, and soon Ottoman, British and German agents and soldiers are fighting across the country regardless.",
+  "article": "Persian campaign (World War I)",
+  "source": "Touraj Atabaki (ed.), Iran and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join the Sultan against Russia",
+    "real": false,
+    "fx": {
+     "manpower": 15000,
+     "stability": -0.06,
+     "opinion": {
+      "OTT": 25,
+      "RUS": -40,
+      "GBR": -30
+     }
+    }
+   },
+   {
+    "label": "Declare neutrality",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": 3
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_jihad",
+  "date": "1914-11-14",
+  "who": "OTT",
+  "title": "The Call to Holy War",
+  "text": "In Istanbul a declaration of jihad is read in the name of the Sultan as Caliph, urging Muslims under British, French and Russian rule to rise. Berlin has pushed for it. Few abroad answer the call.",
+  "article": "Mehmed V",
+  "source": "Eugene Rogan, The Fall of the Ottomans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep religion out of the war",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "GER": -6
+     }
+    }
+   },
+   {
+    "label": "Proclaim the holy war",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "manpower": 25000,
+     "opinion": {
+      "GER": 8,
+      "GBR": -6
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "ott_san_stefano_film",
+  "date": "1914-11-14",
+  "who": "OTT",
+  "title": "The Monument Comes Down",
+  "text": "Crowds watch the demolition of the Russian war memorial at San Stefano, raised to mark the defeat of 1878. A reserve officer films it, in what is often called the first Turkish motion picture.",
+  "article": "Fuat Uzkınay",
+  "source": "Savaş Arslan, Cinema in Turkey",
+  "disputed": "No copy of the film survives, and some historians doubt it was ever shot.",
+  "choices": [
+   {
+    "label": "Leave the dead undisturbed",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Blow it up before the cameras",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 1,
+     "opinion": {
+      "RUS": -8
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:RUS"
+  ]
+ },
+ {
+  "id": "hai_ottoman_arms",
+  "date": "1914-12-01",
+  "who": "HAI",
+  "title": "Rifles from the North",
+  "text": "The Rashidi house of Hail stands by the Ottomans, as its rival in Riyadh leans toward Britain. In return come rifles, ammunition and money by way of the Hejaz line.",
+  "article": "Emirate of Jabal Shammar",
+  "source": "Madawi Al-Rasheed, Politics in an Arabian Oasis",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stay out of the quarrel of empires",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "OTT": -20
+     }
+    }
+   },
+   {
+    "label": "Hold to the Ottoman alliance",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "manpower": 3000,
+     "opinion": {
+      "OTT": 20,
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_jihad_silence",
+  "date": "1914-12-15",
+  "who": "HEJ",
+  "title": "The Sharif Keeps His Own Counsel",
+  "text": "Istanbul wants the Sharif of Mecca to lend his name to the holy war. Hussein answers with prayers and polite reasons for delay, saying that open support would bring a British blockade and hunger to the Hejaz.",
+  "article": "Hussein, King of Hejaz",
+  "source": "Joshua Teitelbaum, The Rise and Fall of the Hashimite Kingdom of Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Delay and give no endorsement",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": 10,
+      "OTT": -12
+     }
+    }
+   },
+   {
+    "label": "Proclaim the holy war from Mecca",
+    "real": false,
+    "fx": {
+     "money": 80,
+     "stability": -0.02,
+     "opinion": {
+      "OTT": 20,
+      "GBR": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_protectorate",
+  "date": "1914-12-18",
+  "who": "EGY",
+  "title": "A Protectorate and a New Sultan",
+  "text": "Britain ends the fiction of Ottoman rule by declaring a protectorate. The Khedive Abbas Hilmi, then abroad, is deposed, and his uncle Hussein Kamel is set up as Sultan of Egypt.",
+  "article": "Sultanate of Egypt",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Refuse to serve under it",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": 3,
+     "opinion": {
+      "GBR": -25
+     }
+    }
+   },
+   {
+    "label": "Accept the protectorate and the new Sultan",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "GBR": 20,
+      "OTT": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_fourie",
+  "date": "1914-12-20",
+  "who": "SAF",
+  "title": "A Rebel before the Firing Squad",
+  "text": "Jopie Fourie joined the Afrikaner rebellion without resigning his commission in the defence force. A court martial condemns him, pleas for mercy are refused, and he is shot. Many Afrikaners call him a martyr.",
+  "article": "Jopie Fourie",
+  "source": "Albert Grundlingh and Sandra Swart, Radelose Rebellie?",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the sentence be carried out",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Commute it to prison",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_sarikamish",
+  "date": "1914-12-22",
+  "who": "OTT",
+  "title": "Snow above Sarikamish",
+  "text": "Enver sends the Third Army over high mountain passes in midwinter to encircle the Russians at Sarikamish. Men without winter clothing freeze on the march. Tens of thousands die, and the army is shattered.",
+  "article": "Battle of Sarikamish",
+  "source": "Edward J. Erickson, Ordered to Die",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack across the mountains now",
+    "real": true,
+    "fx": {
+     "manpower": -70000,
+     "stability": -0.04,
+     "prestige": -5
+    }
+   },
+   {
+    "label": "Hold the line until spring",
+    "real": false,
+    "fx": {
+     "money": -40,
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:RUS"
+  ]
+ },
+ {
+  "id": "nej_jarrab",
+  "date": "1915-01-24",
+  "who": "NEJ",
+  "title": "The Englishman at Jarrab",
+  "text": "Ibn Saud meets the forces of Ibn Rashid at Jarrab in an indecisive and costly fight. Captain Shakespear, the British officer who had stayed to watch and advise, is killed.",
+  "article": "Battle of Jarrab",
+  "source": "H. V. F. Winstone, Captain Shakespear",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Avoid the clash and keep the peace",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Give battle to the Rashidis",
+    "real": true,
+    "fx": {
+     "manpower": -2000,
+     "prestige": -2,
+     "opinion": {
+      "GBR": 4
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:NEJ:HAI"
+  ]
+ },
+ {
+  "id": "ott_suez_attack",
+  "date": "1915-02-03",
+  "who": "OTT",
+  "title": "Pontoons on the Suez Canal",
+  "text": "After dragging boats across the Sinai desert, Cemal Pasha's force tries to cross the Suez Canal by night. The defenders are waiting. The hoped for rising in Egypt does not come, and the column withdraws.",
+  "article": "Raid on the Suez Canal",
+  "source": "Eugene Rogan, The Fall of the Ottomans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the troops to guard Syria",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2,
+     "opinion": {
+      "GER": -5
+     }
+    }
+   },
+   {
+    "label": "Strike at the canal",
+    "real": true,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 2,
+     "money": -60
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "ind_ghadar",
+  "date": "1915-02-19",
+  "who": "IND",
+  "title": "The Ghadar Rising Betrayed",
+  "text": "Punjabis who had returned from North America plan to raise the regiments in Lahore and elsewhere. An informer gives away the date. Arrests follow, and in the Lahore trials dozens are sentenced to death or transportation for life.",
+  "article": "Ghadar Mutiny",
+  "source": "Maia Ramnath, Haj to Utopia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Offer the returnees an amnesty",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Arrest and try the plotters",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2,
+     "manpower": -1000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_march_18",
+  "date": "1915-03-18",
+  "who": "OTT",
+  "title": "The Straits Hold",
+  "text": "British and French battleships try to force the Dardanelles. Mines laid days earlier by the small minelayer Nusret, together with shore guns, sink three capital ships and cripple others. The fleet does not try again.",
+  "article": "Naval operations in the Dardanelles campaign",
+  "source": "Edward J. Erickson, Ordered to Die",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Move the government into Anatolia",
+    "real": false,
+    "fx": {
+     "prestige": -8,
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Man the guns and the minefields",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.06,
+     "money": -50
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "ind_defence_act",
+  "date": "1915-03-19",
+  "who": "IND",
+  "title": "Rules for the Emergency",
+  "text": "The Defence of India Act lets the government intern suspects without ordinary trial and set up special tribunals. It is aimed at revolutionaries in Bengal and Punjab, and many hundreds are soon detained.",
+  "article": "Defence of India Act, 1915",
+  "source": "Sekhar Bandyopadhyay, From Plassey to Partition",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rely on the ordinary courts",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Pass the Act",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "manpower": 3000,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_wazza",
+  "date": "1915-04-02",
+  "who": "EGY",
+  "title": "Riot in the Wazza",
+  "text": "Australian and New Zealand soldiers camped near Cairo wreck houses in the brothel quarter on Good Friday, throwing furniture into the street and burning it. Egyptians have been complaining for months about the conduct of the troops.",
+  "article": "Battle of the Wazzir",
+  "source": "Mario M. Ruiz, Manly Spectacles and Imperial Soldiers in Wartime Egypt, 1914-19, Middle Eastern Studies",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ask the army to confine its men",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "AST": -4
+     }
+    }
+   },
+   {
+    "label": "Say nothing to an ally's soldiers",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_sultan_shot",
+  "date": "1915-04-08",
+  "who": "EGY",
+  "title": "Shots at the Sultan",
+  "text": "As Sultan Hussein drives through Cairo, a young man fires at him and misses. The attack shows how many regard the new ruler as a British creation. The gunman is tried by a military court and executed.",
+  "article": "Hussein Kamel of Egypt",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Spare his life",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -5
+     }
+    }
+   },
+   {
+    "label": "Make an example of the gunman",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_windhoek",
+  "date": "1915-05-12",
+  "who": "SAF",
+  "title": "The Flag over Windhoek",
+  "text": "Botha's columns, moving fast across desert where the wells have been spoiled, enter the capital of German South West Africa without a fight. The German forces surrender in July.",
+  "article": "South West Africa campaign",
+  "source": "Gerald L'Ange, Urgent Imperial Service",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press on to a full surrender",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "money": -60,
+     "manpower": -1500,
+     "opinion": {
+      "GBR": 15,
+      "GER": -20
+     }
+    }
+   },
+   {
+    "label": "Hold the coast and spare the men",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:SAF:GER"
+  ]
+ },
+ {
+  "id": "leb_autonomy_end",
+  "date": "1915-07-10",
+  "who": "LEB",
+  "title": "The End of the Special Regime",
+  "text": "For half a century Mount Lebanon had its own governor, a Christian named with the consent of the powers. Cemal Pasha has occupied it, and the last governor under those rules steps down. A Muslim official replaces him.",
+  "article": "Mount Lebanon Mutasarrifate",
+  "source": "Engin Akarlı, The Long Peace",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appeal secretly to France",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "FRA": 12,
+      "OTT": -20
+     }
+    }
+   },
+   {
+    "label": "Submit to direct rule",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -3,
+     "opinion": {
+      "OTT": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_tangsir",
+  "date": "1915-07-12",
+  "who": "PER",
+  "title": "Rifles on the Gulf Coast",
+  "text": "Encouraged by the German agent Wilhelm Wassmuss, tribesmen led by Rais Ali Delvari harass the British around Bushehr. The British occupy the port. Rais Ali is shot dead that September.",
+  "article": "Rais-Ali Delvari",
+  "source": "Touraj Atabaki (ed.), Iran and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Quietly cheer the fighters",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.01,
+     "opinion": {
+      "GER": 8,
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Send officials to restrain them",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_anafartalar",
+  "date": "1915-08-09",
+  "who": "OTT",
+  "title": "A Colonel at Anafartalar",
+  "text": "A new British landing at Suvla threatens the heights of Gallipoli. Command of the sector passes to Colonel Mustafa Kemal, who attacks before the invaders can press inland. The front settles again, and his name becomes known.",
+  "article": "Mustafa Kemal Atatürk",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give Kemal the whole sector",
+    "real": true,
+    "fx": {
+     "manpower": -9000,
+     "prestige": 6,
+     "stability": 0.03
+    }
+   },
+   {
+    "label": "Wait for more senior officers",
+    "real": false,
+    "fx": {
+     "manpower": -12000,
+     "prestige": -4
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "mor_casablanca_fair",
+  "date": "1915-09-05",
+  "who": "MOR",
+  "title": "A Fair in Time of War",
+  "text": "Although he has sent troops home to France, Resident General Lyautey opens a great exhibition in Casablanca. Its pavilions are meant to tell Moroccans that France is rich, busy and here to stay.",
+  "article": "Hubert Lyautey",
+  "source": "Daniel Rivet, Lyautey et l'institution du protectorat français au Maroc",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put on the exhibition",
+    "real": true,
+    "fx": {
+     "money": -50,
+     "stability": 0.03,
+     "prestige": 2,
+     "opinion": {
+      "FRA": 6
+     }
+    }
+   },
+   {
+    "label": "Save the money for the war",
+    "real": false,
+    "fx": {
+     "money": 20,
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_bagha_jatin",
+  "date": "1915-09-09",
+  "who": "IND",
+  "title": "Gunfire near Balasore",
+  "text": "Jatindranath Mukherjee, a Bengali revolutionary called Bagha Jatin, waits near the Orissa coast for a shipment of German arms that never comes. Police surround his small band. He dies of his wounds the next day.",
+  "article": "Bagha Jatin",
+  "source": "Sumit Sarkar, Modern India 1885-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Watch them and wait for the arms",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": -10
+    }
+   },
+   {
+    "label": "Hunt down the band",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GER": -4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_kermanshah",
+  "date": "1916-01-15",
+  "who": "PER",
+  "title": "A Second Government in the West",
+  "text": "With Russian troops advancing toward Tehran, many deputies flee. Nizam al-Saltaneh heads a rival national government in Kermanshah with German and Ottoman support. The young Shah stays in the capital.",
+  "article": "Persian campaign (World War I)",
+  "source": "Touraj Atabaki (ed.), Iran and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Move the court to join them",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": 4,
+     "opinion": {
+      "GER": 12,
+      "RUS": -30
+     }
+    }
+   },
+   {
+    "label": "Stay in Tehran and disown the exiles",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "RUS": 10,
+      "GBR": 6,
+      "OTT": -12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_bhu",
+  "date": "1916-02-04",
+  "who": "IND",
+  "title": "A University at Benares",
+  "text": "The Viceroy lays the foundation stone of Benares Hindu University, the result of years of fund raising by Madan Mohan Malaviya. At the ceremony Gandhi upsets the platform by speaking bluntly about princely jewels and dirty streets.",
+  "article": "Madan Mohan Malaviya",
+  "source": "Judith M. Brown, Gandhi's Rise to Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep higher learning under government colleges",
+    "real": false,
+    "fx": {
+     "money": 10,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Charter the university",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "prestige": 3,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "leb_famine",
+  "date": "1916-03-15",
+  "who": "LEB",
+  "title": "Hunger on the Mountain",
+  "text": "The Allied blockade, army requisitions, locusts and hoarding merchants have stripped Mount Lebanon of food. People sell roof tiles for flour and die by the roadside. By the end of the war perhaps a third have perished.",
+  "article": "Great Famine of Mount Lebanon",
+  "source": "Melanie S. Tanielian, The Charity of War",
+  "disputed": "Historians differ over how much of the blame falls on the blockade, the Ottoman authorities or local speculators.",
+  "choices": [
+   {
+    "label": "Open soup kitchens with church and charity",
+    "real": true,
+    "fx": {
+     "money": -90,
+     "stability": 0.02,
+     "manpower": -15000
+    }
+   },
+   {
+    "label": "Leave grain to the market",
+    "real": false,
+    "fx": {
+     "money": 40,
+     "stability": -0.08,
+     "manpower": -50000
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_south_rifles",
+  "date": "1916-03-16",
+  "who": "PER",
+  "title": "The South Persia Rifles",
+  "text": "Brigadier Percy Sykes lands at Bandar Abbas to raise a force of local recruits under British officers. London calls it police for the roads. Many Persians see a foreign army on their soil.",
+  "article": "South Persia Rifles",
+  "source": "Touraj Atabaki (ed.), Iran and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the British raise the force",
+    "real": true,
+    "fx": {
+     "money": 40,
+     "stability": -0.05,
+     "opinion": {
+      "GBR": 12
+     }
+    }
+   },
+   {
+    "label": "Refuse to recognise it",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_turkish_commerce",
+  "date": "1916-03-23",
+  "who": "OTT",
+  "title": "Business Must Speak Turkish",
+  "text": "Under the banner of a national economy, a law requires companies to keep their books and correspondence in Turkish. The aim is to favour Muslim Turkish traders over Greek, Armenian and foreign houses that had long led commerce.",
+  "article": "Grand Bazaar, Istanbul",
+  "source": "Zafer Toprak, Türkiye'de Milli İktisat",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let firms use what language they like",
+    "real": false,
+    "fx": {
+     "money": 50,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Enforce the language law",
+    "real": true,
+    "fx": {
+     "money": 30,
+     "stability": 0.01,
+     "opinion": {
+      "FRA": -4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_home_rule",
+  "date": "1916-04-28",
+  "who": "IND",
+  "title": "The Home Rule Leagues",
+  "text": "Tilak founds a league to demand self government within the Empire, and Annie Besant soon follows with another. Pamphlets and reading rooms carry the idea into small towns that the Congress had hardly reached.",
+  "article": "Indian Home Rule movement",
+  "source": "Sekhar Bandyopadhyay, From Plassey to Partition",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the leagues organise",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Intern the organisers",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "GBR": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_kut",
+  "date": "1916-04-29",
+  "who": "OTT",
+  "title": "Surrender at Kut",
+  "text": "After a siege of nearly five months a British and Indian garrison of some thirteen thousand gives up at Kut on the Tigris. The prisoners are marched north. Thousands of the rank and file die on the way and in captivity.",
+  "article": "Siege of Kut",
+  "source": "Eugene Rogan, The Fall of the Ottomans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Exchange the sick and feed the rest",
+    "real": false,
+    "fx": {
+     "prestige": 6,
+     "money": -50,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "March the captives north on foot",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.04,
+     "opinion": {
+      "GBR": -12
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "leb_martyrs",
+  "date": "1916-05-06",
+  "who": "LEB",
+  "title": "Gallows in the Great Square",
+  "text": "Cemal Pasha has Arab journalists and notables hanged at dawn in Beirut and Damascus, on charges of treason drawn partly from papers found in the French consulate. The Beirut square later takes its name from them.",
+  "article": "Djemal Pasha",
+  "source": "M. Talha Çiçek, War and State Formation in Syria",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Cower and bury the dead",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "OTT": -20
+     }
+    }
+   },
+   {
+    "label": "Hide the accused and help them flee",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 3,
+     "opinion": {
+      "OTT": -30,
+      "FRA": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "dar_el_fasher",
+  "date": "1916-05-23",
+  "who": "DAR",
+  "title": "The Fall of El Fasher",
+  "text": "A British led column with machine guns and aircraft breaks the Sultan's army at Beringia and enters his capital a day later. Ali Dinar flees south. He is tracked down and killed in November.",
+  "article": "Ali Dinar",
+  "source": "A. B. Theobald, Ali Dinar: Last Sultan of Darfur",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Offer submission to Khartoum",
+    "real": false,
+    "fx": {
+     "prestige": -10,
+     "stability": 0.03,
+     "opinion": {
+      "GBR": 20
+     }
+    }
+   },
+   {
+    "label": "Withdraw to the hills and fight on",
+    "real": true,
+    "fx": {
+     "manpower": -2000,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:DAR:GBR"
+  ]
+ },
+ {
+  "id": "ind_womens_university",
+  "date": "1916-06-02",
+  "who": "IND",
+  "title": "Lectures in Their Own Tongue",
+  "text": "The reformer Dhondo Keshav Karve opens a university for women in Poona, teaching in Indian languages. It begins with a handful of students and relies on small donations.",
+  "article": "Dhondo Keshav Karve",
+  "source": "Geraldine Forbes, Women in Modern India",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Encourage the venture",
+    "real": true,
+    "fx": {
+     "money": -20,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Withhold recognition and funds",
+    "real": false,
+    "fx": {
+     "money": 10,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_delville",
+  "date": "1916-07-15",
+  "who": "SAF",
+  "title": "Delville Wood",
+  "text": "Ordered to take and hold a shattered wood on the Somme, the South African Brigade endures days of shelling and counterattack. Of more than three thousand who went in, only a few hundred walk out unhurt.",
+  "article": "Battle of Delville Wood",
+  "source": "Bill Nasson, Springboks on the Somme",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ask that the brigade be withdrawn",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "manpower": -800,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Hold the wood at all costs",
+    "real": true,
+    "fx": {
+     "manpower": -2500,
+     "prestige": 7,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:SAF:GER"
+  ]
+ },
+ {
+  "id": "hej_qibla",
+  "date": "1916-08-15",
+  "who": "HEJ",
+  "title": "A Newspaper in Mecca",
+  "text": "Two months after the revolt, a paper called al-Qibla begins to appear in Mecca. It argues that the Unionists have betrayed Islam and that the Sharif's rising defends it.",
+  "article": "Mecca",
+  "source": "William Ochsenwald, Religion, Society and the State in Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the argument to the preachers",
+    "real": false,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Publish the case for the revolt",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.03,
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_segale",
+  "date": "1916-10-27",
+  "who": "ETH",
+  "title": "The Battle of Segale",
+  "text": "Negus Mikael marches from Wollo to restore his deposed son Iyasu. North of Addis Ababa the army of the new government meets him at Segale. Thousands fall, and Mikael is taken prisoner.",
+  "article": "Battle of Segale",
+  "source": "Bahru Zewde, A History of Modern Ethiopia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Meet him with the Shewan army",
+    "real": true,
+    "fx": {
+     "manpower": -8000,
+     "stability": 0.06,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Negotiate Iyasu's return",
+    "real": false,
+    "fx": {
+     "stability": -0.08
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_lucknow_pact",
+  "date": "1916-12-30",
+  "who": "IND",
+  "title": "Congress and League Agree",
+  "text": "Meeting in Lucknow, the Indian National Congress and the Muslim League adopt a joint scheme of reforms, with separate electorates for Muslims. The government now faces the two together.",
+  "article": "Muhammad Ali Jinnah",
+  "source": "Sekhar Bandyopadhyay, From Plassey to Partition",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Recognise the joint demand",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Work to keep the two apart",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "GBR": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_zewditu",
+  "date": "1917-02-11",
+  "who": "ETH",
+  "title": "An Empress and a Regent",
+  "text": "Zewditu, daughter of Menelik, is crowned in Addis Ababa. A young cousin, Ras Tafari, is named heir and regent. Power is to be shared between them and the old war minister, an arrangement full of friction.",
+  "article": "Zewditu",
+  "source": "Harold G. Marcus, Haile Sellassie I: The Formative Years",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let her rule without a regent",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Crown her with Tafari as regent",
+    "real": true,
+    "fx": {
+     "stability": 0.06,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_mendi",
+  "date": "1917-02-21",
+  "who": "SAF",
+  "title": "The Loss of the Mendi",
+  "text": "In fog off the Isle of Wight a large liner runs down the troopship Mendi, carrying men of the South African Native Labour Contingent to France. More than six hundred of those aboard die in the cold water.",
+  "article": "SS Mendi",
+  "source": "Norman Clothier, Black Valour",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour the dead and aid their families",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "stability": 0.03,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Note the loss and move on",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_indenture",
+  "date": "1917-03-12",
+  "who": "IND",
+  "title": "No More Coolie Ships",
+  "text": "Protest against the indenture system, which shipped labourers to sugar colonies on bonds of several years, has grown loud. Under wartime rules the government stops the recruitment. Planters in Fiji and the Caribbean complain.",
+  "article": "Indentured servitude",
+  "source": "Hugh Tinker, A New System of Slavery",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the colonies supplied",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": 40
+    }
+   },
+   {
+    "label": "Stop indentured emigration",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 3,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "snu_acroma",
+  "date": "1917-04-14",
+  "who": "SNU",
+  "title": "Terms at Acroma",
+  "text": "Famine has followed war and the closing of the Egyptian frontier. Idris, who now leads the Order, reaches a truce with Italy and Britain that reopens the markets and leaves each side holding what it holds.",
+  "article": "Idris of Libya",
+  "source": "E. E. Evans-Pritchard, The Sanusi of Cyrenaica",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fight on beside the Ottomans",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "manpower": -4000,
+     "opinion": {
+      "OTT": 15,
+      "ITA": -10
+     }
+    }
+   },
+   {
+    "label": "Accept a truce and feed the people",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "stability": 0.05,
+     "opinion": {
+      "ITA": 30,
+      "GBR": 25,
+      "OTT": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_champaran",
+  "date": "1917-04-18",
+  "who": "IND",
+  "title": "Gandhi before the Magistrate",
+  "text": "Peasants in Champaran are forced to grow indigo for European planters. Ordered to leave the district, Gandhi refuses and tells the court he will accept the penalty. The case is dropped and an inquiry follows.",
+  "article": "Champaran Satyagraha",
+  "source": "Judith M. Brown, Gandhi's Rise to Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Jail Gandhi and back the planters",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "money": 20
+    }
+   },
+   {
+    "label": "Drop the case and hold an inquiry",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "hyd_osmania",
+  "date": "1917-04-26",
+  "who": "HYD",
+  "title": "A University in Urdu",
+  "text": "The Nizam orders the founding of Osmania University, where teaching is to be in Urdu. A bureau is set to translating textbooks. Most of his subjects, though, speak Telugu, Marathi or Kannada.",
+  "article": "Mir Osman Ali Khan",
+  "source": "Kavita Saraswathi Datla, The Language of Secular Islam",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Found an Urdu university",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "prestige": 5,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Teach in English like British India",
+    "real": false,
+    "fx": {
+     "money": -50,
+     "prestige": 1,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_labour_corps",
+  "date": "1917-05-15",
+  "who": "EGY",
+  "title": "Taken for the Labour Corps",
+  "text": "Volunteers no longer suffice for the Egyptian Labour Corps, and village headmen are told to fill quotas. Peasants are seized, and some are flogged. They dig, lay rail and unload ships in Palestine and France.",
+  "article": "Egyptian Labour Corps",
+  "source": "Kyle J. Anderson, The Egyptian Labor Corps",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise wages and take only volunteers",
+    "real": false,
+    "fx": {
+     "money": -90,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Let the headmen press the men",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "opinion": {
+      "GBR": 12
+     },
+     "money": 40
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_railway",
+  "date": "1917-06-07",
+  "who": "ETH",
+  "title": "The Train Reaches Addis Ababa",
+  "text": "After twenty years of money troubles and diplomatic quarrels, the French built line from Djibouti arrives at the capital. A journey of weeks by mule now takes a few days, and coffee and hides can reach the sea.",
+  "article": "Ethio-Djibouti Railways",
+  "source": "Richard Pankhurst, Economic History of Ethiopia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep customs and controls tight",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "stability": 0.01,
+     "opinion": {
+      "FRA": -6
+     }
+    }
+   },
+   {
+    "label": "Welcome the line and its trade",
+    "real": true,
+    "fx": {
+     "money": 100,
+     "opinion": {
+      "FRA": 10
+     },
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_bread_profiteers",
+  "date": "1917-07-15",
+  "who": "OTT",
+  "title": "Bread and the War Rich",
+  "text": "In Istanbul the price of food has risen many times over. Families queue for coarse bread while traders with access to railway wagons and permits make fortunes. People have a name for them: the war rich.",
+  "article": "Economic history of the Ottoman Empire",
+  "source": "Yiğit Akın, When the War Came Home",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave supply to the favoured merchants",
+    "real": true,
+    "fx": {
+     "money": 50,
+     "stability": -0.06
+    }
+   },
+   {
+    "label": "Ration fairly and prosecute hoarders",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": 0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_montagu",
+  "date": "1917-08-20",
+  "who": "IND",
+  "title": "A Promise of Responsible Government",
+  "text": "The Secretary of State, Edwin Montagu, tells the Commons that British policy aims at the gradual development of self governing institutions in India. No timetable is given, and Parliament will judge each step.",
+  "article": "Edwin Montagu",
+  "source": "Sumit Sarkar, Modern India 1885-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Promise nothing until the war ends",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Announce the goal",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -3
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_fuad",
+  "date": "1917-10-09",
+  "who": "EGY",
+  "title": "Fuad Takes the Throne",
+  "text": "Sultan Hussein dies and his son declines the succession. The British choose Ahmed Fuad, a younger brother who grew up in Italy and speaks Arabic poorly. He accepts at once.",
+  "article": "Fuad I of Egypt",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press for the son to reign",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Crown Fuad",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_family_law",
+  "date": "1917-10-25",
+  "who": "OTT",
+  "title": "A Law on Marriage",
+  "text": "A new family code brings the marriages of Muslims, Christians and Jews under state law. It sets minimum ages and lets a wife stipulate in her contract that her husband may not take another. Clerics of several faiths object.",
+  "article": "Family law in the Ottoman Empire",
+  "source": "Judith E. Tucker, Women, Family, and Gender in Islamic Law",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave marriage to the religious courts",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Issue the code",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_bose_institute",
+  "date": "1917-11-30",
+  "who": "IND",
+  "title": "A Temple of Science",
+  "text": "Jagadish Chandra Bose, known for work on radio waves and the responses of plants, opens a research institute in Calcutta. He wants Indian scientists to have laboratories of their own.",
+  "article": "Bose Institute",
+  "source": "Subrata Dasgupta, Jagadis Chandra Bose and the Indian Response to Western Science",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave it to private donors",
+    "real": false,
+    "fx": {
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Support the institute with a grant",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "prestige": 4
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_philby",
+  "date": "1917-11-30",
+  "who": "NEJ",
+  "title": "Envoys in Riyadh",
+  "text": "A British mission led by Harry St John Philby reaches Riyadh. It offers money and rifles for action against the Rashidis, while London's other ally, the Sharif, watches with suspicion.",
+  "article": "St John Philby",
+  "source": "Madawi Al-Rasheed, A History of Saudi Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take the subsidy and promise action",
+    "real": true,
+    "fx": {
+     "money": 150,
+     "opinion": {
+      "GBR": 15,
+      "HAI": -15
+     }
+    }
+   },
+   {
+    "label": "Send the mission away",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_jerusalem_lost",
+  "date": "1917-12-09",
+  "who": "OTT",
+  "title": "Jerusalem Is Given Up",
+  "text": "Ottoman troops leave Jerusalem rather than fight among the holy places. The mayor walks out with a white sheet to find someone to surrender to. Two days later General Allenby enters the city on foot.",
+  "article": "Battle of Jerusalem",
+  "source": "Eugene Rogan, The Fall of the Ottomans",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fight street by street",
+    "real": false,
+    "fx": {
+     "manpower": -12000,
+     "prestige": -8,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Withdraw and spare the holy places",
+    "real": true,
+    "fx": {
+     "prestige": -6,
+     "stability": -0.03,
+     "manpower": 5000
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GBR"
+  ]
+ },
+ {
+  "id": "per_mar_shimun",
+  "date": "1918-03-03",
+  "who": "PER",
+  "title": "Ambush at Kuhnashahr",
+  "text": "Mar Shimun, patriarch of the Church of the East, comes with an escort to talk with the Kurdish chief Simko Shikak. He and many of his men are shot as they leave. Fighting and massacre spread around Urmia.",
+  "article": "Shimun XIX Benyamin",
+  "source": "David Gaunt, Massacres, Resistance, Protectors",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the tribes to settle it",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Send what force there is against Simko",
+    "real": true,
+    "fx": {
+     "manpower": -3000,
+     "money": -50,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_ministers",
+  "date": "1918-03-12",
+  "who": "ETH",
+  "title": "The Soldiers Want New Ministers",
+  "text": "Troops and townspeople gather to demand the removal of the old ministers inherited from Menelik's day, accusing them of graft. The empress gives way. Tafari gains room to appoint his own men.",
+  "article": "Haile Selassie",
+  "source": "Harold G. Marcus, Haile Sellassie I: The Formative Years",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Dismiss the ministers",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 1,
+     "money": 30
+    }
+   },
+   {
+    "label": "Stand by Menelik's old servants",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_ahmedabad",
+  "date": "1918-03-15",
+  "who": "IND",
+  "title": "The Mill Owner's Own Sister",
+  "text": "Ahmedabad weavers strike for higher pay as prices soar. Anasuya Sarabhai leads them against mill owners headed by her brother. Gandhi fasts to hold the strikers to their pledge, and arbitration follows.",
+  "article": "Anasuya Sarabhai",
+  "source": "Judith M. Brown, Gandhi's Rise to Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the dispute to arbitration",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -10
+    }
+   },
+   {
+    "label": "Let the owners lock them out",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": "lbr_monrovia_shelled",
+  "date": "1918-04-10",
+  "who": "LBR",
+  "title": "A Submarine off Monrovia",
+  "text": "A German submarine surfaces off the capital and demands that the French wireless station be shut down. When the government refuses, it shells the town. Several people are killed.",
+  "article": "Monrovia",
+  "source": "D. Elwood Dunn, Amos J. Beyan and Carl Patrick Burrowes, Historical Dictionary of Liberia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Shut down the station",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "FRA": -20,
+      "USA": -15,
+      "GER": 8
+     }
+    }
+   },
+   {
+    "label": "Refuse the demand",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "money": -30,
+     "opinion": {
+      "FRA": 12,
+      "USA": 8,
+      "GER": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:LBR:GER"
+  ]
+ },
+ {
+  "id": "ind_war_conference",
+  "date": "1918-04-27",
+  "who": "IND",
+  "title": "More Men and More Money",
+  "text": "With the German offensive under way, the Viceroy calls princes and political leaders to Delhi to pledge further recruits and loans. Gandhi agrees and tours Gujarat as a recruiter, with little success.",
+  "article": "Indian Army during World War I",
+  "source": "Santanu Das, India, Empire, and First World War Culture",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise a great new levy",
+    "real": true,
+    "fx": {
+     "manpower": 60000,
+     "money": 100,
+     "stability": -0.04,
+     "opinion": {
+      "GBR": 12
+     }
+    }
+   },
+   {
+    "label": "Say the country has given enough",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "ott_mehmed_vi",
+  "date": "1918-07-04",
+  "who": "OTT",
+  "title": "A New Sultan in a Bad Year",
+  "text": "Mehmed V dies with the war going badly. His half brother takes the throne as Mehmed VI. He distrusts the Union and Progress leaders and waits for a chance to be rid of them.",
+  "article": "Mehmed VI",
+  "source": "Ryan Gingeras, Fall of the Sultanate",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Gird the new Sultan with the sword",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Curb the palace and let the party rule",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_influenza",
+  "date": "1918-10-01",
+  "who": "SAF",
+  "title": "Black October",
+  "text": "Influenza spreads from the ports along the railways. In a few weeks some three hundred thousand people die. In Cape Town carts collect the bodies, and Kimberley's crowded mine compounds are devastated.",
+  "article": "Spanish flu",
+  "source": "Howard Phillips, Black October",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave relief to volunteers",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "manpower": -50000
+    }
+   },
+   {
+    "label": "Build a public health service",
+    "real": true,
+    "fx": {
+     "money": -100,
+     "stability": 0.03,
+     "manpower": -30000
+    }
+   }
+  ]
+ },
+ {
+  "id": "npl_college",
+  "date": "1918-10-05",
+  "who": "NPL",
+  "title": "Nepal's First College",
+  "text": "The prime minister, Chandra Shumsher, who holds real power while the king reigns in name, opens a college in Kathmandu named for the two of them. Until now students had to go to India.",
+  "article": "Tri-Chandra Multiple Campus",
+  "source": "John Whelpton, A History of Nepal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Open the college",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "prestige": 3,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Keep students from new ideas",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_influenza",
+  "date": "1918-11-01",
+  "who": "ETH",
+  "title": "The Sickness of Hedar",
+  "text": "Influenza reaches the highlands. Thousands die in Addis Ababa, where shops close and bodies wait for burial. The regent himself falls ill and recovers. People name the outbreak after the month.",
+  "article": "Spanish flu",
+  "source": "Richard Pankhurst, An Introduction to the Medical History of Ethiopia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Organise burials and relief",
+    "real": true,
+    "fx": {
+     "money": -50,
+     "stability": 0.02,
+     "manpower": -12000
+    }
+   },
+   {
+    "label": "Leave it to prayer and families",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "manpower": -20000
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_cup_flight",
+  "date": "1918-11-02",
+  "who": "OTT",
+  "title": "A Gunboat in the Night",
+  "text": "With the war lost, Talat, Enver, Cemal and other Unionist leaders slip out of Istanbul aboard a German vessel bound across the Black Sea. They leave behind a ruined country.",
+  "article": "Talaat Pasha",
+  "source": "Ryan Gingeras, Fall of the Sultanate",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Arrest them at the quay",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 4,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   },
+   {
+    "label": "Look away while they leave",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "GER": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_wafd",
+  "date": "1918-11-13",
+  "who": "EGY",
+  "title": "Three Men Call on the Resident",
+  "text": "Two days after the armistice, Saad Zaghloul and two colleagues ask the British High Commissioner to end the protectorate and let them put Egypt's case in Europe. Their delegation, the Wafd, gathers signatures across the country.",
+  "article": "Wafd Party",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Organise the delegation",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 3,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Wait for British goodwill",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "yem_sanaa",
+  "date": "1918-11-17",
+  "who": "YEM",
+  "title": "The Imam Enters Sanaa",
+  "text": "Ottoman officials prepare to leave under the armistice, and the notables of Sanaa invite Imam Yahya to take over. He enters the city as ruler of an independent state, and keeps some Turkish officers on to train his army.",
+  "article": "Kingdom of Yemen",
+  "source": "Paul Dresch, A History of Modern Yemen",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold to the northern highlands",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   },
+   {
+    "label": "Enter and claim all of Yemen",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.05,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_feisal_weizmann",
+  "date": "1919-01-03",
+  "who": "HEJ",
+  "title": "Feisal and Weizmann Sign",
+  "text": "In London the Sharif's son Feisal signs an agreement with the Zionist leader Chaim Weizmann that accepts Jewish immigration to Palestine. He adds in writing that it is void unless the Arabs get their promised independence.",
+  "article": "Faisal–Weizmann agreement",
+  "source": "Joshua Teitelbaum, The Rise and Fall of the Hashimite Kingdom of Arabia",
+  "disputed": "The meaning and standing of the agreement are still argued over, given Feisal's written condition.",
+  "choices": [
+   {
+    "label": "Sign with a condition attached",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "opinion": {
+      "GBR": 10
+     },
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Decline any understanding",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_medina",
+  "date": "1919-01-10",
+  "who": "HEJ",
+  "title": "Medina at Last",
+  "text": "Fakhri Pasha has held Medina for the Ottomans long after supplies and hope ran out, even refusing orders after the armistice. His own officers finally hand him over, and Hashemite forces enter the holy city.",
+  "article": "Siege of Medina",
+  "source": "Joshua Teitelbaum, The Rise and Fall of the Hashimite Kingdom of Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make the holdouts pay for the siege",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": -0.02,
+     "money": 20
+    }
+   },
+   {
+    "label": "Take the surrender and send the garrison home",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "stability": 0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_influenza",
+  "date": "1919-01-15",
+  "who": "NEJ",
+  "title": "Fever in Riyadh",
+  "text": "The influenza pandemic reaches the heart of Arabia. Among the dead are Turki, the eldest son and expected heir of Abdulaziz, and one of the ruler's favourite wives.",
+  "article": "Turki I bin Abdulaziz Al Saud",
+  "source": "Madawi Al-Rasheed, A History of Saudi Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Suspend raiding until the sickness passes",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2,
+     "manpower": 2000
+    }
+   },
+   {
+    "label": "Mourn and carry on the campaigns",
+    "real": true,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "afg_assassination",
+  "date": "1919-02-20",
+  "who": "AFG",
+  "title": "A Shot in the Night Camp",
+  "text": "Habibullah is killed in his tent on a hunting trip in Laghman. His brother claims the throne in Jalalabad, but his third son Amanullah holds Kabul, the treasury and the loyalty of the army.",
+  "article": "Amanullah Khan",
+  "source": "Thomas Barfield, Afghanistan: A Cultural and Political History",
+  "disputed": "Who arranged the killing has never been established.",
+  "choices": [
+   {
+    "label": "Accept the uncle at Jalalabad",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Rally to Amanullah in Kabul",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "manpower": 5000
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_revolution",
+  "date": "1919-03-09",
+  "who": "EGY",
+  "title": "The Country Rises",
+  "text": "Zaghloul and his companions are arrested and shipped to Malta. Students march, lawyers and tram workers strike, villagers tear up railway lines. British troops fire on crowds, and hundreds of Egyptians are killed, along with some Britons.",
+  "article": "1919 Egyptian revolution",
+  "source": "Ziad Fahmy, Ordinary Egyptians",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Strike until the exiles are freed",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "prestige": 6,
+     "money": -80,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   },
+   {
+    "label": "Order the strikers home",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -6,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_women_march",
+  "date": "1919-03-16",
+  "who": "EGY",
+  "title": "Veiled Women in the Street",
+  "text": "Several hundred women, many from wealthy families, march through Cairo with banners against the occupation. Soldiers surround them and hold them standing in the sun. Poorer women have already joined the protests, and some have died.",
+  "article": "Huda Sha'arawi",
+  "source": "Beth Baron, Egypt as a Woman",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Welcome the women to the cause",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Tell them to stay at home",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_rowlatt",
+  "date": "1919-03-18",
+  "who": "IND",
+  "title": "No Appeal, No Lawyer",
+  "text": "Against the votes of every Indian member of the legislative council, the government carries the Rowlatt Act, extending wartime powers of detention and trial without jury into peace. Gandhi calls for a day of suspended business.",
+  "article": "Rowlatt Act",
+  "source": "Sekhar Bandyopadhyay, From Plassey to Partition",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the wartime powers lapse",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "opinion": {
+      "GBR": -4
+     }
+    }
+   },
+   {
+    "label": "Force the bill through",
+    "real": true,
+    "fx": {
+     "stability": -0.1,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_amritsar",
+  "date": "1919-04-13",
+  "who": "IND",
+  "title": "Jallianwala Bagh",
+  "text": "General Dyer marches troops into a walled garden in Amritsar where a peaceful crowd has gathered, and orders fire without warning. Several hundred people, among them children, are killed and over a thousand wounded.",
+  "article": "Jallianwala Bagh massacre",
+  "source": "Kim A. Wagner, Amritsar 1919",
+  "disputed": "The official count was 379 dead, while an Indian National Congress inquiry put the figure near a thousand.",
+  "choices": [
+   {
+    "label": "Arrest Dyer and put him on trial",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Impose martial law and defend the general",
+    "real": true,
+    "fx": {
+     "stability": -0.12,
+     "prestige": -10,
+     "opinion": {
+      "USA": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "afg_war",
+  "date": "1919-05-03",
+  "who": "AFG",
+  "title": "War for Independence",
+  "text": "Amanullah declares Afghanistan fully independent and sends troops to the frontier. The fighting goes poorly for them and British aircraft bomb Kabul and Jalalabad, but Britain is weary and soon ready to talk.",
+  "article": "Third Anglo-Afghan War",
+  "source": "Leon B. Poullada, Reform and Rebellion in Afghanistan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Strike across the frontier",
+    "real": true,
+    "fx": {
+     "manpower": -6000,
+     "money": -80,
+     "prestige": 8,
+     "stability": 0.04,
+     "opinion": {
+      "GBR": -25
+     }
+    }
+   },
+   {
+    "label": "Seek independence by letter alone",
+    "real": false,
+    "fx": {
+     "prestige": -5,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_sultanahmet",
+  "date": "1919-05-23",
+  "who": "OTT",
+  "title": "A Crowd in Sultanahmet Square",
+  "text": "Eight days after the Greek landing at Izmir, a vast crowd fills the square before the Blue Mosque. Among the speakers is the novelist Halide Edib. Allied aircraft fly low overhead while black banners hang from the minarets.",
+  "article": "Sultanahmet demonstrations",
+  "source": "Halide Edib Adıvar, The Turkish Ordeal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the city protest",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "opinion": {
+      "GBR": -6,
+      "GRE": -6
+     }
+    }
+   },
+   {
+    "label": "Ban the meeting",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_turaba",
+  "date": "1919-05-25",
+  "who": "HEJ",
+  "title": "Night Attack at Turaba",
+  "text": "Abdullah's regulars camp at the oasis of Turaba, on the disputed edge of Nejd. Ikhwan warriors fall on them before dawn. The army is destroyed, and Abdullah escapes with few companions.",
+  "article": "Abdullah I of Jordan",
+  "source": "Madawi Al-Rasheed, A History of Saudi Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the oasis and ask Britain to arbitrate",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   },
+   {
+    "label": "Send the army to hold Turaba",
+    "real": true,
+    "fx": {
+     "manpower": -4000,
+     "prestige": -6,
+     "stability": -0.05,
+     "money": -40
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_tagore",
+  "date": "1919-05-31",
+  "who": "IND",
+  "title": "A Poet Returns His Knighthood",
+  "text": "As news from the Punjab leaks past the censors, Rabindranath Tagore writes to the Viceroy asking to be relieved of his knighthood. He says he wishes to stand beside his countrymen. The letter is printed in the newspapers.",
+  "article": "Rabindranath Tagore",
+  "source": "Krishna Dutta and Andrew Robinson, Rabindranath Tagore: The Myriad-Minded Man",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ignore the letter",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Lift censorship and open an inquiry",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_aydin",
+  "date": "1919-06-28",
+  "who": "OTT",
+  "title": "Aydın Burns",
+  "text": "Aydın changes hands within days. Greek troops and Turkish irregulars fight over the town. By the end much of it lies in ruins and thousands have fled.",
+  "article": "Battle of Aydın",
+  "source": "Michael Llewellyn Smith, Ionian Vision",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order the bands to spare civilians",
+    "real": false,
+    "fx": {
+     "manpower": -3000,
+     "prestige": 2,
+     "opinion": {
+      "GBR": 5
+     }
+    }
+   },
+   {
+    "label": "Back the irregular bands",
+    "real": true,
+    "fx": {
+     "manpower": 8000,
+     "stability": 0.01,
+     "prestige": -3,
+     "opinion": {
+      "GRE": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_erzurum_congress",
+  "date": "1919-07-23",
+  "who": "OTT",
+  "title": "Delegates in Erzurum",
+  "text": "Delegates from the eastern provinces meet in a schoolhouse. Mustafa Kemal, lately dismissed and now without uniform, is chosen chairman. They declare that the territory held at the armistice is a whole that cannot be divided.",
+  "article": "Erzurum Congress",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order Kemal's arrest",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   },
+   {
+    "label": "Back the congress",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "manpower": 10000,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_anglo_agreement",
+  "date": "1919-08-09",
+  "who": "PER",
+  "title": "The Agreement with London",
+  "text": "The premier Vosuq al-Dowleh signs an accord giving British advisers control of the army and finances in return for a loan. It emerges that he and two ministers have also received British money. Protest is loud.",
+  "article": "Vosugh od-Dowleh",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and accept the loan",
+    "real": true,
+    "fx": {
+     "money": 180,
+     "stability": -0.08,
+     "prestige": -5,
+     "opinion": {
+      "GBR": 25
+     }
+    }
+   },
+   {
+    "label": "Refuse British tutelage",
+    "real": false,
+    "fx": {
+     "prestige": 4,
+     "stability": 0.03,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "yem_jacob_mission",
+  "date": "1919-08-20",
+  "who": "YEM",
+  "title": "The Mission Stopped at Bajil",
+  "text": "A British mission under Colonel Harold Jacob sets out from Hodeidah for Sanaa. Tribesmen at Bajil stop it and hold it for months, fearing what the foreigners may bargain away. It returns without seeing the Imam.",
+  "article": "Yahya Muhammad Hamid ed-Din",
+  "source": "Paul Dresch, A History of Modern Yemen",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Force a passage for the mission",
+    "real": false,
+    "fx": {
+     "manpower": -1500,
+     "money": -30,
+     "opinion": {
+      "GBR": 15
+     }
+    }
+   },
+   {
+    "label": "Leave the tribes to hold the envoys",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_sivas_congress",
+  "date": "1919-09-04",
+  "who": "OTT",
+  "title": "One Society for All Anatolia",
+  "text": "At Sivas the resistance groups join into a single society for the defence of rights. Some delegates urge asking for an American mandate. The majority prefers to seek help without giving up independence.",
+  "article": "Sivas Congress",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Unite and refuse any mandate",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 4,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Ask Washington to take a mandate",
+    "real": false,
+    "fx": {
+     "money": 100,
+     "prestige": -8,
+     "opinion": {
+      "USA": 15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_national_pact",
+  "date": "1920-01-28",
+  "who": "OTT",
+  "title": "The National Pact",
+  "text": "The last Ottoman parliament, where nationalists hold the upper hand, adopts a statement of minimum terms: independence, no capitulations, and the lands with a Muslim majority kept together. The Allies take it as defiance.",
+  "article": "Misak-ı Millî",
+  "source": "Erik-Jan Zürcher, Turkey: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Adopt the Pact",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 3,
+     "opinion": {
+      "GBR": -12,
+      "FRA": -6
+     }
+    }
+   },
+   {
+    "label": "Shelve it and trust the peace conference",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_miners_strike",
+  "date": "1920-02-17",
+  "who": "SAF",
+  "title": "Seventy Thousand Stop Work",
+  "text": "Black mineworkers on the Rand, held in closed compounds on wages that have hardly moved while prices climbed, refuse to go underground. Police and troops surround the compounds and force them back within days.",
+  "article": "Witwatersrand",
+  "source": "Philip Bonner, The 1920 black mineworkers' strike: a preliminary account",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Break the strike with troops",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "money": 50,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Raise the black miners' wages",
+    "real": false,
+    "fx": {
+     "money": -90,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_damascus_crown",
+  "date": "1920-03-08",
+  "who": "HEJ",
+  "title": "A King in Damascus",
+  "text": "A Syrian congress proclaims Feisal king of an independent Syria including Lebanon and Palestine. France and Britain refuse to recognise it. In July a French army marches in and drives him out.",
+  "article": "Arab Kingdom of Syria",
+  "source": "Elizabeth F. Thompson, How the West Stole Democracy from the Arabs",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Urge him to accept a French mandate",
+    "real": false,
+    "fx": {
+     "prestige": -6,
+     "opinion": {
+      "FRA": 15
+     }
+    }
+   },
+   {
+    "label": "Let Feisal accept the crown",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "stability": 0.02,
+     "opinion": {
+      "FRA": -30,
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_istanbul_occupied",
+  "date": "1920-03-16",
+  "who": "OTT",
+  "title": "Soldiers at the Parliament",
+  "text": "British, French and Italian authority over Istanbul turns into formal occupation. Troops seize public buildings, kill soldiers asleep in a barracks and arrest deputies, who are shipped to Malta. Many others slip away to Anatolia.",
+  "article": "Occupation of Constantinople",
+  "source": "Ryan Gingeras, Fall of the Sultanate",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the occupation and keep the throne",
+    "real": true,
+    "fx": {
+     "stability": -0.06,
+     "money": -40,
+     "opinion": {
+      "GBR": 12
+     }
+    }
+   },
+   {
+    "label": "Adjourn and move to Anatolia",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hai_emir_shot",
+  "date": "1920-04-01",
+  "who": "HAI",
+  "title": "An Emir Shot by His Cousin",
+  "text": "Emir Saud bin Abdulaziz of the Rashidis is shot dead by a kinsman while out from the town, and the killer is cut down in turn. A boy emir follows, and the family quarrels while Riyadh gathers strength.",
+  "article": "Saud bin Abdulaziz Al Rashid",
+  "source": "Madawi Al-Rasheed, Politics in an Arabian Oasis",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Proclaim the young heir at once",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Make peace in the family with gifts",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": -60
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_banque_misr",
+  "date": "1920-05-07",
+  "who": "EGY",
+  "title": "A Bank of Egypt's Own",
+  "text": "Talaat Harb opens Banque Misr with capital subscribed only by Egyptians and business done in Arabic. He means it to fund local industry in an economy run largely by foreigners.",
+  "article": "Banque Misr",
+  "source": "Eric Davis, Challenging Colonialism",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rely on the foreign banks",
+    "real": false,
+    "fx": {
+     "money": 20,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Buy shares and back the bank",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "prestige": 3,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "tun_destour",
+  "date": "1920-06-04",
+  "who": "TUN",
+  "title": "A Party for a Constitution",
+  "text": "Tunisian notables, lawyers and former students form the Destour, named for the constitution they demand. They ask for an elected assembly in which Tunisians have a real voice.",
+  "article": "Destour",
+  "source": "Kenneth J. Perkins, A History of Modern Tunisia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Receive the party's delegation",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.03,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   },
+   {
+    "label": "Leave politics to the Resident",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "FRA": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_gilan",
+  "date": "1920-06-05",
+  "who": "PER",
+  "title": "A Red Republic in the Forests",
+  "text": "After Soviet forces land at Anzali, the forest rebel Mirza Kuchak Khan joins local communists and proclaims a socialist republic in Gilan. The partners soon quarrel.",
+  "article": "Persian Socialist Soviet Republic",
+  "source": "Cosroe Chaqueri, The Soviet Socialist Republic of Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Seek terms with the rebels",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "RUS": 10,
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Protest to the League and hold the passes",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "prestige": 2,
+     "opinion": {
+      "RUS": -12,
+      "GBR": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "tun_martyre",
+  "date": "1920-07-31",
+  "who": "TUN",
+  "title": "The Sheikh Brought Back in Custody",
+  "text": "A book published in Paris, Tunisia the Martyr, sets out the grievances of Tunisians under the protectorate. Sheikh Abdelaziz Thâalbi, held responsible, is arrested in France and brought home to a military prison.",
+  "article": "Abdelaziz Thâalbi",
+  "source": "Kenneth J. Perkins, A History of Modern Tunisia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Intercede for the sheikh",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "stability": 0.02,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   },
+   {
+    "label": "Allow the arrest to stand",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "opinion": {
+      "FRA": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "afg_hijrat",
+  "date": "1920-08-12",
+  "who": "AFG",
+  "title": "The Gate Closed to Emigrants",
+  "text": "Tens of thousands of Indian Muslims leave home for Afghanistan, saying they cannot live under a power that has humbled the Caliph. The country cannot feed them and closes its border. Many die on the way back.",
+  "article": "Khilafat Movement",
+  "source": "Senzil K. Nawid, Religious Response to Social Change in Afghanistan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take in all who come",
+    "real": false,
+    "fx": {
+     "money": -120,
+     "stability": -0.04,
+     "manpower": 8000,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Close the frontier",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "leb_greater",
+  "date": "1920-09-01",
+  "who": "LEB",
+  "title": "Greater Lebanon Proclaimed",
+  "text": "On the steps of the Pine Residence in Beirut, General Gouraud proclaims a new state. It adds the coast, the Bekaa and the south to the old mountain. Many Maronites rejoice, while many Muslims had wanted union with Syria.",
+  "article": "Greater Lebanon",
+  "source": "Kamal Salibi, A House of Many Mansions",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep a smaller mountain state",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "money": -50,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   },
+   {
+    "label": "Accept the enlarged borders",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "prestige": 5,
+     "stability": -0.05,
+     "opinion": {
+      "FRA": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_noncooperation",
+  "date": "1920-09-09",
+  "who": "IND",
+  "title": "Non-cooperation",
+  "text": "In Calcutta the Congress accepts Gandhi's plan to withdraw support from British rule: give up titles, leave government schools and courts, boycott foreign cloth. Muslims angered over the fate of the Caliph join in.",
+  "article": "Non-cooperation movement (1919–1922)",
+  "source": "Judith M. Brown, Gandhi's Rise to Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Meet it with patience and few arrests",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "money": -50
+    }
+   },
+   {
+    "label": "Break it with mass arrests",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -4,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_khiabani",
+  "date": "1920-09-14",
+  "who": "PER",
+  "title": "The End of the Rising in Tabriz",
+  "text": "Mohammad Khiabani and his Democrats have run Tabriz since April, demanding constitutional rule and a fair share for Azerbaijan. Government Cossacks take the city, and Khiabani is killed.",
+  "article": "Mohammad Khiabani",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant the province its demands",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": -40,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Send the Cossacks into Tabriz",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 1,
+     "manpower": -1000
+    }
+   }
+  ]
+ },
+ {
+  "id": "kuw_jahra",
+  "date": "1920-10-10",
+  "who": "KUW",
+  "title": "The Red Fort at Jahra",
+  "text": "Ikhwan fighters under Faisal al-Duwaish attack the village of Jahra. The ruler Salim holds out in the fort until help comes and British aircraft and warships show themselves. The raiders withdraw.",
+  "article": "Battle of Jahra",
+  "source": "Jill Crystal, Oil and Politics in the Gulf",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Defend the fort and call on Britain",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "manpower": -500,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": 10,
+      "NEJ": -15
+     }
+    }
+   },
+   {
+    "label": "Pay the raiders and accept their terms",
+    "real": false,
+    "fx": {
+     "money": -80,
+     "prestige": -8,
+     "stability": -0.05,
+     "opinion": {
+      "NEJ": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "snu_rajma",
+  "date": "1920-10-25",
+  "who": "SNU",
+  "title": "The Title of Emir",
+  "text": "By the accord of al-Rajma, Italy recognises Idris as emir over the inland oases and pays him a stipend. In return he is meant to disband his armed camps, which he is slow to do.",
+  "article": "Idris of Libya",
+  "source": "E. E. Evans-Pritchard, The Sanusi of Cyrenaica",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take the title and the money",
+    "real": true,
+    "fx": {
+     "money": 120,
+     "prestige": 3,
+     "opinion": {
+      "ITA": 15
+     }
+    }
+   },
+   {
+    "label": "Refuse to be Italy's emir",
+    "real": false,
+    "fx": {
+     "money": -30,
+     "stability": 0.02,
+     "opinion": {
+      "ITA": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_aituc",
+  "date": "1920-10-31",
+  "who": "IND",
+  "title": "The Workers' Congress",
+  "text": "Delegates in Bombay found the All India Trade Union Congress, with Lala Lajpat Rai in the chair. A wave of strikes in mills, railways and docks has followed the rise in prices.",
+  "article": "All India Trade Union Congress",
+  "source": "Chitra Joshi, Lost Worlds: Indian Labour and Its Forgotten Histories",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Treat union leaders as agitators",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": 20
+    }
+   },
+   {
+    "label": "Tolerate the new federation",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "hej_abdullah_maan",
+  "date": "1920-11-21",
+  "who": "HEJ",
+  "title": "Abdullah Halts at Ma'an",
+  "text": "Abdullah arrives at Ma'an with a small force, saying he means to recover Syria for his brother. He moves on to Amman. The British offer him the rule of Transjordan if he leaves the French alone.",
+  "article": "Abdullah I of Jordan",
+  "source": "Mary C. Wilson, King Abdullah, Britain and the Making of Jordan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept Transjordan under British eyes",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "prestige": 2,
+     "opinion": {
+      "GBR": 12,
+      "FRA": 4
+     }
+    }
+   },
+   {
+    "label": "March on against the French",
+    "real": false,
+    "fx": {
+     "manpower": -3000,
+     "stability": -0.03,
+     "opinion": {
+      "FRA": -30,
+      "GBR": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_inonu",
+  "date": "1921-01-10",
+  "who": "OTT",
+  "title": "A Stand at İnönü",
+  "text": "A Greek reconnaissance in force is halted near the village of İnönü, while Ankara is also crushing the irregulars of Çerkes Ethem. The small success is made much of, and the new regular army gains standing.",
+  "article": "First Battle of İnönü",
+  "source": "Michael Llewellyn Smith, Ionian Vision",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Build a regular army and disband the bands",
+    "real": true,
+    "fx": {
+     "money": -70,
+     "manpower": 15000,
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Keep relying on irregular chiefs",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "manpower": 5000
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GRE"
+  ]
+ },
+ {
+  "id": "afg_girls_school",
+  "date": "1921-01-15",
+  "who": "AFG",
+  "title": "A School for Girls in Kabul",
+  "text": "With Queen Soraya's backing, the first primary school for girls opens in the capital. Amanullah has many plans for schooling and reform. Some mullahs and tribal chiefs watch them with deep suspicion.",
+  "article": "Soraya Tarzi",
+  "source": "Leon B. Poullada, Reform and Rebellion in Afghanistan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Wait until the clergy agree",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Open the school",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "stability": -0.02,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_imperial_bank",
+  "date": "1921-01-27",
+  "who": "IND",
+  "title": "Three Banks Become One",
+  "text": "The presidency banks of Bengal, Bombay and Madras are merged into the Imperial Bank of India, which is to open a hundred new branches and hold government funds.",
+  "article": "Imperial Bank of India",
+  "source": "Amiya Kumar Bagchi, The Evolution of the State Bank of India",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep them apart",
+    "real": false,
+    "fx": {
+     "money": -20
+    }
+   },
+   {
+    "label": "Merge the three banks",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_suphi",
+  "date": "1921-01-28",
+  "who": "OTT",
+  "title": "Drowned off Trabzon",
+  "text": "Mustafa Suphi, founder of the Turkish Communist Party, returns from Russian soil. He and his companions are hustled onto a boat at Trabzon and killed at sea that night. Who gave the order has never been settled.",
+  "article": "Mustafa Subhi",
+  "source": "Erik-Jan Zürcher, Turkey: A Modern History",
+  "disputed": "Historians disagree about how far the Ankara leadership was responsible for the killings.",
+  "choices": [
+   {
+    "label": "Bring the killers to trial",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2,
+     "opinion": {
+      "RUS": 6
+     }
+    }
+   },
+   {
+    "label": "Let the affair pass without inquiry",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3,
+     "opinion": {
+      "RUS": -6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "yem_hodeidah",
+  "date": "1921-01-31",
+  "who": "YEM",
+  "title": "Hodeidah Goes to the Idrisi",
+  "text": "The British, who bombarded and occupied the port of Hodeidah late in the war, withdraw and leave it to their ally, the Idrisi ruler of Asir. Imam Yahya is left without his chief harbour.",
+  "article": "Emirate of Asir",
+  "source": "Paul Dresch, A History of Modern Yemen",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack the port now",
+    "real": false,
+    "fx": {
+     "manpower": -5000,
+     "stability": -0.04,
+     "opinion": {
+      "GBR": -25
+     }
+    }
+   },
+   {
+    "label": "Protest and bide your time",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2,
+     "money": -30
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_nankana",
+  "date": "1921-02-20",
+  "who": "IND",
+  "title": "Murder at Nankana Sahib",
+  "text": "Sikh reformers arrive to take the birthplace shrine of Guru Nanak from a custodian they accuse of abuses. His hired men attack them inside the compound. Well over a hundred are killed, many of their bodies burnt.",
+  "article": "Nankana massacre",
+  "source": "Mohinder Singh, The Akali Movement",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Uphold the custodian's property rights",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Arrest the custodian and hand over the keys",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_coup",
+  "date": "1921-02-21",
+  "who": "PER",
+  "title": "The Cossacks March on Tehran",
+  "text": "A Cossack column under Reza Khan enters the capital almost without resistance, with help from British officers in the background. The journalist Seyyed Zia becomes premier and arrests many of the notables.",
+  "article": "1921 Persian coup d'état",
+  "source": "Cyrus Ghani, Iran and the Rise of Reza Shah",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the new cabinet",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "manpower": 5000
+    }
+   },
+   {
+    "label": "Call on the provinces to resist",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "manpower": -4000,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_soviet_treaty",
+  "date": "1921-02-26",
+  "who": "PER",
+  "title": "Moscow Tears Up the Old Debts",
+  "text": "A treaty with Soviet Russia cancels tsarist loans and concessions. It also lets Moscow send troops if a third power uses Persia as a base against it, a clause that will trouble later governments.",
+  "article": "Russo-Persian Treaty of Friendship",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold out for a treaty without the clause",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "RUS": -15
+     }
+    }
+   },
+   {
+    "label": "Sign the treaty",
+    "real": true,
+    "fx": {
+     "money": 120,
+     "prestige": 4,
+     "opinion": {
+      "RUS": 25,
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "afg_soviet_treaty",
+  "date": "1921-02-28",
+  "who": "AFG",
+  "title": "Friends in the North",
+  "text": "Kabul and Moscow sign a treaty of friendship that brings a yearly subsidy and a few aircraft. Amanullah uses it to show London that he has other doors to knock on.",
+  "article": "Afghanistan–Russia relations",
+  "source": "Ludwig W. Adamec, Afghanistan's Foreign Affairs to the Mid-Twentieth Century",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Deal only with London",
+    "real": false,
+    "fx": {
+     "money": 40,
+     "opinion": {
+      "GBR": 10,
+      "RUS": -12
+     }
+    }
+   },
+   {
+    "label": "Sign with Moscow",
+    "real": true,
+    "fx": {
+     "money": 100,
+     "prestige": 3,
+     "opinion": {
+      "RUS": 20,
+      "GBR": -12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "lbr_garvey",
+  "date": "1921-03-15",
+  "who": "LBR",
+  "title": "Envoys from Harlem",
+  "text": "Marcus Garvey's Universal Negro Improvement Association sends officials to Monrovia to discuss settling Black Americans in Liberia and raising money. The government is interested but wary of offending Britain and France.",
+  "article": "Universal Negro Improvement Association and African Communities League",
+  "source": "Ibrahim Sundiata, Brothers and Strangers",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the movement at arm's length",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": 6,
+      "FRA": 6
+     }
+    }
+   },
+   {
+    "label": "Offer land to the settlers",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -12,
+      "FRA": -12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_moscow_treaty",
+  "date": "1921-03-16",
+  "who": "OTT",
+  "title": "Gold and Rifles from Moscow",
+  "text": "Ankara and Soviet Russia sign a treaty of friendship. It settles the eastern frontier and brings the nationalists money, rifles and ammunition. Neither side cares much for the other's ideas.",
+  "article": "Treaty of Moscow (1921)",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign with the Bolsheviks",
+    "real": true,
+    "fx": {
+     "money": 150,
+     "manpower": 8000,
+     "opinion": {
+      "RUS": 30,
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Keep a distance and court the West",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "RUS": -20,
+      "FRA": 8
+     },
+     "money": -30
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_kocgiri",
+  "date": "1921-04-15",
+  "who": "OTT",
+  "title": "Koçgiri",
+  "text": "Kurdish Alevis of the Koçgiri district near Sivas rise after their demands for self rule are ignored. Ankara sends Nurettin Pasha and irregulars, who burn villages and kill civilians. Deputies in the assembly protest at the severity.",
+  "article": "Koçgiri rebellion",
+  "source": "David McDowall, A Modern History of the Kurds",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Negotiate over local rights",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -1,
+     "money": -30
+    }
+   },
+   {
+    "label": "Crush the rising by force",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "manpower": -2000,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_bulhoek",
+  "date": "1921-05-24",
+  "who": "SAF",
+  "title": "Bulhoek",
+  "text": "Followers of the prophet Enoch Mgijima, the Israelites, have gathered at Ntabelanga to await the end of days and refuse to leave. Police open fire with rifles and machine guns. Nearly two hundred are killed.",
+  "article": "Bulhoek massacre",
+  "source": "Robert Edgar, The Finger of God",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let them stay and keep talking",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": -20,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Send armed police to clear them",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -6
+    }
+   }
+  ]
+ },
+ {
+  "id": "mor_annual",
+  "date": "1921-07-22",
+  "who": "MOR",
+  "title": "Disaster at Annual",
+  "text": "A Spanish army pushed deep into the Rif without secure water or roads is attacked by fighters under Abd el-Krim. The retreat turns into slaughter. More than eight thousand soldiers are lost.",
+  "article": "Battle of Annual",
+  "source": "Sebastian Balfour, Deadly Embrace",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Condemn the rising in the Sultan's name",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "opinion": {
+      "SPA": 10,
+      "FRA": 6
+     }
+    }
+   },
+   {
+    "label": "Cheer the men of the Rif",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 3,
+     "opinion": {
+      "SPA": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_national_levies",
+  "date": "1921-08-07",
+  "who": "OTT",
+  "title": "Ten Orders to Every Household",
+  "text": "Granted sweeping powers as commander in chief, Mustafa Kemal orders each household to give underwear, socks and shoes, and merchants and farmers to hand over a share of their stocks, carts and animals.",
+  "article": "Turkish War of Independence",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue the levies",
+    "real": true,
+    "fx": {
+     "manpower": 25000,
+     "money": 90,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Fight on with what the army has",
+    "real": false,
+    "fx": {
+     "manpower": -15000,
+     "stability": 0.01,
+     "prestige": -4
+    }
+   }
+  ],
+  "need": [
+   "war:OTT:GRE"
+  ]
+ },
+ {
+  "id": "hej_lawrence_treaty",
+  "date": "1921-08-15",
+  "who": "HEJ",
+  "title": "The King Will Not Sign",
+  "text": "T. E. Lawrence comes to Jeddah with a treaty offering money and protection if Hussein accepts the peace settlement and its mandates. The old king argues for weeks and will not put his name to it.",
+  "article": "T. E. Lawrence",
+  "source": "Joshua Teitelbaum, The Rise and Fall of the Hashimite Kingdom of Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Refuse to sign away Arab claims",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "money": -70,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   },
+   {
+    "label": "Sign and keep the British subsidy",
+    "real": false,
+    "fx": {
+     "money": 150,
+     "prestige": -5,
+     "stability": -0.02,
+     "opinion": {
+      "GBR": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_moplah",
+  "date": "1921-08-20",
+  "who": "IND",
+  "title": "Revolt in Malabar",
+  "text": "A police search at Tirurangadi sets off a rising by Mappila Muslim tenants against officials and landlords. Some rebels kill and forcibly convert Hindus. The army crushes it. Dozens of prisoners suffocate in a closed railway wagon.",
+  "article": "Malabar rebellion",
+  "source": "Conrad Wood, The Moplah Rebellion and Its Genesis",
+  "disputed": "Historians argue over how far the rising was agrarian, anti colonial or communal.",
+  "choices": [
+   {
+    "label": "Send mediators with tenancy reform",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "money": -70,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Declare martial law and send troops",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "manpower": -2000,
+     "money": -40
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_sultan",
+  "date": "1921-08-22",
+  "who": "NEJ",
+  "title": "A New Title",
+  "text": "A gathering of notables and religious scholars in Riyadh agrees that Abdulaziz shall be styled Sultan of Nejd and its dependencies. The plain title of amir no longer matches what he rules.",
+  "article": "Third Saudi state",
+  "source": "Alexei Vassiliev, The History of Saudi Arabia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Remain an amir among amirs",
+    "real": false,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Take the title of Sultan",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_pesyan",
+  "date": "1921-10-03",
+  "who": "PER",
+  "title": "The Colonel of Khorasan",
+  "text": "Colonel Mohammad Taqi Pesyan, who had governed Khorasan with a name for honesty, breaks with the new men in Tehran. He is killed fighting Kurdish tribesmen near Quchan.",
+  "article": "Mohammad Taqi Pessian",
+  "source": "Stephanie Cronin, The Army and the Creation of the Pahlavi State in Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bring the province under the capital",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "manpower": -1000
+    }
+   },
+   {
+    "label": "Confirm the colonel as governor",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2,
+     "money": 30
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_ankara_agreement",
+  "date": "1921-10-20",
+  "who": "OTT",
+  "title": "France Makes Its Own Peace",
+  "text": "France signs an agreement with Ankara, ending the fighting in Cilicia and fixing a line with Syria. It is the first Western power to deal with the assembly.",
+  "article": "Treaty of Ankara (1921)",
+  "source": "Erik-Jan Zürcher, Turkey: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and free the southern troops",
+    "real": true,
+    "fx": {
+     "manpower": 20000,
+     "prestige": 5,
+     "opinion": {
+      "FRA": 35,
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Fight on for a better frontier",
+    "real": false,
+    "fx": {
+     "manpower": -15000,
+     "money": -60,
+     "opinion": {
+      "FRA": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_prince_visit",
+  "date": "1921-11-17",
+  "who": "IND",
+  "title": "Empty Streets for a Prince",
+  "text": "The Prince of Wales lands at Bombay to a strike and boycott. Riots break out between those who turn out to greet him and those who do not, and dozens die. Thousands of Congress volunteers are jailed that winter.",
+  "article": "Edward VIII",
+  "source": "Sumit Sarkar, Modern India 1885-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Carry on with the royal tour",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "money": -60,
+     "opinion": {
+      "GBR": 5
+     }
+    }
+   },
+   {
+    "label": "Put the visit off",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ksh_council",
+  "date": "1922-01-15",
+  "who": "KSH",
+  "title": "A Council beside the Maharaja",
+  "text": "The British, who had long trimmed Pratap Singh's authority, hand back powers but seat an executive council beside him. Meanwhile educated Kashmiris complain that the best posts go to outsiders.",
+  "article": "Pratap Singh of Jammu and Kashmir",
+  "source": "Mridu Rai, Hindu Rulers, Muslim Subjects",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rule around it through favourites",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": -30,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Work with the new council",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_chauri_chaura",
+  "date": "1922-02-04",
+  "who": "IND",
+  "title": "Chauri Chaura",
+  "text": "A crowd fired upon by police at Chauri Chaura sets the police station alight, and twenty two policemen die. Gandhi calls off the whole campaign of mass disobedience, to the dismay of many of his colleagues in prison.",
+  "article": "Chauri Chaura incident",
+  "source": "Shahid Amin, Event, Metaphor, Memory",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Answer with collective punishment",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Watch as Gandhi halts the campaign",
+    "real": true,
+    "fx": {
+     "stability": 0.06
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_independence",
+  "date": "1922-02-28",
+  "who": "EGY",
+  "title": "Independence with Four Strings",
+  "text": "Unable to find partners for a treaty, London declares Egypt independent on its own authority. It reserves the canal route, defence, foreign interests and the Sudan. Fuad soon styles himself king.",
+  "article": "Edmund Allenby, 1st Viscount Allenby",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Reject independence with conditions",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   },
+   {
+    "label": "Take what is offered",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.02,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_rand_revolt",
+  "date": "1922-03-10",
+  "who": "SAF",
+  "title": "Rebellion on the Rand",
+  "text": "A strike by white miners against plans to open more jobs to cheaper black workers turns into armed rising. Strikers attack black residents. Smuts uses artillery and aircraft, and more than two hundred people die.",
+  "article": "Rand Rebellion",
+  "source": "Jeremy Krikler, White Rising",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the rising",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "money": -40,
+     "manpower": -500
+    }
+   },
+   {
+    "label": "Give the strikers their colour bar",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "money": -90,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_gandhi_trial",
+  "date": "1922-03-18",
+  "who": "IND",
+  "title": "Six Years",
+  "text": "Charged with sedition for articles in his weekly, Gandhi pleads guilty in Ahmedabad and asks for the heaviest penalty the law allows. The judge, plainly uneasy, gives him six years.",
+  "article": "Mahatma Gandhi",
+  "source": "Judith M. Brown, Gandhi's Rise to Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Try and imprison him",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Leave him free",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 2,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "tun_bey_abdication",
+  "date": "1922-04-05",
+  "who": "TUN",
+  "title": "The Bey Threatens to Go",
+  "text": "Naceur Bey, sympathetic to the nationalists, lets it be known that he will abdicate unless reforms are granted. The Resident General surrounds the palace with troops. The Bey withdraws the threat.",
+  "article": "Muhammad V an-Nasir",
+  "source": "Kenneth J. Perkins, A History of Modern Tunisia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Yield to the show of force",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -4,
+     "opinion": {
+      "FRA": 10
+     }
+    }
+   },
+   {
+    "label": "Abdicate and stand by the demands",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": 6,
+     "opinion": {
+      "FRA": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_bondelswarts",
+  "date": "1922-05-29",
+  "who": "SAF",
+  "title": "Bombs on the Bondelswarts",
+  "text": "In mandated South West Africa the Bondelswarts people resist a heavy dog tax and police demands. The administrator sends troops and aircraft. About a hundred die, women and children among them, and Geneva asks questions.",
+  "article": "Bondelswarts Rebellion",
+  "source": "Susan Pedersen, The Guardians",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bomb them into submission",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -8,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Drop the tax and negotiate",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "money": -30,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "tib_telegraph",
+  "date": "1922-08-15",
+  "who": "TIB",
+  "title": "The Wire Reaches Lhasa",
+  "text": "With British help the Dalai Lama's government carries the telegraph line from Gyantse on to Lhasa. It is one of several new things, along with a small modern army, that trouble conservative monasteries.",
+  "article": "13th Dalai Lama",
+  "source": "Melvyn C. Goldstein, A History of Modern Tibet, 1913-1951",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "String the line to Lhasa",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "prestige": 3,
+     "opinion": {
+      "GBR": 10,
+      "CHI": -6
+     }
+    }
+   },
+   {
+    "label": "Keep foreign devices out",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_sultanate_abolished",
+  "date": "1922-11-01",
+  "who": "OTT",
+  "title": "The Sultanate Is Abolished",
+  "text": "Invited by the Allies to send delegations from both Istanbul and Ankara to the peace talks, the assembly answers by ending the Sultanate. Mehmed VI leaves aboard a British warship. A cousin is later named caliph only.",
+  "article": "Abolition of the Ottoman sultanate",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Separate the Sultanate from the Caliphate",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Keep a constitutional Sultan",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -5,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_tutankhamun",
+  "date": "1922-11-04",
+  "who": "EGY",
+  "title": "A Step in the Valley",
+  "text": "A step cut in the rock turns up beneath old workmen's huts in the Valley of the Kings. It leads Howard Carter and his Egyptian crew to the sealed tomb of Tutankhamun, filled with furniture and gold.",
+  "article": "Tutankhamun",
+  "source": "Nicholas Reeves, The Complete Tutankhamun",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Insist the finds stay in Egypt",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.03,
+     "opinion": {
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Let the excavators share the treasure",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "prestige": -5,
+     "opinion": {
+      "GBR": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_aden",
+  "date": "1922-11-15",
+  "who": "ETH",
+  "title": "The Regent Looks for a Port",
+  "text": "Ras Tafari crosses to Aden to meet the British governor and see the modern world at close hand. He raises the question of an outlet to the sea for his landlocked country and receives no promise.",
+  "article": "Haile Selassie",
+  "source": "Harold G. Marcus, Haile Sellassie I: The Formative Years",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Go abroad and press for a port",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "prestige": 3,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "Stay at home and watch rivals",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_millspaugh",
+  "date": "1922-11-18",
+  "who": "PER",
+  "title": "An American at the Treasury",
+  "text": "Arthur Millspaugh arrives to run the finances with wide powers over taxes and spending. Persia hopes that an American will be honest and tied to neither Britain nor Russia.",
+  "article": "Arthur Millspaugh",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the accounts in Persian hands",
+    "real": false,
+    "fx": {
+     "money": -30,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Give him full powers",
+    "real": true,
+    "fx": {
+     "money": 150,
+     "stability": 0.02,
+     "opinion": {
+      "USA": 15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_uqair",
+  "date": "1922-12-02",
+  "who": "NEJ",
+  "title": "Lines at Uqair",
+  "text": "On the Gulf shore the British High Commissioner, Sir Percy Cox, ends a long argument by drawing the borders of Nejd, Iraq and Kuwait himself, with neutral zones between. Nomads had known no such lines.",
+  "article": "Uqair Protocol of 1922",
+  "source": "John C. Wilkinson, Arabia's Frontiers",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Reject them and let the raids go on",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -25,
+      "KUW": -15
+     }
+    }
+   },
+   {
+    "label": "Accept the lines",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1,
+     "opinion": {
+      "GBR": 12
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_mohenjo_daro",
+  "date": "1922-12-15",
+  "who": "IND",
+  "title": "Mounds beside the Indus",
+  "text": "Digging below a Buddhist stupa at Mohenjo-daro, the archaeologist R. D. Banerji finds seals and remains far older than expected. With the finds from Harappa they point to a forgotten civilisation of planned cities.",
+  "article": "Mohenjo-daro",
+  "source": "Nayanjot Lahiri, Finding Forgotten Cities",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fund full excavations",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "prestige": 6
+    }
+   },
+   {
+    "label": "Spare the money for other needs",
+    "real": false,
+    "fx": {
+     "money": 10,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "snu_exile",
+  "date": "1922-12-21",
+  "who": "SNU",
+  "title": "Idris Leaves for Egypt",
+  "text": "Pressed to lead all of Libya and aware that Italy is preparing to attack, Idris goes to Egypt. Command in the Green Mountain passes to men such as Omar al-Mukhtar, an elderly teacher of the Quran.",
+  "article": "Omar al-Mukhtar",
+  "source": "E. E. Evans-Pritchard, The Sanusi of Cyrenaica",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Go into exile and leave fighters in the field",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "manpower": 2000,
+     "opinion": {
+      "ITA": -10
+     }
+    }
+   },
+   {
+    "label": "Stay and submit to Rome",
+    "real": false,
+    "fx": {
+     "money": 80,
+     "stability": -0.06,
+     "prestige": -6,
+     "opinion": {
+      "ITA": 25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_population_exchange",
+  "date": "1923-01-30",
+  "who": "OTT",
+  "title": "An Exchange of Peoples",
+  "text": "At Lausanne, Turkey and Greece agree that most Orthodox Christians of Anatolia and most Muslims of Greece must move for good. Religion decides who goes. Well over a million people lose their homes.",
+  "article": "Population exchange between Greece and Turkey",
+  "source": "Bruce Clark, Twice a Stranger",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Agree to a compulsory exchange",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -80,
+     "manpower": -40000,
+     "opinion": {
+      "GRE": 8
+     }
+    }
+   },
+   {
+    "label": "Allow those who wish to stay",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": 60,
+     "opinion": {
+      "GRE": -4,
+      "USA": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "mor_rif_republic",
+  "date": "1923-02-01",
+  "who": "MOR",
+  "title": "A Republic in the Rif",
+  "text": "Abd el-Krim is acknowledged as leader of a Republic of the Rif, with ministers, taxes and a regular force. It seeks recognition abroad. The Sultan in Rabat and both protecting powers regard it as rebellion.",
+  "article": "Republic of the Rif",
+  "source": "María Rosa de Madariaga, Abd-el-Krim el Jatabi",
+  "disputed": "Dates given for the founding of the republic range from 1921 to 1923.",
+  "choices": [
+   {
+    "label": "Denounce the new republic",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "SPA": 10,
+      "FRA": 8
+     }
+    }
+   },
+   {
+    "label": "Quietly open talks with the Rif",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 3,
+     "opinion": {
+      "SPA": -20,
+      "FRA": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_economic_congress",
+  "date": "1923-02-17",
+  "who": "OTT",
+  "title": "Farmers and Traders at Izmir",
+  "text": "More than a thousand delegates of farmers, merchants, craftsmen and workers meet in the burnt city. They ask for an end to the tithe, protection for local industry and banks of their own, while staying open to foreign capital.",
+  "article": "İzmir Economic Congress",
+  "source": "Erik-Jan Zürcher, Turkey: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put the economy under state control",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": -0.02,
+     "opinion": {
+      "RUS": 6
+     }
+    }
+   },
+   {
+    "label": "Back private enterprise with state help",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ind_salt_tax",
+  "date": "1923-03-28",
+  "who": "IND",
+  "title": "The Salt Tax Doubled",
+  "text": "The elected assembly refuses to double the duty on salt, which falls on the poorest household as on the richest. The Viceroy uses his power to certify the budget and imposes it anyway.",
+  "article": "Salt",
+  "source": "Sumit Sarkar, Modern India 1885-1947",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the vote and cut spending",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": 0.03
+    }
+   },
+   {
+    "label": "Certify the tax over the assembly",
+    "real": true,
+    "fx": {
+     "money": 100,
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "afg_constitution",
+  "date": "1923-04-09",
+  "who": "AFG",
+  "title": "A First Constitution",
+  "text": "A grand assembly approves a written constitution that sets out the powers of the king and his ministers, bans slavery and torture and promises equal treatment to subjects of all faiths.",
+  "article": "Amanullah Khan",
+  "source": "Leon B. Poullada, Reform and Rebellion in Afghanistan",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Govern by custom as before",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Proclaim the constitution",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_constitution",
+  "date": "1923-04-19",
+  "who": "EGY",
+  "title": "A Constitution by Royal Decree",
+  "text": "The new constitution sets up an elected parliament but leaves the king power to dismiss governments and dissolve the chamber. The Wafd dislikes how it was drafted, then sets out to win the election under it.",
+  "article": "Fuad I of Egypt",
+  "source": "M. W. Daly (ed.), The Cambridge History of Egypt, Volume 2",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue the constitution",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Keep ruling by decree",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "nej_oil_concession",
+  "date": "1923-05-06",
+  "who": "NEJ",
+  "title": "Paying to Look for Oil",
+  "text": "A New Zealander, Major Frank Holmes, obtains a concession to search for oil in al-Hasa for a London syndicate. Ibn Saud, short of money, is glad of the rent. The syndicate finds nothing and later stops paying.",
+  "article": "Frank Holmes (geologist)",
+  "source": "Daniel Yergin, The Prize",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep foreigners out of al-Hasa",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "money": -20
+    }
+   },
+   {
+    "label": "Grant the concession",
+    "real": true,
+    "fx": {
+     "money": 90
+    }
+   }
+  ]
+ },
+ {
+  "id": "egy_unveiling",
+  "date": "1923-05-15",
+  "who": "EGY",
+  "title": "At the Railway Station",
+  "text": "Returning from a women's suffrage congress in Rome, Huda Sha'arawi and Saiza Nabarawi step from the train in Cairo with their faces uncovered. The women waiting for them applaud, and some do the same.",
+  "article": "Huda Sha'arawi",
+  "source": "Margot Badran, Feminists, Islam, and Nation",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the new movement speak",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Rebuke the women",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "saf_urban_areas",
+  "date": "1923-06-14",
+  "who": "SAF",
+  "title": "Passes and Locations",
+  "text": "The Natives (Urban Areas) Act lets towns confine black residents to separate locations and remove those not needed as workers. It becomes a foundation for later segregation.",
+  "article": "Sophiatown",
+  "source": "T. R. H. Davenport, South Africa: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Allow black families to own town land",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "money": -20,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Pass the Act",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": 30,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_harington_cup",
+  "date": "1923-06-29",
+  "who": "OTT",
+  "title": "The General's Cup",
+  "text": "The commander of the occupying forces, General Harington, puts up a large trophy for a football match. Fenerbahçe meets a team of British Guards in Istanbul and wins 2 to 1. The city celebrates as the occupation nears its end.",
+  "article": "General Harington Cup",
+  "source": "Mehmet Yüce, İdmancı Ruhlar",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Refuse to play the occupiers",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "opinion": {
+      "GBR": -4
+     }
+    }
+   },
+   {
+    "label": "Send the best eleven to play",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_lausanne",
+  "date": "1923-07-24",
+  "who": "OTT",
+  "title": "Signed at Lausanne",
+  "text": "A new treaty replaces the one signed at Sèvres. Turkey keeps Anatolia and eastern Thrace and is rid of the capitulations. Mosul is left for later, and the Armenians and Kurds get no state.",
+  "article": "Treaty of Lausanne",
+  "source": "Erik-Jan Zürcher, Turkey: A Modern History",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and leave Mosul open",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "stability": 0.05,
+     "opinion": {
+      "GBR": 15,
+      "FRA": 8
+     }
+    }
+   },
+   {
+    "label": "Walk out and prepare to fight for Mosul",
+    "real": false,
+    "fx": {
+     "money": -120,
+     "stability": -0.05,
+     "opinion": {
+      "GBR": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "eth_league",
+  "date": "1923-09-28",
+  "who": "ETH",
+  "title": "A Seat at Geneva",
+  "text": "Ethiopia is admitted to the League of Nations after promising to work against slavery and the arms trade. Tafari hopes membership will guard the country against its colonial neighbours.",
+  "article": "League of Nations",
+  "source": "Bahru Zewde, A History of Modern Ethiopia",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join and accept the conditions",
+    "real": true,
+    "fx": {
+     "prestige": 10,
+     "stability": -0.01,
+     "opinion": {
+      "FRA": 8,
+      "ITA": 4
+     }
+    }
+   },
+   {
+    "label": "Stay aloof from Europe's club",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "ott_ankara_capital",
+  "date": "1923-10-13",
+  "who": "OTT",
+  "title": "A Capital on the Steppe",
+  "text": "The assembly declares Ankara the seat of government. It is a small town with mud streets, few lodgings and fever from the marshes, but it is far from the guns of foreign fleets. Embassies are reluctant to move.",
+  "article": "Ankara",
+  "source": "Andrew Mango, Atatürk",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Go back to Istanbul",
+    "real": false,
+    "fx": {
+     "money": 40,
+     "stability": -0.02,
+     "opinion": {
+      "GBR": 6
+     }
+    }
+   },
+   {
+    "label": "Make Ankara the capital",
+    "real": true,
+    "fx": {
+     "money": -100,
+     "prestige": 3,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "per_reza_pm",
+  "date": "1923-10-28",
+  "who": "PER",
+  "title": "The War Minister Takes All",
+  "text": "Reza Khan, commander of a rebuilt army, is made prime minister. Ahmad Shah appoints him and leaves for Europe, from which he will not return.",
+  "article": "Reza Shah",
+  "source": "Ervand Abrahamian, A History of Modern Iran",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back the Shah and the deputies against him",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Give Reza Khan the government",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "mor_tangier",
+  "date": "1923-12-18",
+  "who": "MOR",
+  "title": "Tangier under Many Flags",
+  "text": "France, Spain and Britain sign a statute placing Tangier under international administration, with a representative of the Sultan sitting over an assembly in which foreigners hold the weight.",
+  "article": "Tangier International Zone",
+  "source": "C. R. Pennell, Morocco since 1830",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Protest against the loss of control",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "opinion": {
+      "FRA": -8,
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Accept the international city",
+    "real": true,
+    "fx": {
+     "money": 40,
+     "prestige": -3,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "npl_treaty",
+  "date": "1923-12-21",
+  "who": "NPL",
+  "title": "Sovereignty in Writing",
+  "text": "After decades of supplying Gurkha soldiers and a great effort in the war, Nepal signs a treaty in which Britain formally acknowledges its independence, at home and abroad.",
+  "article": "Nepal–Britain Treaty of 1923",
+  "source": "John Whelpton, A History of Nepal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the treaty",
+    "real": true,
+    "fx": {
+     "prestige": 10,
+     "stability": 0.03,
+     "opinion": {
+      "GBR": 15
+     }
+    }
+   },
+   {
+    "label": "Press for lost lands first",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "tib_panchen_flees",
+  "date": "1923-12-26",
+  "who": "TIB",
+  "title": "The Panchen Lama Flees",
+  "text": "Lhasa presses the Panchen Lama's estates at Shigatse to pay a large share of the cost of the new army. Fearing for his safety, the second great figure of Tibetan Buddhism slips away by night toward China.",
+  "article": "Thubten Choekyi Nyima, 9th Panchen Lama",
+  "source": "Melvyn C. Goldstein, A History of Modern Tibet, 1913-1951",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Excuse his estates from the tax",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": 0.03,
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Insist on the army levy",
+    "real": true,
+    "fx": {
+     "money": 80,
+     "stability": -0.05,
+     "opinion": {
+      "CHI": -4
+     }
+    }
+   }
+  ]
+ }
+]

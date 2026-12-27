@@ -1,0 +1,5941 @@
+[
+ {
+  "id": "es_manco",
+  "date": "1914-04-06",
+  "who": "SPA",
+  "title": "The Four Provinces Join",
+  "text": "The provincial councils of Barcelona, Girona, Lleida and Tarragona pool their services in the Mancomunitat of Catalonia. Under Enric Prat de la Riba it builds roads, telephones, schools and libraries.",
+  "article": "Commonwealth of Catalonia",
+  "source": "Albert Balcells, Catalan Nationalism: Past and Present",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let Catalonia run its own services",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -20
+    }
+   },
+   {
+    "label": "Keep every power in Madrid",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_diagne",
+  "date": "1914-05-10",
+  "who": "FRA",
+  "title": "The Deputy from Dakar",
+  "text": "Senegal elects Blaise Diagne to the Chamber, the first Black African to sit there. He means to secure full citizenship for the people of the four old communes.",
+  "article": "Blaise Diagne",
+  "source": "G. Wesley Johnson, The Emergence of Black Politics in Senegal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Seat him and hear his claims",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Let officials challenge the election",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_incometax",
+  "date": "1914-07-15",
+  "who": "FRA",
+  "title": "A Tax on Incomes",
+  "text": "After years of resistance in the Senate, parliament at last accepts a tax on incomes. The well-off dislike declaring what they earn, but the army and the three year service law must be paid for.",
+  "article": "Joseph Caillaux",
+  "source": "Leonard V. Smith, Stéphane Audoin-Rouzeau and Annette Becker, France and the Great War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Introduce the income tax",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Keep the old taxes and borrow",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "stability": 0.01,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_jaures",
+  "date": "1914-07-31",
+  "who": "FRA",
+  "title": "A Shot in the Café",
+  "text": "Jean Jaurès, the great voice of French socialism and of peace, is shot dead as he dines near his newspaper office. His followers must decide what they owe him now that war is at the door.",
+  "article": "Jean Jaurès",
+  "source": "Harvey Goldberg, The Life of Jean Jaurès",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour him and keep public order",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Arrest the anti-war leaders as a precaution",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_neutral",
+  "date": "1914-08-02",
+  "who": "ITA",
+  "title": "Italy Stands Aside",
+  "text": "Bound by alliance to Germany and Austria, the government says their war is not a defensive one and declares neutrality. The country is divided and the army short of nearly everything.",
+  "article": "Triple Alliance (1882)",
+  "source": "Christopher Duggan, The Force of Destiny",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Declare neutrality and bargain",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "opinion": {
+      "AUH": -12,
+      "GER": -10,
+      "FRA": 15
+     }
+    }
+   },
+   {
+    "label": "Honour the old alliance in arms",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "manpower": 20000,
+     "opinion": {
+      "AUH": 20,
+      "GER": 20,
+      "FRA": -30,
+      "GBR": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_union",
+  "date": "1914-08-04",
+  "who": "FRA",
+  "title": "The Sacred Union",
+  "text": "The President's message calls for a sacred union against the invader. Socialists, Catholics and republicans who have fought each other for a generation vote the war credits together.",
+  "article": "Raymond Poincaré",
+  "source": "Jean-Jacques Becker, The Great War and the French People",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bury the old quarrels for the duration",
+    "real": true,
+    "fx": {
+     "stability": 0.07
+    }
+   },
+   {
+    "label": "Govern with the old majority alone",
+    "real": false,
+    "fx": {
+     "stability": -0.06
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_burgfrieden",
+  "date": "1914-08-04",
+  "who": "GER",
+  "title": "I Know No Parties",
+  "text": "The Kaiser declares that he now knows only Germans. The Social Democrats, long treated as enemies of the state, vote for the war credits and the unions put strikes aside.",
+  "article": "Burgfriedenspolitik",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the truce between the parties",
+    "real": true,
+    "fx": {
+     "stability": 0.07,
+     "money": 80
+    }
+   },
+   {
+    "label": "Arrest socialist leaders as a precaution",
+    "real": false,
+    "fx": {
+     "stability": -0.11,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "dk_mines",
+  "date": "1914-08-05",
+  "who": "DEN",
+  "title": "Mines in the Great Belt",
+  "text": "Germany lays mines near Danish waters and asks what Denmark will do. With the King's assent the government mines the Great Belt itself, which shuts the British fleet out of the Baltic.",
+  "article": "Great Belt",
+  "source": "Knud J. V. Jespersen, A History of Denmark",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Lay the mines and explain to London",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GER": 12,
+      "GBR": -6
+     }
+    }
+   },
+   {
+    "label": "Refuse and keep the straits open",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "opinion": {
+      "GER": -30,
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_liege",
+  "date": "1914-08-06",
+  "who": "BEL",
+  "title": "The Forts of Liège",
+  "text": "The German army expects to brush through Liège in a couple of days. The ring of forts holds for more than a week, until very heavy siege howitzers break them one by one.",
+  "article": "Battle of Liège",
+  "source": "Terence Zuber, Ten Days in August",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order the forts to hold to the last",
+    "real": true,
+    "fx": {
+     "prestige": 8,
+     "manpower": -15000,
+     "opinion": {
+      "GBR": 10,
+      "FRA": 10
+     }
+    }
+   },
+   {
+    "label": "Withdraw the garrison and save the men",
+    "real": false,
+    "fx": {
+     "manpower": 5000,
+     "prestige": -6
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "gb_volunteers",
+  "date": "1914-08-07",
+  "who": "GBR",
+  "title": "Your Country Needs Men",
+  "text": "Lord Kitchener asks for a first hundred thousand volunteers. Recruiting offices are soon overwhelmed, and clerks, miners and footballers queue in the street, many of them expecting to be home within a year.",
+  "article": "Lord Kitchener Wants You",
+  "source": "Adrian Gregory, The Last Great War: British Society and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise a new mass army of volunteers",
+    "real": true,
+    "fx": {
+     "manpower": 50000,
+     "money": -90
+    }
+   },
+   {
+    "label": "Keep to the small regular army and the navy",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "prestige": -5,
+     "opinion": {
+      "FRA": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_neutral",
+  "date": "1914-08-07",
+  "who": "SPA",
+  "title": "Spain Will Not Fight",
+  "text": "Eduardo Dato's government declares strict neutrality. The army is weak and busy in Morocco, and Spaniards soon quarrel bitterly over which side to cheer.",
+  "article": "Spain during World War I",
+  "source": "Francisco J. Romero Salvadó, Spain 1914-1918: Between War and Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stay neutral and sell to the belligerents",
+    "real": true,
+    "fx": {
+     "money": 70,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Lean openly toward the Entente",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "opinion": {
+      "FRA": 20,
+      "GBR": 15,
+      "GER": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_dora",
+  "date": "1914-08-08",
+  "who": "GBR",
+  "title": "The Defence of the Realm",
+  "text": "A short act gives the government wide powers to censor, requisition and try civilians under military rules. It will grow to cover pub hours, the feeding of bread to animals and what may be said about the war.",
+  "article": "Defence of the Realm Act 1914",
+  "source": "Arthur Marwick, The Deluge: British Society and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pass it without much debate",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Leave civil liberties as they stand",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_rawmaterials",
+  "date": "1914-08-13",
+  "who": "GER",
+  "title": "Rathenau's Office",
+  "text": "The industrialist Walther Rathenau persuades the War Ministry that a blockaded country must count and share out its metals, chemicals and fibres. A new department takes charge of them.",
+  "article": "Walther Rathenau",
+  "source": "Roger Chickering, Imperial Germany and the Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put raw materials under central control",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Trust the market to supply the army",
+    "real": false,
+    "fx": {
+     "money": -90
+    }
+   }
+  ]
+ },
+ {
+  "id": "sw_prisoners",
+  "date": "1914-08-21",
+  "who": "SWI",
+  "title": "The Card Index of the Missing",
+  "text": "The Red Cross in Geneva opens an agency to trace prisoners of war. Volunteers sort cards by the thousand so that families can learn whether a son is alive. Romain Rolland is among the helpers.",
+  "article": "International Committee of the Red Cross",
+  "source": "Caroline Moorehead, Dunant's Dream",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Support the agency and its volunteers",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "money": -20
+    }
+   },
+   {
+    "label": "Keep the country's money for its own defence",
+    "real": false,
+    "fx": {
+     "money": 15,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_dinant",
+  "date": "1914-08-23",
+  "who": "BEL",
+  "title": "The Killing at Dinant",
+  "text": "German troops, convinced that civilians are shooting at them, execute hundreds of the people of Dinant, women and young children among them, and burn much of the town.",
+  "article": "Dinant",
+  "source": "John Horne and Alan Kramer, German Atrocities, 1914: A History of Denial",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Gather testimony and publish the truth",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "opinion": {
+      "GBR": 10,
+      "USA": 10,
+      "GER": -20
+     }
+    }
+   },
+   {
+    "label": "Keep silent to spare the occupied towns",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": -0.03
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "be_louvain",
+  "date": "1914-08-25",
+  "who": "BEL",
+  "title": "The Library of Louvain",
+  "text": "For several days German soldiers burn Louvain and shoot townspeople. The university library with its medieval manuscripts is destroyed. Neutral countries are appalled.",
+  "article": "Sack of Louvain",
+  "source": "John Horne and Alan Kramer, German Atrocities, 1914: A History of Denial",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appeal to the neutral world",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "opinion": {
+      "USA": 15,
+      "NED": 5,
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Seek a local understanding with the invader",
+    "real": false,
+    "fx": {
+     "prestige": -6,
+     "stability": -0.04
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "fr_bordeaux",
+  "date": "1914-09-02",
+  "who": "FRA",
+  "title": "The Government Leaves",
+  "text": "With German columns a few days' march from Paris, ministers, gold and archives go south to Bordeaux. General Gallieni stays to defend the capital. Many Parisians remember 1870.",
+  "article": "Joseph Gallieni",
+  "source": "Jean-Jacques Becker, The Great War and the French People",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Move the government to Bordeaux",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": -20
+    }
+   },
+   {
+    "label": "Stay in Paris whatever comes",
+    "real": false,
+    "fx": {
+     "prestige": 5,
+     "stability": 0.02,
+     "manpower": -3000
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "fr_reims",
+  "date": "1914-09-19",
+  "who": "FRA",
+  "title": "Fire at Reims",
+  "text": "German shells set the scaffolding and roof of Reims cathedral alight. The church where French kings were crowned stands gutted, and pictures of it travel round the world.",
+  "article": "Reims Cathedral",
+  "source": "Alan Kramer, Dynamic of Destruction",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Show the world the burnt cathedral",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "USA": 8,
+      "ITA": 5,
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Play down the loss to steady morale",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "de_manifesto93",
+  "date": "1914-10-04",
+  "who": "GER",
+  "title": "The Ninety Three",
+  "text": "Scientists, artists and scholars sign an appeal to the civilised world denying German wrongdoing in Belgium. Abroad it does great harm to the reputation of German learning.",
+  "article": "Fritz Haber",
+  "source": "Roger Chickering, Imperial Germany and the Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Publish the appeal of the professors",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -4,
+     "opinion": {
+      "USA": -8
+     }
+    }
+   },
+   {
+    "label": "Offer a neutral inquiry into Belgium",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 3,
+     "opinion": {
+      "USA": 12
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:BEL"
+  ]
+ },
+ {
+  "id": "fr_curie",
+  "date": "1914-10-15",
+  "who": "FRA",
+  "title": "X-rays at the Front",
+  "text": "Marie Curie fits motor cars with X-ray equipment so that surgeons near the line can find bullets and shell splinters. She learns to drive one herself and trains women to work the machines.",
+  "article": "Marie Curie",
+  "source": "Susan Quinn, Marie Curie: A Life",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back the radiological cars",
+    "real": true,
+    "fx": {
+     "manpower": 12000,
+     "money": -20,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Leave surgery to the army's old methods",
+    "real": false,
+    "fx": {
+     "manpower": -6000
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "be_relief",
+  "date": "1914-10-22",
+  "who": "BEL",
+  "title": "Bread from Abroad",
+  "text": "Occupied Belgium imports most of its food and is caught between German requisitions and the British blockade. Herbert Hoover offers to run a neutral commission to feed it.",
+  "article": "Commission for Relief in Belgium",
+  "source": "George H. Nash, The Life of Herbert Hoover: The Humanitarian",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the American relief commission",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "opinion": {
+      "USA": 10
+     }
+    }
+   },
+   {
+    "label": "Insist that the occupier alone must feed us",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "manpower": -10000
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "it_popolo",
+  "date": "1914-11-15",
+  "who": "ITA",
+  "title": "A New Newspaper",
+  "text": "Benito Mussolini, until lately editor of the Socialist daily, brings out his own paper demanding that Italy fight. His old party expels him within days.",
+  "article": "Benito Mussolini",
+  "source": "R. J. B. Bosworth, Mussolini",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the interventionists have their say",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "FRA": 8
+     }
+    }
+   },
+   {
+    "label": "Investigate who is paying for the paper",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "FRA": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nl_trust",
+  "date": "1914-11-24",
+  "who": "NED",
+  "title": "The Oversea Trust",
+  "text": "Britain fears that goods landed at Rotterdam will go straight on to Germany. Dutch bankers and shippers form a private trust that guarantees that its imports stay in the country.",
+  "article": "Port of Rotterdam",
+  "source": "Maartje M. Abbenhuis, The Art of Staying Neutral",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the trust vouch for Dutch imports",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "opinion": {
+      "GBR": 10,
+      "GER": -5
+     }
+    }
+   },
+   {
+    "label": "Insist on the full rights of neutrals",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "prestige": 3,
+     "opinion": {
+      "GBR": -15
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "de_liebknecht",
+  "date": "1914-12-02",
+  "who": "GER",
+  "title": "One Vote Against",
+  "text": "When the Reichstag is asked for more war credits, Karl Liebknecht alone stays in his seat and then says no, breaking his party's discipline.",
+  "article": "Karl Liebknecht",
+  "source": "Helmut Trotnow, Karl Liebknecht: A Political Biography",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the troublesome deputy to the army",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "manpower": 100
+    }
+   },
+   {
+    "label": "Leave him free to speak",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_scarborough",
+  "date": "1914-12-16",
+  "who": "GBR",
+  "title": "Shells on Scarborough",
+  "text": "German cruisers appear out of the winter mist and bombard Scarborough, Whitby and Hartlepool. More than a hundred people die, many of them civilians, and the public asks where the Royal Navy was.",
+  "article": "Raid on Scarborough, Hartlepool and Whitby",
+  "source": "Robert K. Massie, Castles of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Use the raid to call for volunteers",
+    "real": true,
+    "fx": {
+     "manpower": 25000,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Pull the fleet in to guard the coast",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -5,
+     "money": -40
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "pt_naulila",
+  "date": "1914-12-18",
+  "who": "POR",
+  "title": "Clash at Naulila",
+  "text": "Though Portugal and Germany are not at war, German troops from South West Africa attack the post at Naulila in southern Angola. The Portuguese fall back and the region rises.",
+  "article": "Battle of Naulila",
+  "source": "Filipe Ribeiro de Meneses, Portugal 1914-1926",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send an expedition to hold Angola",
+    "real": true,
+    "fx": {
+     "money": -60,
+     "manpower": -3000,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Let it pass to avoid a wider war",
+    "real": false,
+    "fx": {
+     "prestige": -7,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_truce",
+  "date": "1914-12-25",
+  "who": "GBR",
+  "title": "Christmas in No Man's Land",
+  "text": "Along parts of the front British and German soldiers climb out of their trenches, bury their dead, swap tobacco and in places kick a ball about. Commanders are not pleased.",
+  "article": "Christmas truce",
+  "source": "Stanley Weintraub, Silent Night: The Story of the World War I Christmas Truce",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Forbid any repeat of it",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Let the men have their quiet day",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -3,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "be_mercier",
+  "date": "1914-12-25",
+  "who": "BEL",
+  "title": "The Cardinal's Letter",
+  "text": "Cardinal Mercier has a pastoral letter read from the pulpits telling Belgians that the occupier holds no lawful authority over their conscience. Police seize copies and question priests.",
+  "article": "Désiré-Joseph Mercier",
+  "source": "Larry Zuckerman, The Rape of Belgium",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stand behind the cardinal",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 2,
+     "opinion": {
+      "GER": -5
+     }
+    }
+   },
+   {
+    "label": "Urge the clergy to keep out of politics",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "GER": 5
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "gb_zeppelin",
+  "date": "1915-01-19",
+  "who": "GBR",
+  "title": "Airships over Norfolk",
+  "text": "Zeppelins drop bombs on Great Yarmouth and King's Lynn in the first airship raid on Britain. The damage is small, but for the first time people at home look up at night with fear.",
+  "article": "German strategic bombing during World War I",
+  "source": "Neil Hanson, First Blitz",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Black out the towns and build air defences",
+    "real": true,
+    "fx": {
+     "money": -50,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Treat it as a passing nuisance",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "money": 10
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "gb_chilembwe",
+  "date": "1915-01-23",
+  "who": "GBR",
+  "title": "Chilembwe Rises",
+  "text": "In Nyasaland the Baptist minister John Chilembwe, angry at plantation abuses and the deaths of African carriers in a white man's war, leads a short rising. It is crushed within days and he is shot.",
+  "article": "John Chilembwe",
+  "source": "George Shepperson and Thomas Price, Independent African",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put it down and punish his followers",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Inquire into the plantations and ease labour",
+    "real": false,
+    "fx": {
+     "money": -30,
+     "prestige": 3,
+     "stability": -0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_libre",
+  "date": "1915-02-01",
+  "who": "BEL",
+  "title": "The Free Belgian",
+  "text": "An underground newspaper appears, printed in cellars and passed from hand to hand. It gives a mock address in an automobile cellar and sees that the governor general finds copies on his desk.",
+  "article": "La Libre Belgique",
+  "source": "Sophie De Schaepdrijver, Gabrielle Petit: The Death and Life of a Female Spy in the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Support the clandestine press",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Warn readers against needless risk",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "de_warzone",
+  "date": "1915-02-04",
+  "who": "GER",
+  "title": "Waters Around Britain",
+  "text": "Berlin declares the seas around the British Isles a war zone where merchant ships may be sunk without warning. The aim is to answer the blockade with a blockade of its own.",
+  "article": "U-boat campaign",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Declare the war zone",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "money": 30,
+     "opinion": {
+      "USA": -18
+     }
+    }
+   },
+   {
+    "label": "Keep to the old rules of search and seizure",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "USA": 8
+     },
+     "stability": -0.02
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "de_pigs",
+  "date": "1915-03-15",
+  "who": "GER",
+  "title": "The Pig Massacre",
+  "text": "Officials decide that pigs are eating potatoes people need and order millions slaughtered. Pork is plentiful for a few weeks, then scarce, and the fields miss the manure.",
+  "article": "Schweinemord",
+  "source": "Belinda J. Davis, Home Fires Burning",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Slaughter the herds to save the potatoes",
+    "real": true,
+    "fx": {
+     "money": 25,
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Ration fodder and keep the breeding stock",
+    "real": false,
+    "fx": {
+     "money": -40,
+     "stability": 0.01
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "fr_absinthe",
+  "date": "1915-03-16",
+  "who": "FRA",
+  "title": "The Green Fairy Banned",
+  "text": "Parliament forbids the sale of absinthe, long blamed for madness and weak recruits. Wine, which goes to the soldiers by the barrel, is left well alone.",
+  "article": "Absinthe",
+  "source": "Jad Adams, Hideous Absinthe",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ban absinthe outright",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "money": -20
+    }
+   },
+   {
+    "label": "Tax it heavily for the war chest",
+    "real": false,
+    "fx": {
+     "money": 35,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_gas",
+  "date": "1915-04-22",
+  "who": "FRA",
+  "title": "A Yellow Cloud at Ypres",
+  "text": "A greenish cloud drifts over French Territorial and Algerian troops north of Ypres. Men choke, go blind and run. It is the first great gas attack on the Western Front.",
+  "article": "Second Battle of Ypres",
+  "source": "Ludwig Fritz Haber, The Poisonous Cloud",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue masks and answer with gas",
+    "real": true,
+    "fx": {
+     "manpower": -8000,
+     "money": -60,
+     "opinion": {
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Protest, issue masks and refuse to use gas",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "manpower": -20000
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "it_quarto",
+  "date": "1915-05-05",
+  "who": "ITA",
+  "title": "The Poet at Quarto",
+  "text": "At the unveiling of a monument to Garibaldi's Thousand, Gabriele D'Annunzio calls for war. Through May crowds in the cities shout down the neutralists and their leader Giolitti.",
+  "article": "Gabriele D'Annunzio",
+  "source": "Lucy Hughes-Hallett, The Pike",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the piazza push parliament",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "prestige": 4,
+     "manpower": 20000
+    }
+   },
+   {
+    "label": "Ban the rallies and hear parliament",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_lusitania",
+  "date": "1915-05-07",
+  "who": "GBR",
+  "title": "The Lusitania Goes Down",
+  "text": "A German submarine torpedoes the liner Lusitania off southern Ireland. She sinks in eighteen minutes and nearly twelve hundred people die, many of them women and children and more than a hundred of them Americans.",
+  "article": "Sinking of the RMS Lusitania",
+  "source": "Diana Preston, Lusitania: An Epic Tragedy",
+  "disputed": "Historians still argue over what caused the second explosion and how much the small arms cargo mattered.",
+  "choices": [
+   {
+    "label": "Place the outrage before American opinion",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "USA": 10,
+      "GER": -10
+     }
+    }
+   },
+   {
+    "label": "Say little and keep munitions cargoes quiet",
+    "real": false,
+    "fx": {
+     "prestige": -4,
+     "stability": -0.02
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "gb_shells",
+  "date": "1915-05-14",
+  "who": "GBR",
+  "title": "Not Enough Shells",
+  "text": "The Times reports that attacks in France are failing for lack of high explosive. The scandal shakes the Liberal government, already troubled by the resignation of the First Sea Lord.",
+  "article": "Shell Crisis of 1915",
+  "source": "A. J. P. Taylor, English History 1914-1945",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Form a coalition and a Ministry of Munitions",
+    "real": true,
+    "fx": {
+     "money": -120,
+     "stability": 0.02,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Deny the shortage and censor the press",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Order more from the old arsenals only",
+    "real": false,
+    "fx": {
+     "money": -50,
+     "stability": -0.02
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "gb_quintinshill",
+  "date": "1915-05-22",
+  "who": "GBR",
+  "title": "Disaster at Quintinshill",
+  "text": "A troop train hits a standing local train near Gretna, a Scottish express ploughs into the wreck and fire takes hold. More than two hundred die, most of them soldiers of the Royal Scots on their way to Gallipoli.",
+  "article": "Quintinshill rail disaster",
+  "source": "John Thomas, Gretna: Britain's Worst Railway Disaster",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Prosecute the signalmen",
+    "real": true,
+    "fx": {
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Examine how the war has strained the railways",
+    "real": false,
+    "fx": {
+     "money": -35,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "dk_vote",
+  "date": "1915-06-05",
+  "who": "DEN",
+  "title": "A New Constitution Day",
+  "text": "The King signs a constitution giving the vote to women and to servants. Thousands of women walk in procession to the palace and parliament to give thanks.",
+  "article": "Women's suffrage in Denmark",
+  "source": "Knud J. V. Jespersen, A History of Denmark",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Extend the vote",
+    "real": true,
+    "fx": {
+     "stability": 0.06,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Wait until the war is over",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_prisoners",
+  "date": "1915-06-15",
+  "who": "SPA",
+  "title": "Letters to the King",
+  "text": "A French woman writes to Alfonso XIII about a missing husband and he finds the man. Soon thousands of letters arrive, and the palace runs an office to trace prisoners and plead for them.",
+  "article": "European War Office",
+  "source": "Juan Pando, Un rey para la esperanza",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Run the humanitarian office from the palace",
+    "real": true,
+    "fx": {
+     "money": -15,
+     "prestige": 8
+    }
+   },
+   {
+    "label": "Leave such work to the Red Cross",
+    "real": false,
+    "fx": {
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_welshcoal",
+  "date": "1915-07-15",
+  "who": "GBR",
+  "title": "The Welsh Pits Stop",
+  "text": "Some two hundred thousand South Wales miners strike for a new wage agreement although strikes in war work have just been restricted. The fleet burns their coal. Lloyd George travels to Cardiff to settle it.",
+  "article": "South Wales Miners' Federation",
+  "source": "Arthur Marwick, The Deluge: British Society and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant most of the miners' demands",
+    "real": true,
+    "fx": {
+     "money": -45,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Prosecute the strikers under the new law",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "money": -90
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_nailstatue",
+  "date": "1915-09-04",
+  "who": "GER",
+  "title": "Nails for Hindenburg",
+  "text": "A giant wooden figure of Hindenburg goes up beside the Victory Column in Berlin. For a donation to war charities a citizen may hammer in a nail, and other towns copy the idea.",
+  "article": "Nail Men",
+  "source": "Roger Chickering, Imperial Germany and the Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make a festival of giving",
+    "real": true,
+    "fx": {
+     "money": 20,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Raise the money by a war tax",
+    "real": false,
+    "fx": {
+     "money": 70,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "sw_zimmerwald",
+  "date": "1915-09-05",
+  "who": "SWI",
+  "title": "Bird Watchers at Zimmerwald",
+  "text": "Socialists from several warring countries meet in a mountain village, posing as a society of bird lovers. Lenin wants civil war on war; most delegates want an early peace.",
+  "article": "Zimmerwald Conference",
+  "source": "R. Craig Nation, War on War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the foreign socialists meet",
+    "real": true,
+    "fx": {
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Expel the foreign revolutionaries",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2,
+     "opinion": {
+      "GER": 5,
+      "FRA": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_canard",
+  "date": "1915-09-10",
+  "who": "FRA",
+  "title": "The Chained Duck",
+  "text": "Maurice and Jeanne Maréchal start a small satirical weekly to mock censorship and the cheerful lies of the war press. Soldiers on leave take copies back to the trenches.",
+  "article": "Le Canard enchaîné",
+  "source": "Allen Douglas, War, Memory, and the Politics of Humor: The Canard Enchaîné and World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let it print, with the usual censor's cuts",
+    "real": true,
+    "fx": {
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Shut the paper down",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_mckenna",
+  "date": "1915-09-21",
+  "who": "GBR",
+  "title": "Duties on Luxuries",
+  "text": "Chancellor McKenna raises income tax and puts heavy duties on imported cars, clocks and films to save shipping and dollars. It is a sharp break for a country long devoted to free trade.",
+  "article": "Reginald McKenna",
+  "source": "A. J. P. Taylor, English History 1914-1945",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Tax and accept the break with free trade",
+    "real": true,
+    "fx": {
+     "money": 100,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Borrow instead and keep trade free",
+    "real": false,
+    "fx": {
+     "money": 50,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_cavell",
+  "date": "1915-10-12",
+  "who": "GER",
+  "title": "The Nurse in Brussels",
+  "text": "Edith Cavell, a British matron who helped some two hundred Allied soldiers escape occupied Belgium, is condemned by a German military court. She is shot at dawn despite neutral pleas.",
+  "article": "Edith Cavell",
+  "source": "Diana Souhami, Edith Cavell",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Carry out the death sentence",
+    "real": true,
+    "fx": {
+     "prestige": -9,
+     "opinion": {
+      "GBR": -20,
+      "USA": -10
+     }
+    }
+   },
+   {
+    "label": "Spare her and keep her in prison",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "USA": 8
+     },
+     "stability": -0.01
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "fr_voltabani",
+  "date": "1915-11-15",
+  "who": "FRA",
+  "title": "War in the Volta",
+  "text": "Villages between the Volta and Bani rivers take up arms against forced recruitment, taxes and the demands of colonial chiefs. France sends columns that burn settlement after settlement.",
+  "article": "Volta-Bani War",
+  "source": "Mahir Şaul and Patrick Royer, West African Challenge to Empire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush the rising village by village",
+    "real": true,
+    "fx": {
+     "manpower": 4000,
+     "money": -40,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Suspend recruiting and negotiate",
+    "real": false,
+    "fx": {
+     "manpower": -12000,
+     "stability": 0.01,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_rents",
+  "date": "1915-11-17",
+  "who": "GBR",
+  "title": "Glasgow Will Not Pay",
+  "text": "Landlords raise rents on crowded munitions workers. Women led by Mary Barbour refuse to pay and drive off the bailiffs, and shipyard men stop work to march with them to the court.",
+  "article": "1915 Glasgow rent strikes",
+  "source": "Joseph Melling, Rent Strikes: People's Struggle for Housing in West Scotland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Freeze rents at their pre-war level",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "money": -25
+    }
+   },
+   {
+    "label": "Uphold the landlords and the evictions",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "money": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": "nl_flood",
+  "date": "1916-01-14",
+  "who": "NED",
+  "title": "The Sea Breaks In",
+  "text": "A winter storm breaks the dikes around the Zuiderzee. Water floods farms and towns north of Amsterdam, and people are taken off their roofs by boat.",
+  "article": "Flood of 1916",
+  "source": "Maartje M. Abbenhuis, The Art of Staying Neutral",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Repair the dikes and plan to close the sea",
+    "real": true,
+    "fx": {
+     "money": -60,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Patch the breaches and save for the army",
+    "real": false,
+    "fx": {
+     "money": -15,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_conscription",
+  "date": "1916-01-27",
+  "who": "GBR",
+  "title": "The Call-Up",
+  "text": "Volunteers can no longer fill the gaps. The Military Service Act makes single men liable for service, with tribunals to hear objectors. Ireland is left out.",
+  "article": "Military Service Act 1916",
+  "source": "Adrian Gregory, The Last Great War: British Society and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Introduce conscription",
+    "real": true,
+    "fx": {
+     "manpower": 60000,
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Rely on volunteers a while longer",
+    "real": false,
+    "fx": {
+     "manpower": -30000,
+     "stability": 0.02,
+     "opinion": {
+      "FRA": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "pt_ships",
+  "date": "1916-02-23",
+  "who": "POR",
+  "title": "The Ships in the Tagus",
+  "text": "German merchant ships have sheltered in Portuguese harbours since 1914. At Britain's request the government seizes them, knowing what Berlin is likely to answer.",
+  "article": "Portugal during World War I",
+  "source": "Filipe Ribeiro de Meneses, Portugal 1914-1926",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Seize the German ships",
+    "real": true,
+    "fx": {
+     "money": 60,
+     "opinion": {
+      "GBR": 20,
+      "GER": -50
+     }
+    }
+   },
+   {
+    "label": "Leave them at anchor and stay out",
+    "real": false,
+    "fx": {
+     "money": -20,
+     "opinion": {
+      "GBR": -20,
+      "GER": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_sacredway",
+  "date": "1916-02-28",
+  "who": "FRA",
+  "title": "The Road to Verdun",
+  "text": "One narrow road carries nearly everything the army at Verdun needs. Lorries pass day and night, a few seconds apart, while labourers shovel stone under their wheels.",
+  "article": "Voie Sacrée",
+  "source": "Alistair Horne, The Price of Glory: Verdun 1916",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rotate divisions through and hold Verdun",
+    "real": true,
+    "fx": {
+     "manpower": -60000,
+     "money": -80,
+     "prestige": 8
+    }
+   },
+   {
+    "label": "Fall back to shorter lines behind the Meuse",
+    "real": false,
+    "fx": {
+     "manpower": -20000,
+     "prestige": -10,
+     "stability": -0.04
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "es_granados",
+  "date": "1916-03-24",
+  "who": "SPA",
+  "title": "Granados Lost at Sea",
+  "text": "Coming home from his triumph in New York, the composer Enrique Granados is aboard the Sussex when a German submarine torpedoes it. He and his wife drown in the Channel.",
+  "article": "Enrique Granados",
+  "source": "Walter Aaron Clark, Enrique Granados: Poet of the Piano",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Protest to Berlin and accept its regrets",
+    "real": true,
+    "fx": {
+     "opinion": {
+      "GER": -8
+     }
+    }
+   },
+   {
+    "label": "Demand redress and detain German ships",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "prestige": 3,
+     "opinion": {
+      "GER": -30,
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_petit",
+  "date": "1916-04-01",
+  "who": "BEL",
+  "title": "Gabrielle Petit",
+  "text": "A young shop assistant who watched German troop movements for the Allies is shot at the Tir National in Brussels. She refused to name her companions. Many like her carry messages across the frontier.",
+  "article": "Gabrielle Petit",
+  "source": "Sophie De Schaepdrijver, Gabrielle Petit: The Death and Life of a Female Spy in the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the intelligence networks working",
+    "real": true,
+    "fx": {
+     "manpower": -200,
+     "prestige": 2,
+     "opinion": {
+      "GBR": 10
+     }
+    }
+   },
+   {
+    "label": "Stand the networks down to save lives",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "GBR": -10
+     },
+     "stability": -0.01
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "gb_summertime",
+  "date": "1916-05-21",
+  "who": "GBR",
+  "title": "Clocks Forward",
+  "text": "Following Germany's example, Britain moves its clocks forward one hour to save coal and lengthen the working evening. Farmers grumble that cows cannot read the time.",
+  "article": "British Summer Time",
+  "source": "David Prerau, Seize the Daylight",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Adopt summer time",
+    "real": true,
+    "fx": {
+     "money": 30
+    }
+   },
+   {
+    "label": "Leave the sun and the clocks alone",
+    "real": false,
+    "fx": {
+     "money": -15,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_jutland",
+  "date": "1916-05-31",
+  "who": "GBR",
+  "title": "Jutland",
+  "text": "The two great fleets meet at last in the North Sea. Britain loses more ships and over six thousand men, yet the German fleet returns to port and the blockade holds.",
+  "article": "Battle of Jutland",
+  "source": "Andrew Gordon, The Rules of the Game",
+  "disputed": "Which side gained more from the battle has been argued since the week it was fought.",
+  "choices": [
+   {
+    "label": "Keep the fleet intact and the blockade tight",
+    "real": true,
+    "fx": {
+     "prestige": -3,
+     "manpower": -6000
+    }
+   },
+   {
+    "label": "Chase through the night among the minefields",
+    "real": false,
+    "fx": {
+     "prestige": 6,
+     "manpower": -15000,
+     "money": -150
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "gb_somme",
+  "date": "1916-07-01",
+  "who": "GBR",
+  "title": "The First of July",
+  "text": "After a week of shelling the infantry walk forward on the Somme into wire and machine guns that have survived it. By night about nineteen thousand are dead, many in battalions raised from a single town.",
+  "article": "First day on the Somme",
+  "source": "Martin Middlebrook, The First Day on the Somme",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press on with the offensive for months",
+    "real": true,
+    "fx": {
+     "manpower": -80000,
+     "prestige": 3,
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Call off the attack and dig in",
+    "real": false,
+    "fx": {
+     "manpower": -30000,
+     "prestige": -5,
+     "opinion": {
+      "FRA": -20
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "de_deutschland",
+  "date": "1916-07-09",
+  "who": "GER",
+  "title": "A Merchant Under the Sea",
+  "text": "The unarmed cargo submarine Deutschland slips under the blockade and surfaces in Baltimore with dyes and medicines. She goes home loaded with nickel and rubber.",
+  "article": "German submarine Deutschland",
+  "source": "Dwight R. Messimer, The Merchant U-Boat",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send cargo submarines to America",
+    "real": true,
+    "fx": {
+     "money": 45,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Put every hull into warships",
+    "real": false,
+    "fx": {
+     "money": -15,
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "it_battisti",
+  "date": "1916-07-12",
+  "who": "ITA",
+  "title": "Battisti",
+  "text": "Cesare Battisti, once a deputy for Trento in the Vienna parliament, is captured fighting in Italian uniform. Austria hangs him as a traitor and photographs of the scene spread.",
+  "article": "Cesare Battisti (politician)",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour him as a martyr of Trento",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "manpower": 5000,
+     "opinion": {
+      "AUH": -10
+     }
+    }
+   },
+   {
+    "label": "Say little about the volunteers at risk",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "it_gorizia",
+  "date": "1916-08-09",
+  "who": "ITA",
+  "title": "Gorizia Taken",
+  "text": "After a heavy bombardment the infantry cross the Isonzo and enter Gorizia. It is the first clear success of the war, bought dearly, and the next ridge is as strong as the last.",
+  "article": "Sixth Battle of the Isonzo",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press on against the heights beyond",
+    "real": true,
+    "fx": {
+     "manpower": -40000,
+     "prestige": 6,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Stop and build up guns and shells",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "money": -70
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "gb_sommefilm",
+  "date": "1916-08-21",
+  "who": "GBR",
+  "title": "The War on the Screen",
+  "text": "A feature film of the Somme fighting opens in London and draws millions within weeks. Families lean forward looking for faces they know. Some scenes of attack were staged behind the lines.",
+  "article": "The Battle of the Somme (film)",
+  "source": "Nicholas Reeves, Official British Film Propaganda During the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Show it widely, dead and all",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": 15,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Keep the camera's work out of the cinemas",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_ohl",
+  "date": "1916-08-29",
+  "who": "GER",
+  "title": "Hindenburg and Ludendorff",
+  "text": "With Verdun failing, the Somme raging and Romania entering the war, the Kaiser replaces Falkenhayn with Hindenburg and Ludendorff. Their say soon reaches far beyond the army.",
+  "article": "Oberste Heeresleitung",
+  "source": "Holger H. Herwig, The First World War: Germany and Austria-Hungary",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give the victors of Tannenberg command",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 3,
+     "money": -60
+    }
+   },
+   {
+    "label": "Keep Falkenhayn and civilian control",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "money": 30
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "be_tabora",
+  "date": "1916-09-19",
+  "who": "BEL",
+  "title": "The March to Tabora",
+  "text": "The Force Publique from the Congo takes the town of Tabora in German East Africa. Congolese soldiers win the victory, and tens of thousands of porters carry its weight, many never to return.",
+  "article": "Tabora offensive",
+  "source": "David van Reybrouck, Congo: The Epic History of a People",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Press the campaign into German East Africa",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "money": -50,
+     "manpower": -4000
+    }
+   },
+   {
+    "label": "Keep the Congo's soldiers at home",
+    "real": false,
+    "fx": {
+     "money": 30,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "de_jewcensus",
+  "date": "1916-10-11",
+  "who": "GER",
+  "title": "Counting Jewish Soldiers",
+  "text": "Pushed by antisemitic agitators, the War Ministry orders a count of Jews serving at the front. The results are not published, leaving the slander to stand. Jewish soldiers are deeply wounded.",
+  "article": "Judenzählung",
+  "source": "Tim Grady, The German-Jewish Soldiers of the First World War in History and Memory",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Carry out the census in the army",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Reject the agitators and defend the soldiers",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_aures",
+  "date": "1916-11-15",
+  "who": "FRA",
+  "title": "Revolt in the Aurès",
+  "text": "A new call for Algerian conscripts and workers sets off a rising in the mountains of the Aurès. A sub-prefect is killed, and troops and aircraft are sent against the villages.",
+  "article": "Algeria",
+  "source": "Gilbert Meynier, L'Algérie révélée",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Repress the revolt by force",
+    "real": true,
+    "fx": {
+     "manpower": 5000,
+     "prestige": -3,
+     "money": -30
+    }
+   },
+   {
+    "label": "Promise rights in return for service",
+    "real": false,
+    "fx": {
+     "manpower": -8000,
+     "stability": -0.03,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_auxservice",
+  "date": "1916-12-05",
+  "who": "GER",
+  "title": "The Auxiliary Service Law",
+  "text": "All men from seventeen to sixty not in uniform may be directed into war work. To pass it the government has to give the unions workers' committees and a voice in disputes.",
+  "article": "Auxiliary Services Act (1916)",
+  "source": "Roger Chickering, Imperial Germany and the Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Trade union rights for compulsory work",
+    "real": true,
+    "fx": {
+     "money": 90,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Conscript labour and concede nothing",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "stability": -0.08
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_whitefriday",
+  "date": "1916-12-13",
+  "who": "ITA",
+  "title": "White Friday",
+  "text": "After days of heavy snow, avalanches sweep down on barracks and positions in the Alps. Thousands of soldiers on both sides are buried, far from any attack.",
+  "article": "White Friday (1916)",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hold the high posts through the winter",
+    "real": true,
+    "fx": {
+     "manpower": -8000,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Pull the men down from the worst slopes",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "money": -20
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "de_zimmermann",
+  "date": "1917-01-16",
+  "who": "GER",
+  "title": "A Telegram to Mexico",
+  "text": "Foreign Secretary Zimmermann wires that if America goes to war, Mexico should be offered an alliance and help to recover Texas, New Mexico and Arizona. British codebreakers are reading along.",
+  "article": "Zimmermann Telegram",
+  "source": "Barbara W. Tuchman, The Zimmermann Telegram",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the offer to Mexico",
+    "real": true,
+    "fx": {
+     "prestige": -8,
+     "opinion": {
+      "USA": -30,
+      "MEX": 8
+     }
+    }
+   },
+   {
+    "label": "Leave Mexico out of German plans",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "USA": 5
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "gb_silvertown",
+  "date": "1917-01-19",
+  "who": "GBR",
+  "title": "The Silvertown Blast",
+  "text": "A factory purifying TNT in the crowded streets of West Ham catches fire and explodes. Seventy three people die, hundreds are hurt and whole terraces are flattened. The glow is seen for miles.",
+  "article": "Silvertown explosion",
+  "source": "Graham Hill and Howard Bloch, The Silvertown Explosion",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rehouse the district and keep quiet about it",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Move dangerous works away from homes",
+    "real": false,
+    "fx": {
+     "money": -90,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_unrestricted",
+  "date": "1917-02-01",
+  "who": "GER",
+  "title": "Sink on Sight",
+  "text": "The admirals promise that if every ship bound for Britain is attacked, London will have to ask for terms within half a year, before America can matter.",
+  "article": "U-boat",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Begin unrestricted submarine warfare",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "money": 50,
+     "opinion": {
+      "USA": -45
+     }
+    }
+   },
+   {
+    "label": "Hold back and keep America out",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -3,
+     "opinion": {
+      "USA": 15
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "gb_waac",
+  "date": "1917-03-15",
+  "who": "GBR",
+  "title": "Women in Khaki",
+  "text": "The army creates a Women's Auxiliary Army Corps so that cooks, clerks and drivers in uniform can release men for the line. Gossip about their morals follows them to France and is later found baseless.",
+  "article": "Queen Mary's Army Auxiliary Corps",
+  "source": "Susan R. Grayzel, Women and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Enrol women in the army's support services",
+    "real": true,
+    "fx": {
+     "manpower": 30000,
+     "prestige": 1,
+     "money": -20
+    }
+   },
+   {
+    "label": "Keep soldiering to men",
+    "real": false,
+    "fx": {
+     "manpower": -15000
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_uspd",
+  "date": "1917-04-06",
+  "who": "GER",
+  "title": "The Socialists Split",
+  "text": "Deputies who will no longer vote money for the war meet in Gotha and found an Independent Social Democratic Party. The old party loses members to it in many industrial towns.",
+  "article": "Independent Social Democratic Party of Germany",
+  "source": "David W. Morgan, The Socialist Left and the German Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the new party organise",
+    "real": true,
+    "fx": {
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Ban it and arrest its leaders",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_nivelle",
+  "date": "1917-04-16",
+  "who": "FRA",
+  "title": "The Chemin des Dames",
+  "text": "General Nivelle has promised a breakthrough within two days. The attack climbs into rain, sleet and intact machine gun nests, gains a little ground and costs a great many lives.",
+  "article": "Nivelle offensive",
+  "source": "Robert A. Doughty, Pyrrhic Victory",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack as Nivelle has planned",
+    "real": true,
+    "fx": {
+     "manpower": -70000,
+     "stability": -0.06
+    }
+   },
+   {
+    "label": "Wait for tanks and the Americans",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -15,
+      "RUS": -10
+     },
+     "prestige": -3
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "se_hunger",
+  "date": "1917-04-16",
+  "who": "SWE",
+  "title": "Bread Demonstrations",
+  "text": "Short rations and high prices send women and workers into the streets of Swedish towns. Some soldiers side with them, and in places the mounted police charge the crowds.",
+  "article": "Carl Swartz",
+  "source": "Steven Koblik, Sweden: The Neutral Victor",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Trade concessions with Britain for food",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "opinion": {
+      "GBR": 15,
+      "GER": -8
+     }
+    }
+   },
+   {
+    "label": "Stand on neutral principle and ride it out",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "pt_fatima",
+  "date": "1917-05-13",
+  "who": "POR",
+  "title": "Three Children at Fátima",
+  "text": "Three shepherd children say a lady from heaven has spoken to them. Crowds grow month by month, and officials of the anticlerical Republic try to discourage the pilgrimage.",
+  "article": "Our Lady of Fátima",
+  "source": "Douglas L. Wheeler, Republican Portugal",
+  "disputed": "What the children and the later crowd experienced is a matter of faith on which accounts differ.",
+  "choices": [
+   {
+    "label": "Hinder the gatherings",
+    "real": true,
+    "fx": {
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Leave the pilgrims in peace",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_midinettes",
+  "date": "1917-05-15",
+  "who": "FRA",
+  "title": "The Seamstresses March",
+  "text": "Young dressmakers in Paris walk out for a cost of living bonus and Saturday afternoons free. They march down the boulevards in summer hats, and women in other trades follow.",
+  "article": "Paris in World War I",
+  "source": "Margaret H. Darrow, French Women and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Meet their demands",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -20
+    }
+   },
+   {
+    "label": "Disperse them and dock their wages",
+    "real": false,
+    "fx": {
+     "stability": -0.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_juntas",
+  "date": "1917-06-01",
+  "who": "SPA",
+  "title": "The Officers' Unions",
+  "text": "Infantry officers angry at low pay and quick promotion for the men in Morocco form defence committees. They give the government an ultimatum, and the government gives way.",
+  "article": "Alfonso XIII",
+  "source": "Carolyn P. Boyd, Praetorian Politics in Liberal Spain",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Recognise the military juntas",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "money": -40
+    }
+   },
+   {
+    "label": "Arrest the officers and dissolve them",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "sw_hoffmann",
+  "date": "1917-06-18",
+  "who": "SWI",
+  "title": "The Hoffmann Telegram",
+  "text": "It comes out that Foreign Minister Arthur Hoffmann has secretly sounded out German peace terms for Russia. The Allies are furious and French-speaking Swiss see proof of German leanings.",
+  "article": "Grimm–Hoffmann affair",
+  "source": "Clive H. Church and Randolph C. Head, A Concise History of Switzerland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept his resignation at once",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "FRA": 8,
+      "GBR": 5
+     }
+    }
+   },
+   {
+    "label": "Defend him as a seeker of peace",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "opinion": {
+      "FRA": -20,
+      "GER": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "no_rautenfels",
+  "date": "1917-06-19",
+  "who": "NOR",
+  "title": "Bombs in the Luggage",
+  "text": "Police in Kristiania arrest a German courier, Baron von Rautenfels, whose luggage holds explosives, some disguised as lumps of coal, meant for ships. Norway has already lost many seamen.",
+  "article": "Oslo",
+  "source": "Olav Riste, The Neutral Ally",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Expose the plot and protest sharply",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "stability": 0.02,
+     "opinion": {
+      "GER": -20,
+      "GBR": 10
+     }
+    }
+   },
+   {
+    "label": "Send him home quietly",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "GER": 8,
+      "GBR": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nl_potatoes",
+  "date": "1917-06-28",
+  "who": "NED",
+  "title": "The Potato Riot",
+  "text": "Amsterdam has had no potatoes for weeks. Women from the Jordaan seize a barge load meant for the army or export, shops are plundered and troops open fire.",
+  "article": "1917 Potato riots",
+  "source": "Maartje M. Abbenhuis, The Art of Staying Neutral",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Restore order with soldiers",
+    "real": true,
+    "fx": {
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Stop food exports and feed the city",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -70,
+     "opinion": {
+      "GER": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_front",
+  "date": "1917-07-11",
+  "who": "BEL",
+  "title": "A Letter from the Trenches",
+  "text": "Flemish soldiers, many commanded in a language they barely follow, address an open letter to King Albert asking for equal rights. Army leaders treat the movement as subversion.",
+  "article": "Yser Front",
+  "source": "Sophie De Schaepdrijver, La Belgique et la Première Guerre mondiale",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Suppress the movement and punish its leaders",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "manpower": -500
+    }
+   },
+   {
+    "label": "Grant Dutch-speaking units and officers",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -20,
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:BEL:GER"
+  ]
+ },
+ {
+  "id": "it_catanzaro",
+  "date": "1917-07-16",
+  "who": "ITA",
+  "title": "The Catanzaro Brigade",
+  "text": "Worn out and promised rest, then ordered back to the line, men of the Catanzaro Brigade open fire in mutiny. It is put down at once and men are shot, some chosen by lot.",
+  "article": "Decimation (punishment)",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Restore discipline by summary shooting",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "manpower": -200
+    }
+   },
+   {
+    "label": "Give rest and leave and hold fair trials",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "money": -30,
+     "prestige": -1
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "gb_windsor",
+  "date": "1917-07-17",
+  "who": "GBR",
+  "title": "The House of Windsor",
+  "text": "With German bombers over London and crowds smashing shops with German names, King George drops the titles of Saxe-Coburg and Gotha. The royal family will be called Windsor.",
+  "article": "House of Windsor",
+  "source": "Kenneth Rose, King George V",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Take an English name",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Keep the old dynastic name",
+    "real": false,
+    "fx": {
+     "stability": -0.05
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_peaceres",
+  "date": "1917-07-19",
+  "who": "GER",
+  "title": "A Peace of Understanding",
+  "text": "A Reichstag majority of Socialists, Catholic Centre and Progressives calls for a peace without forced annexations. The army command and the new chancellor mean to interpret it as they please.",
+  "article": "Reichstag Peace Resolution",
+  "source": "Roger Chickering, Imperial Germany and the Great War, 1914-1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let it pass and then ignore it",
+    "real": true,
+    "fx": {
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Make it the government's own policy",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "prestige": -3,
+     "opinion": {
+      "USA": 15,
+      "GBR": 8,
+      "FRA": 5
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "es_assembly",
+  "date": "1917-07-19",
+  "who": "SPA",
+  "title": "The Assembly in Barcelona",
+  "text": "With the Cortes kept closed, Catalan, republican, reformist and socialist deputies meet on their own and call for a new constitution. The police politely break the meeting up.",
+  "article": "Francesc Cambó",
+  "source": "Francisco J. Romero Salvadó, Spain 1914-1918: Between War and Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Disperse the deputies",
+    "real": true,
+    "fx": {
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Call an assembly to reform the constitution",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 1,
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_turinbread",
+  "date": "1917-08-22",
+  "who": "ITA",
+  "title": "Barricades in Turin",
+  "text": "The bakeries of Turin have no bread. Queues become a rising, women stand in front of armoured cars to argue with soldiers, and some fifty people are killed before order returns.",
+  "article": "Turin",
+  "source": "Martin Clark, Modern Italy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Crush it and put Turin under army rule",
+    "real": true,
+    "fx": {
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Rush flour in and release the arrested",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -80
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_sailors",
+  "date": "1917-09-05",
+  "who": "GER",
+  "title": "Two Sailors Shot",
+  "text": "Idle big ships, poor food and harsh officers have bred protests in the fleet. Two sailors, Albin Köbis and Max Reichpietsch, are executed as ringleaders.",
+  "article": "High Seas Fleet",
+  "source": "Daniel Horn, The German Naval Mutinies of World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Shoot the ringleaders as a warning",
+    "real": true,
+    "fx": {
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Improve food and leave and pardon them",
+    "real": false,
+    "fx": {
+     "money": -25,
+     "stability": 0.02,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_luxburg",
+  "date": "1917-09-08",
+  "who": "SWE",
+  "title": "Sunk Without a Trace",
+  "text": "Washington reveals that Swedish diplomats have been forwarding coded messages for Germany, among them advice from Count Luxburg to sink Argentine ships leaving no trace.",
+  "article": "Hjalmar Branting",
+  "source": "Steven Koblik, Sweden: The Neutral Victor",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stop the courtesy and face the voters",
+    "real": true,
+    "fx": {
+     "stability": -0.01,
+     "prestige": -4,
+     "opinion": {
+      "GBR": 8,
+      "USA": 8
+     }
+    }
+   },
+   {
+    "label": "Deny any wrong and carry on",
+    "real": false,
+    "fx": {
+     "prestige": -8,
+     "stability": -0.05,
+     "opinion": {
+      "GBR": -20,
+      "USA": -20,
+      "ARG": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_matahari",
+  "date": "1917-10-15",
+  "who": "FRA",
+  "title": "Mata Hari",
+  "text": "The Dutch dancer Margaretha Zelle is shot at Vincennes as a German spy. The evidence that she passed anything of value is thin, but a bitter year wants a culprit.",
+  "article": "Mata Hari",
+  "source": "Pat Shipman, Femme Fatale",
+  "disputed": "How much spying she actually did is still debated.",
+  "choices": [
+   {
+    "label": "Carry out the sentence",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "NED": -5
+     }
+    }
+   },
+   {
+    "label": "Commute it to imprisonment",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "opinion": {
+      "NED": 5
+     },
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_caporetto",
+  "date": "1917-10-24",
+  "who": "ITA",
+  "title": "Caporetto",
+  "text": "Gas, short bombardment and fast moving Austrian and German infantry break the line on the upper Isonzo. The army streams back to the Piave, leaving guns, towns and countless prisoners.",
+  "article": "Battle of Caporetto",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Retreat to the Piave and blame the soldiers",
+    "real": true,
+    "fx": {
+     "manpower": -80000,
+     "stability": -0.09,
+     "prestige": -10
+    }
+   },
+   {
+    "label": "Retreat and answer for the command's faults",
+    "real": false,
+    "fx": {
+     "manpower": -80000,
+     "stability": -0.05,
+     "prestige": -12
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "gb_balfour",
+  "date": "1917-11-02",
+  "who": "GBR",
+  "title": "A Letter to Lord Rothschild",
+  "text": "The Foreign Secretary writes that the government favours a national home for the Jewish people in Palestine, without prejudice to the rights of the communities already there. Arab leaders had been led to expect otherwise.",
+  "article": "Balfour Declaration",
+  "source": "Jonathan Schneer, The Balfour Declaration",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send the declaration",
+    "real": true,
+    "fx": {
+     "prestige": 3,
+     "opinion": {
+      "USA": 5,
+      "OTT": -10,
+      "HEJ": -15
+     }
+    }
+   },
+   {
+    "label": "Make no promise about Palestine",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "HEJ": 5,
+      "USA": -5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_diaz",
+  "date": "1917-11-08",
+  "who": "ITA",
+  "title": "Diaz Takes Over",
+  "text": "Cadorna is replaced by Armando Diaz, who improves rations and leave, adds insurance for the soldiers and stops squandering them in one attack after another.",
+  "article": "Armando Diaz",
+  "source": "John Gooch, The Italian Army and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give Diaz the command and care for the men",
+    "real": true,
+    "fx": {
+     "stability": 0.07,
+     "money": -60,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Keep Cadorna and his methods",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "manpower": -30000,
+     "opinion": {
+      "GBR": -12,
+      "FRA": -12
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "fr_clemenceau",
+  "date": "1917-11-16",
+  "who": "FRA",
+  "title": "The Tiger Takes Office",
+  "text": "After a year of mutiny, strikes and talk of a bargained peace, President Poincaré turns to his old critic Georges Clemenceau, aged seventy six, who says his policy is to make war.",
+  "article": "Georges Clemenceau",
+  "source": "David Robin Watson, Georges Clemenceau: A Political Biography",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Appoint Clemenceau and fight to the end",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Find a cabinet that will sound out peace",
+    "real": false,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -10,
+     "opinion": {
+      "GBR": -25,
+      "USA": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "pt_sidonio",
+  "date": "1917-12-05",
+  "who": "POR",
+  "title": "Sidónio's Revolt",
+  "text": "Major Sidónio Pais, lately minister in Berlin, leads troops and cadets against a government blamed for the war and dear food. After three days of fighting he holds Lisbon.",
+  "article": "Sidónio Pais",
+  "source": "Filipe Ribeiro de Meneses, Portugal 1914-1926",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the new strongman",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "opinion": {
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Defend the elected government",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "manpower": -500,
+     "opinion": {
+      "GBR": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_maurienne",
+  "date": "1917-12-12",
+  "who": "FRA",
+  "title": "The Leave Train",
+  "text": "An overloaded train bringing soldiers home for Christmas runs away down the Alpine grade near Saint-Michel-de-Maurienne and breaks apart. Several hundred die. The army keeps it quiet.",
+  "article": "Saint-Michel-de-Maurienne derailment",
+  "source": "André Pallatier, Le Tragique destin d'un train de permissionnaires",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep the disaster out of the papers",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Admit it and answer for the orders given",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_barret",
+  "date": "1918-01-08",
+  "who": "SPA",
+  "title": "A Shell Maker Is Shot",
+  "text": "The Barcelona industrialist Josep Albert Barret, whose works turn out shells for France, is shot dead in the street. The trail leads toward German money and a crooked police inspector.",
+  "article": "Barcelona",
+  "source": "Francisco J. Romero Salvadó, Spain 1914-1918: Between War and Revolution",
+  "disputed": "Who ordered the killing was never settled in court.",
+  "choices": [
+   {
+    "label": "Let the inquiry quietly stall",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "opinion": {
+      "FRA": -8,
+      "GER": 5
+     }
+    }
+   },
+   {
+    "label": "Pursue the foreign paymasters",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "stability": 0.01,
+     "opinion": {
+      "GER": -20,
+      "FRA": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_foodriot",
+  "date": "1918-01-10",
+  "who": "SPA",
+  "title": "Women against the Price of Coal",
+  "text": "With food and coal sent abroad or held for higher prices, women in Barcelona march on the civil government, raid stores and ask other women to join. Police charge and martial law follows.",
+  "article": "Food riot",
+  "source": "Temma Kaplan, Red City, Blue Period",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Declare martial law and clear the streets",
+    "real": true,
+    "fx": {
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Fix prices and curb food exports",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -60
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_mission",
+  "date": "1918-01-14",
+  "who": "FRA",
+  "title": "Diagne's Mission",
+  "text": "Clemenceau names Blaise Diagne commissioner to recruit in West Africa. Diagne promises schools, exemptions and a path to citizenship, and many more men come forward than officials expected.",
+  "article": "Blaise Diagne",
+  "source": "Marc Michel, Les Africains et la Grande Guerre",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Recruit with promises of new rights",
+    "real": true,
+    "fx": {
+     "manpower": 50000,
+     "money": -30
+    }
+   },
+   {
+    "label": "Forbid further levies in Africa",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "manpower": -20000
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "de_january",
+  "date": "1918-01-28",
+  "who": "GER",
+  "title": "The January Strike",
+  "text": "Hundreds of thousands of munitions workers in Berlin and other cities stop work, asking for peace without annexations, better food and political reform.",
+  "article": "Spartacus League",
+  "source": "Stephen Bailey, The Berlin Strike of January 1918",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Break it with martial law and call-ups",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "manpower": 15000,
+     "money": -30
+    }
+   },
+   {
+    "label": "Meet the strikers and promise reform",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -60,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_vote",
+  "date": "1918-02-06",
+  "who": "GBR",
+  "title": "Votes for Women, Some",
+  "text": "The Representation of the People Act gives the vote to nearly all men over twenty one and to women over thirty who meet a property test. About eight million women join the registers.",
+  "article": "Representation of the People Act 1918",
+  "source": "Martin Pugh, The March of the Women",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Widen the franchise",
+    "real": true,
+    "fx": {
+     "stability": 0.06,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Put reform off until the peace",
+    "real": false,
+    "fx": {
+     "stability": -0.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_rationing",
+  "date": "1918-02-25",
+  "who": "GBR",
+  "title": "Coupons for Meat",
+  "text": "After a winter of long queues, meat, butter and margarine are rationed in London and the counties around it, and soon across much of the country. Many find a fair share better than waiting in the rain.",
+  "article": "Rationing in the United Kingdom",
+  "source": "Arthur Marwick, The Deluge: British Society and the First World War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ration by card and coupon",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -20
+    }
+   },
+   {
+    "label": "Let prices settle who eats",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "money": 20
+    }
+   }
+  ],
+  "need": [
+   "war:GBR:GER"
+  ]
+ },
+ {
+  "id": "fr_courneuve",
+  "date": "1918-03-15",
+  "who": "FRA",
+  "title": "The Courneuve Explosion",
+  "text": "A grenade depot at La Courneuve blows up, shattering windows across Paris and wrecking the streets around it. Those nearby first think the city is under bombardment.",
+  "article": "La Courneuve",
+  "source": "Jean-Jacques Becker, The Great War and the French People",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Move munitions stores out of the suburbs",
+    "real": true,
+    "fx": {
+     "money": -45,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Repair the damage and carry on",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_michael",
+  "date": "1918-03-21",
+  "who": "GER",
+  "title": "The Last Great Throw",
+  "text": "With Russia out of the war and Americans arriving, Ludendorff hurls specially trained divisions at the British line. They advance farther than anyone has in years, and lose their best men doing it.",
+  "article": "German spring offensive",
+  "source": "David T. Zabecki, The German 1918 Offensives",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack before the Americans arrive",
+    "real": true,
+    "fx": {
+     "manpower": -80000,
+     "prestige": 8,
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Stand on the defensive and offer talks",
+    "real": false,
+    "fx": {
+     "prestige": -6,
+     "stability": 0.01,
+     "opinion": {
+      "USA": 10,
+      "GBR": 5
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "fr_parisgun",
+  "date": "1918-03-23",
+  "who": "FRA",
+  "title": "Shells from Nowhere",
+  "text": "Shells begin falling on Paris though no aircraft can be seen. They come from a huge German gun more than a hundred kilometres away. A week later one strikes a church full of worshippers.",
+  "article": "Paris Gun",
+  "source": "Gerald V. Bull and Charles H. Murphy, Paris Kanonen",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hunt for the gun and stay at work",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Evacuate children and war industries",
+    "real": false,
+    "fx": {
+     "money": -70,
+     "stability": 0.01
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "gb_stopes",
+  "date": "1918-03-26",
+  "who": "GBR",
+  "title": "Married Love",
+  "text": "The scientist Marie Stopes publishes a frank book on marriage, pleasure and the spacing of children. Doctors and clergy object, and thousands of readers write to her for advice.",
+  "article": "Marie Stopes",
+  "source": "June Rose, Marie Stopes and the Sexual Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the book be sold",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Suppress it as indecent",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_foch",
+  "date": "1918-03-26",
+  "who": "FRA",
+  "title": "One Command",
+  "text": "As the German offensive threatens to split the British from the French, the Allies meet at Doullens and give General Foch the task of coordinating their armies on the Western Front.",
+  "article": "Ferdinand Foch",
+  "source": "Elizabeth Greenhalgh, Foch in Command",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Place the armies under Foch",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "opinion": {
+      "GBR": 10,
+      "USA": 10
+     }
+    }
+   },
+   {
+    "label": "Keep each army's orders its own",
+    "real": false,
+    "fx": {
+     "manpower": -30000,
+     "opinion": {
+      "GBR": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "pt_lys",
+  "date": "1918-04-09",
+  "who": "POR",
+  "title": "The Morning on the Lys",
+  "text": "The Portuguese division, long in the line without relief, is about to be withdrawn when a huge German attack falls on it. It is shattered within hours.",
+  "article": "Battle of the Lys (1918)",
+  "source": "Filipe Ribeiro de Meneses, Portugal 1914-1926",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rebuild a force and stay in France",
+    "real": true,
+    "fx": {
+     "manpower": -7000,
+     "money": -60,
+     "opinion": {
+      "GBR": 10,
+      "FRA": 10
+     }
+    }
+   },
+   {
+    "label": "Bring the exhausted troops home",
+    "real": false,
+    "fx": {
+     "manpower": -4000,
+     "stability": 0.03,
+     "opinion": {
+      "GBR": -20
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:POR:GER"
+  ]
+ },
+ {
+  "id": "es_amnesty",
+  "date": "1918-05-08",
+  "who": "SPA",
+  "title": "From Prison to Parliament",
+  "text": "Four leaders of last summer's general strike, sentenced to life, have been elected to the Cortes from their cells. An amnesty lets Julián Besteiro, Francisco Largo Caballero and their comrades take their seats.",
+  "article": "Julián Besteiro",
+  "source": "Francisco J. Romero Salvadó, Spain 1914-1918: Between War and Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant the amnesty",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Keep the strike committee in prison",
+    "real": false,
+    "fx": {
+     "stability": -0.06
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_szent",
+  "date": "1918-06-10",
+  "who": "ITA",
+  "title": "Two Boats against a Fleet",
+  "text": "Two small torpedo boats under Luigi Rizzo meet the Austrian battleship squadron at dawn off Premuda. The dreadnought Szent István rolls over and sinks, and the sortie is abandoned.",
+  "article": "SMS Szent István",
+  "source": "Paul G. Halpern, A Naval History of World War I",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Hunt the enemy with small fast craft",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "money": -20,
+     "opinion": {
+      "AUH": -5
+     }
+    }
+   },
+   {
+    "label": "Spend on battleships of our own",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "money": -150
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "nl_zuiderzee",
+  "date": "1918-06-14",
+  "who": "NED",
+  "title": "Closing the Zuiderzee",
+  "text": "Parliament accepts the engineer Cornelis Lely's plan to dam off the inland sea and turn great stretches of it into farmland. Fishing villages fear for their living.",
+  "article": "Zuiderzee Works",
+  "source": "Gerard P. van de Ven, Man-made Lowlands",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Begin the great dam and polders",
+    "real": true,
+    "fx": {
+     "money": -150,
+     "prestige": 5,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Shelve the plan until better times",
+    "real": false,
+    "fx": {
+     "money": 25,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_viennaflight",
+  "date": "1918-08-09",
+  "who": "ITA",
+  "title": "Leaflets over Vienna",
+  "text": "D'Annunzio leads a flight of small aircraft all the way to Vienna and showers the city with printed messages instead of bombs, calling on Austrians to give up the war.",
+  "article": "Flight over Vienna",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Allow the flight",
+    "real": true,
+    "fx": {
+     "prestige": 7,
+     "opinion": {
+      "AUH": -5
+     }
+    }
+   },
+   {
+    "label": "Keep the aircraft for the front",
+    "real": false,
+    "fx": {
+     "manpower": 500,
+     "prestige": -2
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "gb_police",
+  "date": "1918-08-30",
+  "who": "GBR",
+  "title": "No Police in London",
+  "text": "Thousands of Metropolitan constables walk out over pay eaten away by prices and a dismissal for union work. The Prime Minister meets them within a day.",
+  "article": "British police strikes in 1918 and 1919",
+  "source": "Gerald W. Reynolds and Anthony Judge, The Night the Police Went on Strike",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Raise their pay at once",
+    "real": true,
+    "fx": {
+     "money": -30,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Dismiss the strikers and call in troops",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_ships",
+  "date": "1918-08-30",
+  "who": "SPA",
+  "title": "A Ship for a Ship",
+  "text": "German submarines keep sinking Spanish vessels. The cabinet warns Berlin that for further losses it will take over German ships lying in Spanish ports, then finds ways to soften the threat.",
+  "article": "Antonio Maura",
+  "source": "Francisco J. Romero Salvadó, Spain 1914-1918: Between War and Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Warn Berlin, then accept a compromise",
+    "real": true,
+    "fx": {
+     "money": 20,
+     "opinion": {
+      "GER": -8
+     }
+    }
+   },
+   {
+    "label": "Seize the German ships at once",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "prestige": 4,
+     "opinion": {
+      "GER": -35,
+      "FRA": 10,
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_zamora",
+  "date": "1918-09-30",
+  "who": "SPA",
+  "title": "Prayers in the Time of Flu",
+  "text": "As influenza sweeps Zamora, the bishop calls the faithful to nine evenings of prayer in crowded churches against the advice of health officials. The city suffers one of the worst death rates in Spain.",
+  "article": "Spanish flu",
+  "source": "Laura Spinney, Pale Rider",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the bishop to hold his services",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "manpower": -6000
+    }
+   },
+   {
+    "label": "Ban crowds and close the churches a while",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "manpower": 3000,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_primemax",
+  "date": "1918-10-03",
+  "who": "GER",
+  "title": "Prince Max Takes Over",
+  "text": "The army command suddenly tells the government that the war is lost. A liberal prince becomes chancellor with Socialists in the cabinet and asks President Wilson for an armistice.",
+  "article": "Prince Maximilian of Baden",
+  "source": "Alexander Watson, Ring of Steel",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Form a parliamentary government and ask terms",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "prestige": -8,
+     "opinion": {
+      "USA": 10
+     }
+    }
+   },
+   {
+    "label": "Call the nation to fight on to the end",
+    "real": false,
+    "fx": {
+     "manpower": -60000,
+     "stability": -0.1,
+     "money": -120
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "it_vittorio",
+  "date": "1918-10-24",
+  "who": "ITA",
+  "title": "Vittorio Veneto",
+  "text": "A year after Caporetto the army crosses the flooded Piave against an empire that is coming apart. Resistance collapses within days and Austria asks for an armistice.",
+  "article": "Battle of Vittorio Veneto",
+  "source": "Mark Thompson, The White War",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Attack now, before the war ends",
+    "real": true,
+    "fx": {
+     "manpower": -35000,
+     "prestige": 10,
+     "stability": 0.05
+    }
+   },
+   {
+    "label": "Wait for spring and spare the army",
+    "real": false,
+    "fx": {
+     "prestige": -10,
+     "stability": -0.04,
+     "opinion": {
+      "FRA": -15,
+      "GBR": -10
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:ITA:AUH"
+  ]
+ },
+ {
+  "id": "de_kiel",
+  "date": "1918-11-03",
+  "who": "GER",
+  "title": "Kiel",
+  "text": "Ordered to sea for one last battle, sailors let the boiler fires go out. In Kiel they are joined by dockers and soldiers, councils spring up and the red flag spreads inland.",
+  "article": "Kiel mutiny",
+  "source": "Robert Gerwarth, November 1918: The German Revolution",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send a Socialist to talk with the councils",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Send loyal troops to storm the port",
+    "real": false,
+    "fx": {
+     "stability": -0.12,
+     "manpower": -3000
+    }
+   }
+  ],
+  "need": [
+   "war:GER:GBR"
+  ]
+ },
+ {
+  "id": "fr_armistice",
+  "date": "1918-11-11",
+  "who": "FRA",
+  "title": "The Railway Carriage",
+  "text": "In a clearing near Compiègne German delegates sign the armistice in Foch's carriage. At eleven the guns stop. Church bells ring all over France, and in many houses there is weeping.",
+  "article": "Armistice of 11 November 1918",
+  "source": "Joseph E. Persico, Eleventh Month, Eleventh Day, Eleventh Hour",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant the armistice and stop the killing",
+    "real": true,
+    "fx": {
+     "stability": 0.07,
+     "prestige": 6
+    }
+   },
+   {
+    "label": "March on and dictate terms inside Germany",
+    "real": false,
+    "fx": {
+     "manpower": -50000,
+     "money": -120,
+     "prestige": 8,
+     "opinion": {
+      "USA": -20
+     }
+    }
+   }
+  ],
+  "need": [
+   "war:FRA:GER"
+  ]
+ },
+ {
+  "id": "de_womenvote",
+  "date": "1918-11-12",
+  "who": "GER",
+  "title": "Women May Vote",
+  "text": "The new revolutionary government announces equal, secret suffrage for all adults, women included. In January they vote in great numbers and several dozen are elected.",
+  "article": "Marie Juchacz",
+  "source": "Eric D. Weitz, Weimar Germany: Promise and Tragedy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give women the vote",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Leave the question to a later assembly",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "nl_troelstra",
+  "date": "1918-11-12",
+  "who": "NED",
+  "title": "Troelstra's Mistake",
+  "text": "The socialist leader Troelstra, encouraged by events in Germany, announces that the working class should take power. Few follow, troops are on the streets and crowds cheer the Queen.",
+  "article": "Red Week (Netherlands)",
+  "source": "Maartje M. Abbenhuis, The Art of Staying Neutral",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stand firm and offer social reform",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -35
+    }
+   },
+   {
+    "label": "Resign and admit the socialists",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "opinion": {
+      "GBR": -5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_stinnes",
+  "date": "1918-11-15",
+  "who": "GER",
+  "title": "Bosses and Unions Agree",
+  "text": "Facing revolution, leading industrialists recognise the trade unions and accept the eight hour day. In return the unions help keep the factories in private hands.",
+  "article": "Stinnes–Legien Agreement",
+  "source": "Gerald D. Feldman, The Great Disorder",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bless the bargain",
+    "real": true,
+    "fx": {
+     "stability": 0.07,
+     "money": -40
+    }
+   },
+   {
+    "label": "Nationalise heavy industry",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "money": -100,
+     "opinion": {
+      "GBR": -8,
+      "USA": -8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_suffrage",
+  "date": "1918-11-22",
+  "who": "BEL",
+  "title": "The Speech from the Throne",
+  "text": "Back in Brussels, King Albert tells parliament that one man will now have one vote and that Ghent may have a Dutch-language university. The old plural voting is finished.",
+  "article": "Albert I of Belgium",
+  "source": "Els Witte, Jan Craeybeckx and Alain Meynen, Political History of Belgium",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Grant equal male suffrage at once",
+    "real": true,
+    "fx": {
+     "stability": 0.06
+    }
+   },
+   {
+    "label": "Revise the constitution slowly first",
+    "real": false,
+    "fx": {
+     "stability": -0.06
+    }
+   }
+  ]
+ },
+ {
+  "id": "pt_sidoniokilled",
+  "date": "1918-12-14",
+  "who": "POR",
+  "title": "Shot at Rossio Station",
+  "text": "President Sidónio Pais is shot dead as he goes to catch a night train. The man who seemed to hold the country together is gone, and monarchists soon rise in the north.",
+  "article": "Assassination of Sidónio Pais",
+  "source": "Douglas L. Wheeler, Republican Portugal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Restore the parliamentary Republic",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Name another military chief with full powers",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_suffrage",
+  "date": "1918-12-17",
+  "who": "SWE",
+  "title": "One Person, One Vote",
+  "text": "With thrones falling to the south and unrest at home, the right wing gives way. Parliament agrees to equal votes in local elections, opening the road to full suffrage for women and men.",
+  "article": "Universal suffrage",
+  "source": "Steven Koblik, Sweden: The Neutral Victor",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Agree to democratic reform",
+    "real": true,
+    "fx": {
+     "stability": 0.07
+    }
+   },
+   {
+    "label": "Hold the line for weighted votes",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "money": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_luxemburg",
+  "date": "1919-01-15",
+  "who": "GER",
+  "title": "Bodies by the Canal",
+  "text": "After a rising in Berlin is put down, officers of a volunteer corps seize Rosa Luxemburg and Karl Liebknecht and murder them. The killers get little or no punishment.",
+  "article": "Rosa Luxemburg",
+  "source": "Mark Jones, Founding Weimar",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let a military court deal with the officers",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Try the killers openly in a civil court",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 3,
+     "money": -10
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_ppi",
+  "date": "1919-01-18",
+  "who": "ITA",
+  "title": "A Catholic Party",
+  "text": "The Sicilian priest Luigi Sturzo launches the Italian People's Party. With the Vatican no longer holding Catholics back from national politics, it soon wins a great many seats.",
+  "article": "Italian People's Party (1919)",
+  "source": "Martin Clark, Modern Italy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Welcome Catholics into politics",
+    "real": true,
+    "fx": {
+     "stability": 0.04
+    }
+   },
+   {
+    "label": "Treat the party as the Church's puppet",
+    "real": false,
+    "fx": {
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_georgesquare",
+  "date": "1919-01-31",
+  "who": "GBR",
+  "title": "The Battle of George Square",
+  "text": "Glasgow workers striking for a forty hour week gather before the City Chambers. Police charge with batons, fighting spreads, and troops and tanks arrive in the following days.",
+  "article": "Battle of George Square",
+  "source": "Iain McLean, The Legend of Red Clydeside",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Send soldiers to hold the city",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": -20
+    }
+   },
+   {
+    "label": "Negotiate a shorter working week",
+    "real": false,
+    "fx": {
+     "money": -90,
+     "stability": 0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_canadiense",
+  "date": "1919-02-05",
+  "who": "SPA",
+  "title": "Barcelona Goes Dark",
+  "text": "A dispute over sacked clerks at the power company called La Canadiense grows into a general strike that stops lights, trams and mills. In the end the government decrees an eight hour day.",
+  "article": "La Canadiense strike",
+  "source": "Angel Smith, Anarchism, Revolution and Reaction",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Concede the eight hour day",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "money": -50
+    }
+   },
+   {
+    "label": "Declare martial law and jail the unions",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "money": -30
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_cottin",
+  "date": "1919-02-19",
+  "who": "FRA",
+  "title": "Shots at Clemenceau",
+  "text": "A young anarchist, Émile Cottin, fires at the Prime Minister's car and lodges a bullet near his lung. Clemenceau jokes about the man's poor aim and asks that he not be executed.",
+  "article": "Émile Cottin",
+  "source": "David Robin Watson, Georges Clemenceau: A Political Biography",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Commute the death sentence",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Let the court's sentence stand",
+    "real": false,
+    "fx": {
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_fasci",
+  "date": "1919-03-23",
+  "who": "ITA",
+  "title": "Piazza San Sepolcro",
+  "text": "In a borrowed hall in Milan Mussolini gathers a small band of former soldiers, syndicalists and futurists into the Fasci di combattimento. Few newspapers take much notice.",
+  "article": "Fasci Italiani di Combattimento",
+  "source": "Adrian Lyttelton, The Seizure of Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Leave the little movement alone",
+    "real": true,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Watch it closely and disarm its squads",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -15,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_bauhaus",
+  "date": "1919-04-01",
+  "who": "GER",
+  "title": "A School Called Bauhaus",
+  "text": "In Weimar the architect Walter Gropius opens a school that wants artists and craftsmen to work as one. Its odd students and plain designs alarm the townspeople.",
+  "article": "Bauhaus",
+  "source": "Frank Whitford, Bauhaus",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Fund the new school",
+    "real": true,
+    "fx": {
+     "money": -15,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Keep to the old academy",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_landru",
+  "date": "1919-04-12",
+  "who": "FRA",
+  "title": "The Man with the Ledger",
+  "text": "Police arrest Henri Landru, who courted lonely women through newspaper notices. His notebook records their names and his expenses, and none of those listed can be found.",
+  "article": "Henri Désiré Landru",
+  "source": "Richard Tomlinson, Landru's Secret",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put the whole case before a public court",
+    "real": true,
+    "fx": {
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Restrict reporting of the sordid trial",
+    "real": false,
+    "fx": {
+     "stability": -0.01,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_blacksea",
+  "date": "1919-04-19",
+  "who": "FRA",
+  "title": "Red Flag at Sevastopol",
+  "text": "Sailors sent to fight in southern Russia want to go home. On several warships they refuse orders and some hoist the red flag. The intervention is already going badly.",
+  "article": "Black Sea mutiny",
+  "source": "Philippe Masson, La Marine française et la mer Noire",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bring the fleet home and jail the leaders",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "money": 30
+    }
+   },
+   {
+    "label": "Break the mutiny and fight on in Russia",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "money": -90,
+     "opinion": {
+      "GBR": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_eighthours",
+  "date": "1919-04-23",
+  "who": "FRA",
+  "title": "The Eight Hour Day",
+  "text": "On the eve of a tense May Day parliament hastily passes an eight hour day. Employers warn that a ruined country needs longer hours, not shorter ones.",
+  "article": "Eight-hour day",
+  "source": "Jean-Jacques Becker, The Great War and the French People",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make eight hours the law",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -40
+    }
+   },
+   {
+    "label": "Keep long hours until the north is rebuilt",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "money": 50
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_andalusia",
+  "date": "1919-05-29",
+  "who": "SPA",
+  "title": "Land in Andalusia",
+  "text": "Day labourers on the great estates, stirred by news from Russia, strike and demand the land. In Córdoba the government sends troops, closes their halls and arrests the organisers.",
+  "article": "Andalusia",
+  "source": "Juan Díaz del Moral, Historia de las agitaciones campesinas andaluzas",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put the province under military rule",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "money": -20
+    }
+   },
+   {
+    "label": "Buy up estates and settle the labourers",
+    "real": false,
+    "fx": {
+     "stability": 0.04,
+     "money": -150
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_riots",
+  "date": "1919-06-05",
+  "who": "GBR",
+  "title": "Charles Wootton",
+  "text": "During attacks on Black residents in Liverpool a crowd chases Charles Wootton, a young seaman from Bermuda, into the dock, where he drowns. Similar violence breaks out in Cardiff and other ports.",
+  "article": "Liverpool",
+  "source": "Jacqueline Jenkinson, Black 1919",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Offer Black seamen passage out of the country",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Protect them and prosecute the mob",
+    "real": false,
+    "fx": {
+     "prestige": 4,
+     "stability": -0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_alcock",
+  "date": "1919-06-15",
+  "who": "GBR",
+  "title": "Across in One Hop",
+  "text": "John Alcock and Arthur Whitten Brown bring a converted Vimy bomber down in an Irish bog after flying non-stop from Newfoundland. Fog and ice nearly killed them on the way.",
+  "article": "Transatlantic flight of Alcock and Brown",
+  "source": "Brendan Lynch, Yesterday We Were in America",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Knight the fliers and back civil aviation",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "money": -25
+    }
+   },
+   {
+    "label": "Admire the stunt and cut the air budget",
+    "real": false,
+    "fx": {
+     "money": 25,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_scapa",
+  "date": "1919-06-21",
+  "who": "GER",
+  "title": "Scuttled at Scapa",
+  "text": "The interned High Seas Fleet lies at Scapa Flow. Believing the war may resume, Admiral von Reuter orders the ships sunk. Nine sailors are killed, among the last dead of the war.",
+  "article": "Scuttling of the German fleet at Scapa Flow",
+  "source": "Dan van der Vat, The Grand Scuttle",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stand by the admiral's act",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "opinion": {
+      "GBR": -8,
+      "FRA": -12
+     }
+    }
+   },
+   {
+    "label": "Disown it and offer payment in ships",
+    "real": false,
+    "fx": {
+     "money": -80,
+     "prestige": -5,
+     "opinion": {
+      "GBR": 8,
+      "FRA": 8
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_versailles",
+  "date": "1919-06-23",
+  "who": "GER",
+  "title": "Sign or Fight",
+  "text": "The Allies give a last deadline. The terms take land, arms and money and lay blame on Germany. The assembly agrees to sign with hours to spare, and many never forgive those who did.",
+  "article": "Treaty of Versailles",
+  "source": "Margaret MacMillan, Peacemakers",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign the treaty under protest",
+    "real": true,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -12,
+     "money": -180,
+     "opinion": {
+      "GBR": 15,
+      "FRA": 10,
+      "USA": 15
+     }
+    }
+   },
+   {
+    "label": "Refuse and face an invasion",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "manpower": -50000,
+     "money": -250,
+     "opinion": {
+      "FRA": -40,
+      "GBR": -30
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_lenglen",
+  "date": "1919-07-05",
+  "who": "FRA",
+  "title": "Lenglen at Wimbledon",
+  "text": "Suzanne Lenglen, twenty years old, wins at Wimbledon in a short, loose dress, leaping for the ball and sipping brandy between sets. The crowd is shocked and then enchanted.",
+  "article": "Suzanne Lenglen",
+  "source": "Larry Engelmann, The Goddess and the American Girl",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Celebrate the new champion",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Fret over her dress and manners",
+    "real": false,
+    "fx": {
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_fiume",
+  "date": "1919-09-12",
+  "who": "ITA",
+  "title": "Marching on Fiume",
+  "text": "D'Annunzio leads rebel soldiers into the disputed port of Fiume and governs it from a balcony. The government does not dare to fire on them, and the Allies are annoyed.",
+  "article": "Italian Regency of Carnaro",
+  "source": "Lucy Hughes-Hallett, The Pike",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Temporise and leave him in Fiume",
+    "real": true,
+    "fx": {
+     "stability": -0.06,
+     "opinion": {
+      "USA": -8,
+      "GBR": -8
+     }
+    }
+   },
+   {
+    "label": "Send the army to turn him out at once",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "manpower": -300,
+     "prestige": -4,
+     "opinion": {
+      "USA": 10,
+      "GBR": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "lu_referendum",
+  "date": "1919-09-28",
+  "who": "LUX",
+  "title": "Crown or Republic",
+  "text": "Luxembourgers vote on whether to keep their dynasty, now headed by Grand Duchess Charlotte, and which neighbour to join in an economic union. The crown wins handsomely; most prefer France.",
+  "article": "1919 Luxembourg referendum",
+  "source": "James Newcomer, The Grand Duchy of Luxembourg",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put the question to the people",
+    "real": true,
+    "fx": {
+     "stability": 0.07,
+     "opinion": {
+      "FRA": 10
+     }
+    }
+   },
+   {
+    "label": "Proclaim a republic from the chamber",
+    "real": false,
+    "fx": {
+     "stability": -0.09,
+     "opinion": {
+      "FRA": -5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "no_prohibition",
+  "date": "1919-10-05",
+  "who": "NOR",
+  "title": "Norway Goes Dry",
+  "text": "In a referendum a clear majority votes to keep strong drink banned. Wine countries that buy Norwegian fish are displeased, and smugglers along the coast see an opening.",
+  "article": "Rum-running",
+  "source": "Per Fuglum, Kampen om alkoholen i Norge",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make prohibition law",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": -35,
+     "opinion": {
+      "FRA": -8,
+      "SPA": -10
+     }
+    }
+   },
+   {
+    "label": "Regulate the sale instead",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": 25
+    }
+   }
+  ]
+ },
+ {
+  "id": "nl_klm",
+  "date": "1919-10-07",
+  "who": "NED",
+  "title": "A Royal Airline",
+  "text": "Backers in Amsterdam and The Hague found an airline for the Netherlands and its colonies, with the young aviator Albert Plesman to run it. London is the first route.",
+  "article": "KLM",
+  "source": "Marc Dierikx, Clipping the Clouds",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Give the airline state support",
+    "real": true,
+    "fx": {
+     "money": -25,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Leave flying to private gamblers",
+    "real": false,
+    "fx": {
+     "money": 5,
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_metro",
+  "date": "1919-10-17",
+  "who": "SPA",
+  "title": "A Railway under Madrid",
+  "text": "The King opens the first line of the Madrid Metro, from Sol to Cuatro Caminos. He has put some of his own money into it when others doubted.",
+  "article": "Madrid Metro",
+  "source": "Aurora Moya, Metro de Madrid 1919-2009",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back the underground railway",
+    "real": true,
+    "fx": {
+     "money": -40,
+     "prestige": 4,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Make do with the trams",
+    "real": false,
+    "fx": {
+     "money": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_lockout",
+  "date": "1919-11-03",
+  "who": "SPA",
+  "title": "The Gates Stay Shut",
+  "text": "Barcelona's employers lock out their workers for weeks to break the anarchist unions. Families go hungry, and both sides turn more and more to men with pistols.",
+  "article": "Barcelona",
+  "source": "Angel Smith, Anarchism, Revolution and Reaction",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the employers starve out the unions",
+    "real": true,
+    "fx": {
+     "stability": -0.07,
+     "money": -70
+    }
+   },
+   {
+    "label": "Force the gates open and arbitrate",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "money": -30,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "no_svalbard",
+  "date": "1920-02-09",
+  "who": "NOR",
+  "title": "Sovereignty in the Arctic",
+  "text": "A treaty signed in Paris gives Norway sovereignty over Spitsbergen, with equal rights for other signatories to mine and fish there, and no naval bases.",
+  "article": "Svalbard Treaty",
+  "source": "Geir Ulfstein, The Svalbard Treaty",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the islands on these terms",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "money": 20
+    }
+   },
+   {
+    "label": "Hold out for unlimited rights",
+    "real": false,
+    "fx": {
+     "prestige": -1,
+     "opinion": {
+      "GBR": -8,
+      "USA": -5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "dk_schleswig",
+  "date": "1920-02-10",
+  "who": "DEN",
+  "title": "Voting in North Slesvig",
+  "text": "More than half a century after the region was lost, its people vote on where to belong. The northern zone chooses Denmark by about three to one.",
+  "article": "Schleswig",
+  "source": "Knud J. V. Jespersen, A History of Denmark",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the people's vote draw the border",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "prestige": 5,
+     "opinion": {
+      "GER": -5
+     }
+    }
+   },
+   {
+    "label": "Claim all of Slesvig down to the old line",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "stability": -0.05,
+     "opinion": {
+      "GER": -35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_kapp",
+  "date": "1920-03-13",
+  "who": "GER",
+  "title": "The Kapp Putsch",
+  "text": "Free Corps troops march into Berlin and proclaim a civil servant, Wolfgang Kapp, chancellor. The government flees and calls a general strike, which stops the country and ends the coup in days.",
+  "article": "Kapp Putsch",
+  "source": "Eric D. Weitz, Weimar Germany: Promise and Tragedy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Call every worker out on strike",
+    "real": true,
+    "fx": {
+     "money": -60,
+     "stability": 0.02
+    }
+   },
+   {
+    "label": "Bargain with the men who seized Berlin",
+    "real": false,
+    "fx": {
+     "stability": -0.1,
+     "prestige": -5
+    }
+   }
+  ]
+ },
+ {
+  "id": "dk_easter",
+  "date": "1920-03-29",
+  "who": "DEN",
+  "title": "The Easter Crisis",
+  "text": "King Christian X dismisses the cabinet after a quarrel over the new southern border. Unions threaten a general strike and crowds talk of a republic until the King climbs down.",
+  "article": "Christian X of Denmark",
+  "source": "Knud J. V. Jespersen, A History of Denmark",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back down and promise an election",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": -1
+    }
+   },
+   {
+    "label": "Hold to the royal prerogative",
+    "real": false,
+    "fx": {
+     "stability": -0.11,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "sw_league",
+  "date": "1920-05-16",
+  "who": "SWI",
+  "title": "Neutrals in the League",
+  "text": "The Swiss vote, narrowly by cantons, to join the League of Nations, which will sit in Geneva. The country is excused from military sanctions so that its neutrality can stand.",
+  "article": "League of Nations",
+  "source": "Clive H. Church and Randolph C. Head, A Concise History of Switzerland",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join the League and host it",
+    "real": true,
+    "fx": {
+     "prestige": 6,
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Stay outside in strict neutrality",
+    "real": false,
+    "fx": {
+     "stability": 0.01,
+     "prestige": -4
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_maysalun",
+  "date": "1920-07-24",
+  "who": "FRA",
+  "title": "The Road to Damascus Forced",
+  "text": "Arab volunteers under Yusuf al-Azma meet a much stronger French column at Maysalun. He is killed, Damascus is occupied the next day and King Faisal is made to leave.",
+  "article": "Battle of Maysalun",
+  "source": "James Barr, A Line in the Sand",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "March on Damascus and take the mandate",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "money": -60,
+     "opinion": {
+      "HEJ": -30,
+      "GBR": -5
+     }
+    }
+   },
+   {
+    "label": "Treat with Faisal's government",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "money": 30,
+     "opinion": {
+      "HEJ": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_birthlaw",
+  "date": "1920-07-31",
+  "who": "FRA",
+  "title": "A Law for Births",
+  "text": "Alarmed by the empty cradles left by the war, parliament bans the advocacy and advertising of contraception and stiffens the pursuit of abortion.",
+  "article": "French Third Republic",
+  "source": "Mary Louise Roberts, Civilization without Sexes",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Ban the propaganda of birth control",
+    "real": true,
+    "fx": {
+     "manpower": 10000,
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Pay allowances to families instead",
+    "real": false,
+    "fx": {
+     "money": -80,
+     "stability": 0.03,
+     "manpower": 8000
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_olympics",
+  "date": "1920-08-14",
+  "who": "BEL",
+  "title": "Games in Antwerp",
+  "text": "A ruined country stages the Olympic Games. The five-ring flag flies for the first time and doves are released, while the defeated powers are not invited and the stands are often half empty.",
+  "article": "1920 Summer Olympics",
+  "source": "Roland Renson, The Games Reborn: The VIIth Olympiad Antwerp 1920",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Host the Games despite the cost",
+    "real": true,
+    "fx": {
+     "prestige": 7,
+     "money": -45
+    }
+   },
+   {
+    "label": "Put the money into rebuilding",
+    "real": false,
+    "fx": {
+     "money": 20,
+     "stability": 0.01,
+     "prestige": -2
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_factories",
+  "date": "1920-09-01",
+  "who": "ITA",
+  "title": "The Factories Occupied",
+  "text": "Metalworkers in Milan, Turin and Genoa lock themselves into their plants, run the machines under factory councils and post armed guards. Owners demand that the army clear them.",
+  "article": "Biennio Rosso",
+  "source": "Adrian Lyttelton, The Seizure of Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Stay out and broker a settlement",
+    "real": true,
+    "fx": {
+     "stability": -0.03,
+     "money": -70
+    }
+   },
+   {
+    "label": "Storm the factories with troops",
+    "real": false,
+    "fx": {
+     "stability": -0.09,
+     "manpower": -500,
+     "money": -40
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_warrior",
+  "date": "1920-11-11",
+  "who": "GBR",
+  "title": "The Unknown Warrior",
+  "text": "The body of an unidentified soldier is carried from France and buried in Westminster Abbey among kings. Women who lost sons and husbands are given pride of place in the congregation.",
+  "article": "The Unknown Warrior",
+  "source": "Neil Hanson, The Unknown Soldier",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Bury one of the nameless among the kings",
+    "real": true,
+    "fx": {
+     "stability": 0.05,
+     "money": -5
+    }
+   },
+   {
+    "label": "Raise monuments to the commanders instead",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "money": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_bloodysunday",
+  "date": "1920-11-21",
+  "who": "GBR",
+  "title": "Bloody Sunday in Dublin",
+  "text": "In the morning Michael Collins's men kill British intelligence officers in their lodgings. In the afternoon police and auxiliaries fire into a football crowd at Croke Park, killing and fatally injuring fourteen.",
+  "article": "Croke Park",
+  "source": "Charles Townshend, The Republic: The Fight for Irish Independence",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Deny the blame and tighten repression",
+    "real": true,
+    "fx": {
+     "stability": -0.04,
+     "prestige": -6,
+     "opinion": {
+      "USA": -10
+     }
+    }
+   },
+   {
+    "label": "Hold an open inquiry into the shooting",
+    "real": false,
+    "fx": {
+     "prestige": 2,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_bologna",
+  "date": "1920-11-21",
+  "who": "ITA",
+  "title": "Shots at Palazzo d'Accursio",
+  "text": "As Bologna's new Socialist council is installed, Fascist squads attack, and in the panic about ten people die. Squad violence then spreads through the farm country.",
+  "article": "Palazzo d'Accursio",
+  "source": "Adrian Lyttelton, The Seizure of Power",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Dissolve the council and excuse the squads",
+    "real": true,
+    "fx": {
+     "stability": -0.05
+    }
+   },
+   {
+    "label": "Disarm the squads and prosecute them",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -25,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_tours",
+  "date": "1920-12-29",
+  "who": "FRA",
+  "title": "The Split at Tours",
+  "text": "At their congress in Tours most French socialists vote to join Lenin's International and become a Communist party. Léon Blum stays behind, saying someone must keep the old house.",
+  "article": "Tours Congress",
+  "source": "Robert Wohl, French Communism in the Making",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the left divide and organise freely",
+    "real": true,
+    "fx": {
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Arrest the leading supporters of Moscow",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "prestige": -2,
+     "opinion": {
+      "RUS": -15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_livorno",
+  "date": "1921-01-21",
+  "who": "ITA",
+  "title": "The Split at Livorno",
+  "text": "At the Socialist congress in Livorno the left walks out and founds the Communist Party of Italy, with Bordiga and Gramsci among its leaders. The workers' movement is now divided.",
+  "article": "Italian Communist Party",
+  "source": "Martin Clark, Modern Italy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the parties quarrel",
+    "real": true,
+    "fx": {
+     "stability": -0.02
+    }
+   },
+   {
+    "label": "Outlaw the new party",
+    "real": false,
+    "fx": {
+     "stability": -0.05,
+     "prestige": -2,
+     "opinion": {
+      "RUS": -20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_dato",
+  "date": "1921-03-08",
+  "who": "SPA",
+  "title": "Dato Shot in Madrid",
+  "text": "Three anarchists on a motorcycle with a sidecar draw alongside the Prime Minister's car and riddle it with bullets. It answers a year of police killings and employers' gunmen in Barcelona.",
+  "article": "Eduardo Dato",
+  "source": "Raymond Carr, Spain 1808-1975",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Meet terror with harsher police methods",
+    "real": true,
+    "fx": {
+     "stability": -0.04
+    }
+   },
+   {
+    "label": "Rein in the gunmen on every side",
+    "real": false,
+    "fx": {
+     "stability": 0.02,
+     "money": -20,
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_aland",
+  "date": "1921-06-24",
+  "who": "SWE",
+  "title": "The Åland Decision",
+  "text": "The islanders want to join Sweden. The League rules that Åland stays Finnish, with its Swedish language and self-government guaranteed and no fortifications allowed.",
+  "article": "Åland Islands dispute",
+  "source": "James Barros, The Åland Islands Question",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Accept the League's ruling",
+    "real": true,
+    "fx": {
+     "prestige": 2,
+     "stability": -0.01,
+     "opinion": {
+      "FIN": 15
+     }
+    }
+   },
+   {
+    "label": "Reject it and press the claim",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "FIN": -35,
+      "GBR": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_annual",
+  "date": "1921-07-22",
+  "who": "SPA",
+  "title": "The Disaster at Annual",
+  "text": "An advance pushed far into the Rif without secure water or roads collapses before the fighters of Abd el-Krim. Thousands of Spanish conscripts are killed as they flee.",
+  "article": "Battle of Annual",
+  "source": "Sebastian Balfour, Deadly Embrace",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Order an inquiry into those responsible",
+    "real": true,
+    "fx": {
+     "manpower": -12000,
+     "prestige": -10,
+     "stability": -0.06,
+     "money": -80
+    }
+   },
+   {
+    "label": "Hush it up and strike back hard",
+    "real": false,
+    "fx": {
+     "manpower": -20000,
+     "prestige": -8,
+     "stability": -0.09,
+     "money": -150
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_erzberger",
+  "date": "1921-08-26",
+  "who": "GER",
+  "title": "Murder in the Black Forest",
+  "text": "Matthias Erzberger, who signed the armistice and reformed the tax system, is shot while out walking by two former officers. Parts of the right-wing press barely hide their pleasure.",
+  "article": "Matthias Erzberger",
+  "source": "Klaus Epstein, Matthias Erzberger and the Dilemma of German Democracy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Use emergency powers against the plotters",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "prestige": 1
+    }
+   },
+   {
+    "label": "Treat it as an ordinary crime",
+    "real": false,
+    "fx": {
+     "stability": -0.06
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_oppau",
+  "date": "1921-09-21",
+  "who": "GER",
+  "title": "The Explosion at Oppau",
+  "text": "Workers loosen a great caked heap of fertiliser with small blasting charges, as they have often done. This time the whole store explodes, killing more than five hundred people.",
+  "article": "Oppau explosion",
+  "source": "Vaclav Smil, Enriching the Earth",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Rebuild fast, the fertiliser is needed",
+    "real": true,
+    "fx": {
+     "money": 40,
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Halt the works until they are made safe",
+    "real": false,
+    "fx": {
+     "money": -80,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_treaty",
+  "date": "1921-12-06",
+  "who": "GBR",
+  "title": "The Irish Treaty",
+  "text": "After weeks of talks in London the Irish delegates sign for a Free State with dominion status and an oath to the Crown. Six northern counties may stay apart. Ireland will soon fight over it.",
+  "article": "Anglo-Irish Treaty",
+  "source": "Frank Pakenham, Peace by Ordeal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign and withdraw from most of Ireland",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "money": 60,
+     "prestige": -3
+    }
+   },
+   {
+    "label": "Refuse terms and reconquer the island",
+    "real": false,
+    "fx": {
+     "money": -220,
+     "manpower": -20000,
+     "stability": -0.07,
+     "opinion": {
+      "USA": -25
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_batouala",
+  "date": "1921-12-14",
+  "who": "FRA",
+  "title": "Batouala",
+  "text": "The Goncourt Prize goes to René Maran, a Black colonial official born to Guianese parents, for a novel set in Africa whose preface denounces the abuses of empire.",
+  "article": "René Maran",
+  "source": "Alice L. Conklin, A Mission to Civilize",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Honour the book and defend its author",
+    "real": true,
+    "fx": {
+     "prestige": 2
+    }
+   },
+   {
+    "label": "Ban it from the colonies and rebuke him",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "stability": 0.01
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_sconto",
+  "date": "1921-12-29",
+  "who": "ITA",
+  "title": "The Bank Stops Payment",
+  "text": "The Banca Italiana di Sconto, tied to the war profits of the Ansaldo works, closes its counters. Thousands of small savers, many in the South, find their money frozen.",
+  "article": "Banca Italiana di Sconto",
+  "source": "Douglas J. Forsyth, The Crisis of Liberal Italy",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let it fail and pay creditors in part",
+    "real": true,
+    "fx": {
+     "stability": -0.05,
+     "money": -30
+    }
+   },
+   {
+    "label": "Rescue the bank with public money",
+    "real": false,
+    "fx": {
+     "money": -200,
+     "stability": 0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_geddes",
+  "date": "1922-02-10",
+  "who": "GBR",
+  "title": "The Geddes Axe",
+  "text": "With the boom gone and unemployment high, a committee under Sir Eric Geddes proposes deep cuts to the forces, schools and health. Much of it is carried out.",
+  "article": "Eric Geddes",
+  "source": "A. J. P. Taylor, English History 1914-1945",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Swing the axe",
+    "real": true,
+    "fx": {
+     "money": 180,
+     "stability": -0.04,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Protect schools and housing",
+    "real": false,
+    "fx": {
+     "money": -70,
+     "stability": 0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "pt_flight",
+  "date": "1922-03-30",
+  "who": "POR",
+  "title": "Across the South Atlantic",
+  "text": "Two naval officers, Gago Coutinho and Sacadura Cabral, set off from Lisbon for Brazil, steering by a sextant adapted for the air. It takes weeks and three aircraft, but they arrive.",
+  "article": "First aerial crossing of the South Atlantic",
+  "source": "Douglas L. Wheeler, Republican Portugal",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back the airmen to the end",
+    "real": true,
+    "fx": {
+     "prestige": 7,
+     "money": -30,
+     "opinion": {
+      "BRA": 15
+     }
+    }
+   },
+   {
+    "label": "Call them home after the first mishap",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "money": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_rapallo",
+  "date": "1922-04-16",
+  "who": "GER",
+  "title": "A Side Deal at Rapallo",
+  "text": "During a conference at Genoa the German and Soviet delegates slip away to Rapallo, renounce war claims on each other and restore relations. The western powers are startled.",
+  "article": "Treaty of Rapallo (1922)",
+  "source": "Peter Krüger, Die Außenpolitik der Republik von Weimar",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Sign with Soviet Russia",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "money": 30,
+     "opinion": {
+      "RUS": 30,
+      "FRA": -18,
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Stay close to the western powers",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "opinion": {
+      "GBR": 10,
+      "FRA": 5,
+      "RUS": -10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_picasso",
+  "date": "1922-04-18",
+  "who": "SPA",
+  "title": "The Picasso File",
+  "text": "General Juan Picasso, sent to learn how Annual was lost, hands in a huge file that records negligence, corruption and flight by officers. Some want it buried, especially where it may touch the King.",
+  "article": "Dámaso Berenguer",
+  "source": "Sebastian Balfour, Deadly Embrace",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let parliament examine the file",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Seal the file to protect the army",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_gas",
+  "date": "1922-06-15",
+  "who": "SPA",
+  "title": "Poison for the Rif",
+  "text": "Seeking revenge for Annual with fewer dead of its own, the army arranges with the German chemist Hugo Stoltzenberg to make mustard gas. It will later fall on Rif villages and markets.",
+  "article": "Rif War",
+  "source": "Sebastian Balfour, Deadly Embrace",
+  "disputed": "The extent of the gas campaign and its lasting effects on health in the Rif are still argued over.",
+  "choices": [
+   {
+    "label": "Acquire the gas and use it",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "manpower": 6000,
+     "prestige": -6
+    }
+   },
+   {
+    "label": "Refuse to make war with poison",
+    "real": false,
+    "fx": {
+     "prestige": 3,
+     "manpower": -10000
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_rathenau",
+  "date": "1922-06-24",
+  "who": "GER",
+  "title": "The Foreign Minister Is Shot",
+  "text": "Walther Rathenau, a Jew and the best known face of the policy of meeting the treaty's terms, is killed in his open car by young nationalists. Huge crowds march in mourning.",
+  "article": "Walther Rathenau",
+  "source": "Shulamit Volkov, Walther Rathenau: Weimar's Fallen Statesman",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pass a law to protect the Republic",
+    "real": true,
+    "fx": {
+     "stability": 0.02,
+     "money": -20
+    }
+   },
+   {
+    "label": "Avoid a quarrel with the nationalists",
+    "real": false,
+    "fx": {
+     "stability": -0.08,
+     "prestige": -3
+    }
+   }
+  ]
+ },
+ {
+  "id": "no_nansen",
+  "date": "1922-07-05",
+  "who": "NOR",
+  "title": "Nansen's Passport",
+  "text": "Huge numbers of refugees, many of them Russians, have no state to give them papers. Fridtjof Nansen persuades governments meeting at Geneva to accept an identity document for them.",
+  "article": "Nansen passport",
+  "source": "Roland Huntford, Nansen",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Champion the refugee certificate",
+    "real": true,
+    "fx": {
+     "prestige": 7,
+     "money": -15
+    }
+   },
+   {
+    "label": "Keep to our own citizens' affairs",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "money": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "se_drink",
+  "date": "1922-08-27",
+  "who": "SWE",
+  "title": "The Referendum on Drink",
+  "text": "Sweden votes on total prohibition, men and women counted separately. Posters warn of the end of the crayfish supper. The ban is narrowly defeated and the ration book for liquor remains.",
+  "article": "1922 Swedish prohibition referendum",
+  "source": "Lennart Johansson, Systemet lagom",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Keep rationed sales",
+    "real": true,
+    "fx": {
+     "money": 30,
+     "stability": 0.01
+    }
+   },
+   {
+    "label": "Ban alcohol altogether",
+    "real": false,
+    "fx": {
+     "money": -50,
+     "stability": -0.04
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_march",
+  "date": "1922-10-28",
+  "who": "ITA",
+  "title": "The March on Rome",
+  "text": "Columns of blackshirts converge on the capital, poorly armed and soaked by rain. The cabinet asks for martial law. The King refuses to sign and invites Mussolini to form a government.",
+  "article": "March on Rome",
+  "source": "Adrian Lyttelton, The Seizure of Power",
+  "disputed": "Historians differ on how easily the army could have stopped the march.",
+  "choices": [
+   {
+    "label": "Refuse martial law and appoint Mussolini",
+    "real": true,
+    "fx": {
+     "stability": -0.02,
+     "prestige": -2
+    }
+   },
+   {
+    "label": "Sign the decree and stop the columns",
+    "real": false,
+    "fx": {
+     "stability": -0.06,
+     "manpower": -800,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_bbc",
+  "date": "1922-11-14",
+  "who": "GBR",
+  "title": "London Calling",
+  "text": "The British Broadcasting Company sends out its first daily programme from London, a news bulletin read twice, once slowly so listeners can take notes.",
+  "article": "John Reith, 1st Baron Reith",
+  "source": "Asa Briggs, The Birth of Broadcasting",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "License one broadcaster paid by listeners",
+    "real": true,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 3
+    }
+   },
+   {
+    "label": "Open the airwaves to any advertiser",
+    "real": false,
+    "fx": {
+     "money": 40,
+     "stability": -0.02
+    }
+   }
+  ]
+ },
+ {
+  "id": "fr_senate",
+  "date": "1922-11-21",
+  "who": "FRA",
+  "title": "The Senate Says No",
+  "text": "The Chamber passed votes for women by a wide margin three years ago. The Senate now refuses even to examine the bill, many fearing that women would vote as their priests advise.",
+  "article": "Senate (France)",
+  "source": "Paul Smith, Feminism and the Third Republic",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Let the Senate bury the bill",
+    "real": true,
+    "fx": {
+     "stability": -0.01
+    }
+   },
+   {
+    "label": "Force the reform through",
+    "real": false,
+    "fx": {
+     "stability": -0.02,
+     "prestige": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_tutankhamun",
+  "date": "1922-11-26",
+  "who": "GBR",
+  "title": "Wonderful Things",
+  "text": "Howard Carter, paid by Lord Carnarvon and working with Egyptian crews, looks by candlelight into the nearly intact tomb of Tutankhamun. The world's press descends on the Valley of the Kings.",
+  "article": "Tutankhamun",
+  "source": "H. V. F. Winstone, Howard Carter and the Discovery of the Tomb of Tutankhamun",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Back the dig and let the press in",
+    "real": true,
+    "fx": {
+     "prestige": 5,
+     "opinion": {
+      "EGY": -5
+     }
+    }
+   },
+   {
+    "label": "Leave the whole affair to Egypt",
+    "real": false,
+    "fx": {
+     "opinion": {
+      "EGY": 10
+     },
+     "prestige": -1
+    }
+   }
+  ]
+ },
+ {
+  "id": "be_ruhr",
+  "date": "1923-01-11",
+  "who": "BEL",
+  "title": "Into the Ruhr",
+  "text": "Germany has fallen behind on reparations deliveries. French troops march into the Ruhr, and Belgium, with its own devastation to repair, sends soldiers alongside them.",
+  "article": "Occupation of the Ruhr",
+  "source": "Conan Fischer, The Ruhr Crisis 1923-1924",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Join France in the occupation",
+    "real": true,
+    "fx": {
+     "money": 70,
+     "opinion": {
+      "FRA": 15,
+      "GER": -30,
+      "GBR": -10
+     }
+    }
+   },
+   {
+    "label": "Stay out and seek a new settlement",
+    "real": false,
+    "fx": {
+     "money": -30,
+     "opinion": {
+      "FRA": -20,
+      "GBR": 10,
+      "GER": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_passive",
+  "date": "1923-01-13",
+  "who": "GER",
+  "title": "Folded Arms in the Ruhr",
+  "text": "The government calls on miners, railwaymen and officials not to work for the French and Belgian occupiers, and promises to pay them. The money comes off the printing press.",
+  "article": "Occupation of the Ruhr",
+  "source": "Conan Fischer, The Ruhr Crisis 1923-1924",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pay for passive resistance",
+    "real": true,
+    "fx": {
+     "money": -200,
+     "stability": 0.03,
+     "prestige": 4
+    }
+   },
+   {
+    "label": "Work under protest and negotiate",
+    "real": false,
+    "fx": {
+     "money": 60,
+     "stability": -0.08,
+     "opinion": {
+      "FRA": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_autogyro",
+  "date": "1923-01-17",
+  "who": "SPA",
+  "title": "The Machine with Turning Wings",
+  "text": "At Getafe the engineer Juan de la Cierva sees his autogyro fly under control, held up by a rotor that spins freely in the wind. It cannot easily stall.",
+  "article": "Autogyro",
+  "source": "Peter W. Brooks, Cierva Autogiros",
+  "disputed": "Accounts give different January days for the first successful flight.",
+  "choices": [
+   {
+    "label": "Support the inventor",
+    "real": true,
+    "fx": {
+     "money": -20,
+     "prestige": 5
+    }
+   },
+   {
+    "label": "Let him seek backers abroad",
+    "real": false,
+    "fx": {
+     "prestige": -2,
+     "opinion": {
+      "GBR": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_ransom",
+  "date": "1923-01-27",
+  "who": "SPA",
+  "title": "Ransom from Axdir",
+  "text": "After eighteen months in Abd el-Krim's hands, the surviving prisoners of Annual come home. The Bilbao businessman Horacio Echevarrieta delivers several million pesetas that pay for them.",
+  "article": "Abd el-Krim",
+  "source": "María Rosa de Madariaga, Abd-el-Krim el Jatabi",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Pay the ransom and bring them home",
+    "real": true,
+    "fx": {
+     "money": -80,
+     "stability": 0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Refuse to fill the rebel treasury",
+    "real": false,
+    "fx": {
+     "money": 10,
+     "stability": -0.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_einstein",
+  "date": "1923-03-04",
+  "who": "SPA",
+  "title": "Einstein in Madrid",
+  "text": "Albert Einstein lectures in Barcelona, Madrid and Zaragoza, meets Cajal and is received by the King. Halls are full, though few listeners follow the mathematics.",
+  "article": "Albert Einstein",
+  "source": "Thomas F. Glick, Einstein in Spain",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Welcome him and back the laboratories",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "money": -25
+    }
+   },
+   {
+    "label": "Enjoy the visit and spend nothing more",
+    "real": false,
+    "fx": {
+     "prestige": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_segui",
+  "date": "1923-03-10",
+  "who": "SPA",
+  "title": "The Sugar Boy",
+  "text": "Salvador Seguí, the anarchist union leader who argued for organisation over the pistol, is shot dead in a Barcelona street by gunmen linked to the employers' side.",
+  "article": "Salvador Seguí",
+  "source": "Raymond Carr, Spain 1808-1975",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Do little to find the paymasters",
+    "real": true,
+    "fx": {
+     "stability": -0.06
+    }
+   },
+   {
+    "label": "Prosecute the hired gunmen and their backers",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "money": -25,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "gb_wembley",
+  "date": "1923-04-28",
+  "who": "GBR",
+  "title": "The White Horse Final",
+  "text": "Far more people than the new stadium at Wembley can hold break in for the Cup Final and spill over the pitch. A policeman on a light coloured horse helps coax them back, and Bolton beat West Ham.",
+  "article": "1923 FA Cup Final",
+  "source": "Matthew Taylor, The Association Game: A History of British Football",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Make big finals all-ticket",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "money": 10
+    }
+   },
+   {
+    "label": "Leave the gates open to all comers",
+    "real": false,
+    "fx": {
+     "stability": -0.03,
+     "money": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_gentile",
+  "date": "1923-05-06",
+  "who": "ITA",
+  "title": "Gentile's Schools",
+  "text": "The philosopher Giovanni Gentile remakes the schools around an exacting classical secondary course, with a state examination and religion taught to young children.",
+  "article": "Giovanni Gentile",
+  "source": "Jürgen Charnitzky, Die Schulpolitik des faschistischen Regimes in Italien",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Enact the reform by decree",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "money": -20
+    }
+   },
+   {
+    "label": "Spend instead on rural literacy",
+    "real": false,
+    "fx": {
+     "money": -60,
+     "stability": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_corfu",
+  "date": "1923-08-31",
+  "who": "ITA",
+  "title": "Guns at Corfu",
+  "text": "After an Italian general marking the Greek and Albanian border is murdered, Mussolini sends an impossible ultimatum, then has Corfu shelled. Refugees are among the dead.",
+  "article": "Corfu incident",
+  "source": "James Barros, The Corfu Incident of 1923",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Shell and occupy Corfu until Greece pays",
+    "real": true,
+    "fx": {
+     "prestige": 4,
+     "money": 40,
+     "opinion": {
+      "GRE": -50,
+      "GBR": -20
+     }
+    }
+   },
+   {
+    "label": "Take the murder to the League",
+    "real": false,
+    "fx": {
+     "prestige": -3,
+     "opinion": {
+      "GBR": 10,
+      "GRE": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "es_primo",
+  "date": "1923-09-13",
+  "who": "SPA",
+  "title": "The General Takes Power",
+  "text": "Miguel Primo de Rivera declares against the politicians from Barcelona, promising a short clean-up. The inquiry into Annual was about to report. The King accepts him.",
+  "article": "Miguel Primo de Rivera",
+  "source": "Raymond Carr, Spain 1808-1975",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Invite the general to govern",
+    "real": true,
+    "fx": {
+     "stability": 0.04,
+     "prestige": -4
+    }
+   },
+   {
+    "label": "Stand by the constitution and parliament",
+    "real": false,
+    "fx": {
+     "stability": -0.07,
+     "prestige": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_beerhall",
+  "date": "1923-11-08",
+  "who": "GER",
+  "title": "Shots in Munich",
+  "text": "Adolf Hitler and his armed followers burst into a beer hall and announce a national revolution. Next day police fire on their march. The court later treats the leader with great mildness.",
+  "article": "Beer Hall Putsch",
+  "source": "Richard J. Evans, The Coming of the Third Reich",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Try them in Bavaria and let judges decide",
+    "real": true,
+    "fx": {
+     "stability": -0.03
+    }
+   },
+   {
+    "label": "Try them for treason and deport the leader",
+    "real": false,
+    "fx": {
+     "stability": 0.03,
+     "prestige": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "de_rentenmark",
+  "date": "1923-11-15",
+  "who": "GER",
+  "title": "A New Mark",
+  "text": "A loaf now costs billions and wages are spent within the hour. A new currency, the Rentenmark, is issued in limited amounts and trades at one to a million million old marks.",
+  "article": "German Rentenmark",
+  "source": "Gerald D. Feldman, The Great Disorder",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Issue the new mark and cut spending",
+    "real": true,
+    "fx": {
+     "stability": 0.08,
+     "money": 150
+    }
+   },
+   {
+    "label": "Keep the presses running",
+    "real": false,
+    "fx": {
+     "stability": -0.12,
+     "money": -200
+    }
+   }
+  ]
+ },
+ {
+  "id": "it_gleno",
+  "date": "1923-12-01",
+  "who": "ITA",
+  "title": "The Gleno Dam Gives Way",
+  "text": "Weeks after it was filled, a new dam in the hills above Bergamo splits open. The water carries away villages, mills and hundreds of lives. The building work had been badly done.",
+  "article": "Gleno Dam",
+  "source": "Umberto Barbisan, Il crollo della diga di Pian del Gleno",
+  "disputed": null,
+  "choices": [
+   {
+    "label": "Put the owners and builders on trial",
+    "real": true,
+    "fx": {
+     "stability": 0.01,
+     "money": -25
+    }
+   },
+   {
+    "label": "Call it an act of nature",
+    "real": false,
+    "fx": {
+     "stability": -0.04
+    }
+   }
+  ]
+ }
+]

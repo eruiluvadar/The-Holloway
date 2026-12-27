@@ -1,0 +1,298 @@
+america_enters | The Submarine Question
+arab_aqaba | Aqaba from the Desert
+arab_damascus | The Road to Damascus
+arab_kingdom | King of the Arabs
+arab_letters | Letters to Cairo
+arab_railway | Dynamite on the Hejaz Railway
+auh_franz | The Old Emperor
+belgrade | One Month After Sarajevo
+britain_enters | A Scrap of Paper
+bul_salonika | The Front Breaks
+bulgaria_enters | The Lost Province
+chi_demands | A Day of Shame
+fall_auh_ita | Italians on the Ringstrasse
+fall_auh_ita_terms | The Terms
+fall_auh_rus | Vienna Under Occupation
+fall_auh_rus_terms | The Terms
+fall_bel_ger | Brussels Is Taken
+fall_bel_ger_terms | The Terms
+fall_bul_ser | Sofia Has Fallen
+fall_bul_ser_terms | The Terms
+fall_chi_jap | Beijing Occupied
+fall_chi_jap_terms | The Terms
+fall_fra_ger | Paris Has Fallen
+fall_fra_ger_terms | The Terms
+fall_gbr_ger | London Occupied
+fall_gbr_ger_terms | The Terms
+fall_ger_fra | Berlin Has Fallen
+fall_ger_fra_terms | The Terms
+fall_ger_gbr | The British in Berlin
+fall_ger_gbr_terms | The Terms
+fall_ger_rus | The Russians in Berlin
+fall_ger_rus_terms | The Terms
+fall_gre_bul | Athens Has Fallen
+fall_gre_bul_terms | The Terms
+fall_hai_nej | Hail Opens Its Gates
+fall_hai_nej_terms | The Terms
+fall_hej_ott | Mecca Retaken
+fall_hej_ott_terms | The Terms
+fall_ita_auh | Rome Occupied
+fall_ita_auh_terms | The Terms
+fall_jap_chi | Tokyo in Foreign Hands
+fall_jap_chi_terms | The Terms
+fall_mex_son | The North Rides into Mexico City
+fall_mex_son_terms | The Terms
+fall_mnt_auh | Cetinje Surrenders
+fall_mnt_auh_terms | The Terms
+fall_nej_hai | Riyadh Is Lost Again
+fall_nej_hai_terms | The Terms
+fall_ott_gbr | The Fleet Off the Golden Horn
+fall_ott_gbr_terms | The Terms
+fall_ott_rus | The Cross on Hagia Sophia
+fall_ott_rus_terms | The Terms
+fall_rom_ger | Bucharest Is Lost
+fall_rom_ger_terms | The Terms
+fall_rus_ger | Petrograd Occupied
+fall_rus_ger_terms | The Terms
+fall_ser_auh | Belgrade Is Lost
+fall_ser_auh_terms | The Terms
+fall_son_mex | The Revolution Is Crushed
+fall_son_mex_terms | The Terms
+fall_yun_chi | Kunming Falls
+fall_yun_chi_terms | The Terms
+fra_caillaux | Madame Caillaux's Pistol
+fra_mutiny | The Army Says No
+gbr_easter | Easter Monday in Dublin
+gbr_ireland | The Curragh
+ger_november | The Kaiser's Train
+ger_turnip | The Turnip Winter
+ger_zabern | The Zabern Affair
+germany_east | The Blank Cheque Comes Due
+germany_west | The Road Through Belgium
+guard_0_rus_ger | The Factories Move East
+guard_10_auh_ita | Trieste Is Lost
+guard_11_ott_gbr | The Heights Above the Beach
+guard_12_ott_rus | After Erzurum
+guard_13_ott_gbr | Baghdad Is Lost
+guard_14_ser_auh | The Third Levy
+guard_15_rom_ger | The Moldavian Line
+guard_16_bel_ger | Open the Sluices
+guard_17_chi_jap | The Provinces Answer
+guard_1_rus_ger | Riga and the Road North
+guard_2_rus_ger | The Depth of Russia
+guard_3_rus_auh | Reserves for the South
+guard_4_fra_ger | The Taxis of Paris
+guard_5_fra_ger | They Shall Not Pass
+guard_6_ita_auh | The Line on the Piave
+guard_7_ger_rus | Refugees from East Prussia
+guard_8_ger_fra | The Rhine Is the Line
+guard_9_auh_rus | The Carpathian Passes
+hej_revolt | A Shot from the Palace
+intro_auh | Eleven Peoples, One Crown
+intro_bel | The Guaranteed Neutral
+intro_bul | The Robbed Victor
+intro_chi | The President and the Provinces
+intro_egy | The Veiled Protectorate
+intro_eth | The Uncrowned Heir
+intro_fra | Eyes on the Vosges
+intro_gbr | The Weary Titan
+intro_ger | A Place in the Sun
+intro_gre | The King and the Minister
+intro_gxc | The Old Bandit's Province
+intro_hai | The Rashidis of Hail
+intro_hej | Guardian of the Holy Cities
+intro_ind | The Raj
+intro_ita | The Least of the Great Powers
+intro_jap | The New Reign
+intro_mex | The Usurper
+intro_mon | The Holy Khan
+intro_nej | The House of Saud
+intro_ott | The Empire After the Balkans
+intro_per | The Divided Kingdom
+intro_rom | Between Two Neighbours
+intro_rus | The Giant Wakes
+intro_ser | Victory and Exhaustion
+intro_shx | Yan Xishan's Walls
+intro_spa | After the Empire
+intro_tib | The Thirteenth Returns
+intro_usa | Across the Ocean
+intro_xin | The Far West
+intro_yun | The Mountain Army
+italy_enters | The London Promise
+jap_boom | The Ship Millionaires
+jap_demands | Twenty-One Demands
+jap_rice | The Women of Uozu
+jap_siberia | Vladivostok
+jap_siemens | Envelopes from Siemens
+japan_enters | The Chance in Shandong
+life_alb_wied | A Prince Arrives by Sea
+life_argcredit | The Gold Stops
+life_ausreferendum | No to Conscription
+life_avezzano | Thirty Seconds in Abruzzo
+life_bailang | The White Wolf
+life_carol | The King's Choice
+life_coffee | Mountains of Coffee
+life_cotton | No Buyers for Cotton
+life_danish | Islands for Sale
+life_einstein | Space Bends
+life_empress | Fog on the St Lawrence
+life_exchange | The Exchange Shuts
+life_flu_esp | The Three-Day Fever
+life_flu_ind | The Rivers Are Full
+life_flu_usa | Masks
+life_ford | Five Dollars a Day
+life_fraloan | Gold for Victory
+life_gandhi | A Lawyer Lands in Bombay
+life_gerfood | The Bread Card
+life_haiti | The Palace Is Empty
+life_halifax | The Munitions Ship
+life_iyasu | The Uncrowned Falls
+life_komagata | The Komagata Maru
+life_kyakhta | Autonomy on Paper
+life_locusts | Locusts
+life_ludlow | The Tents at Ludlow
+life_maritz | Old Boers, New War
+life_monalisa | She Is Home
+life_nitrate | Silence in the Nitrate Fields
+life_nyse | Wall Street Closes
+life_panama | The Ditch Is Open
+life_perfamine | The Hungry Winter
+life_portcoup | Another Government
+life_redweek | Red Week
+life_rokeby | A Cleaver in the Gallery
+life_rusvodka | The Dry Empire
+life_sakurajima | The Mountain Opens
+life_sausage | Hungary Keeps Its Wheat
+life_shackleton | Endurance
+life_siam17 | A New Flag
+life_simla | The Line at Simla
+life_spastrike | Boom and Hunger
+life_swe_yard | Thirty Thousand Farmers
+life_turinfl | Paper Liras
+life_veracruz | Marines at Veracruz
+mex_huerta | Huerta's Ship
+mex_war | The Army of the North
+mobil_auh | Mobilisation
+mobil_bel | Mobilisation
+mobil_bul | Mobilisation
+mobil_fra | Mobilisation
+mobil_gbr | Mobilisation
+mobil_ger | Mobilisation
+mobil_gre | Mobilisation
+mobil_ita | Mobilisation
+mobil_jap | Mobilisation
+mobil_ott | Mobilisation
+mobil_rom | Mobilisation
+mobil_rus | Mobilisation
+mobil_ser | Mobilisation
+mobil_usa | Mobilisation
+mx_capital | The Capital Opens Its Gates
+mx_celaya | Barbed Wire at Celaya
+mx_coal | No Coal for Villa
+mx_columbus | Villa Crosses the Border
+mx_constitution | The Querétaro Constitution
+mx_convention | The Convention at Aguascalientes
+mx_huerta_debt | Mexico Stops Paying
+mx_huerta_press | Drafted at the Bullfight
+mx_land | The Land Decree
+mx_pershing | Looking for Villa
+mx_torreon | Villa Takes Torreón
+mx_zacatecas | The Hills Above Zacatecas
+mx_zapata | The Ambush at Chinameca
+nej_saud | The Treaty of Darin
+ottomans_enter | Two German Ships
+rest_afg15 | Guests from Berlin
+rest_bhr14 | Ships off Manama
+rest_bol14 | The Tin Barons
+rest_bug14 | Coming of Age
+rest_buk16 | The Decree on Labour
+rest_cam16 | The Petition
+rest_col14 | Regret and Twenty-Five Million
+rest_cri17 | Tinoco's Coup
+rest_cub17 | Sugar at War Prices
+rest_dar16 | Ali Dinar's Last Letters
+rest_dom16 | Marines in Santo Domingo
+rest_drv14 | The Sayyid's Forts
+rest_ecu14 | Cacao and Civil War
+rest_fen16 | The Bandit Becomes Governor
+rest_fez14 | The Fort at Sabha
+rest_fin14 | The Programme from Petrograd
+rest_fin18 | A Red Lantern in Helsinki
+rest_fms15 | Mutiny in Singapore
+rest_gan14 | The White Wolf Comes West
+rest_gdc16 | Long Jiguang's Independence
+rest_gtm17 | Christmas Earthquakes
+rest_gzh16 | Guizhou Follows Yunnan
+rest_hdr18 | Two Sultans, One Treaty
+rest_hnd15 | Green Gold
+rest_hyd16 | The Richest Man in the World
+rest_joh15 | The Sultan Goes to the Front
+rest_ksh15 | Mountain Batteries
+rest_kuw14 | Mubarak's Bargain
+rest_lbr17 | The Trade Runs Dry
+rest_lux14 | The Grand Duchess and the Column
+rest_mac15 | Ma Qi in Xining
+rest_mor14 | El Herri
+rest_mys14 | Lancers for Suez
+rest_ned14 | An Island on Land
+rest_ned18 | A Visitor at Eijsden
+rest_nfl16 | Beaumont-Hamel
+rest_nic14 | The Other Canal
+rest_nor14 | Three Kings at Malmö
+rest_npl15 | Gurkhas in Flanders
+rest_nzl15 | Before Dawn at Anzac
+rest_omi15 | The Road to the Sea
+rest_omn15 | The Imam at the Gates of Muscat
+rest_pan15 | The Fair and the Canal
+rest_pru14 | The Colonels Knock
+rest_pry15 | New Year's Coup
+rest_qtr15 | The Last Ottoman Garrison
+rest_raj14 | The Camel Corps
+rest_rwn16 | The Belgians Take Kigali
+rest_sic16 | Three Armies in Sichuan
+rest_skm14 | Snow and Succession
+rest_slv17 | The Volcano and the Capital
+rest_snu15 | Submarines Bring Gold
+rest_sok15 | Rumours from Cameroon
+rest_swi14 | The Trench Through the Alps
+rest_swi18 | The General Strike
+rest_swk17 | The Second Rajah Dies
+rest_sww14 | The Queen Buys Back the Land
+rest_tng14 | Neutral Copra
+rest_tun15 | The South Rises
+rest_uru15 | A Child on the Drum Throne
+rest_ury15 | Eight Hours
+rest_ven14 | Zumaque
+rest_yem14 | The Imam Keeps His Word
+romania_enters | Across the Carpathians
+rus_assembly | One Day of Parliament
+rus_brest | The Peace of Brest-Litovsk
+rus_brusilov | Brusilov's Idea
+rus_civilwar | Reds and Whites
+rus_command | The Tsar Takes Command
+rus_february | Bread
+rus_finland | Finland Votes
+rus_kerensky | Kerensky's Offensive
+rus_kornilov | The General's March
+rus_lenin | The Train from Zurich
+rus_october | The Night of the Winter Palace
+rus_provisional | Two Powers
+rus_rasputin | A Body Under the Ice
+rus_retreat | The Great Retreat
+rus_romanovs | The House in Yekaterinburg
+rus_strikes | Barricades in the Capital
+rus_tannenberg | Silence from the Second Army
+rus_ukraine | Kyiv Declares Itself
+russia_mobilises | The Tsar's Signature
+tr_assembly | The Assembly in Ankara
+tr_east | Peace in the East
+tr_mudros | The Armistice at Mudros
+tr_offensive | The Great Offensive
+tr_republic | The Republic
+tr_sakarya | Twenty-Two Days on the Sakarya
+tr_samsun | The Inspector Lands at Samsun
+tr_sevres | The Map from Sèvres
+tr_smyrna | Landing at Smyrna
+tsar_abdicates | The Train at Pskov
+yuan_dies | The Strongman Is Dead
+yuan_emperor | The President's Robes
