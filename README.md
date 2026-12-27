@@ -11,6 +11,7 @@ A 1914 to 1923 scenario mod by Ilúvatar. It is a submod of USGW 0.7.2 for Age o
 
 Ready versions are on the [Releases](https://github.com/eruiluvadar/The-Holloway/releases) page:
 
+- **Mac with an Apple chip:** unzip and open the app. The first time, macOS blocks it: open System Settings > Privacy & Security and choose Open Anyway
 - **Windows:** unzip the whole folder and open `The Holloway.exe`
 - **Android phones and tablets:** open the apk and allow the install
 - **iPhone and iPad:** the ipa is unsigned, so sign it with your own tool before installing
